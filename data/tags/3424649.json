@@ -3,16 +3,16 @@
   "appid": "3167550",
   "steamAppid": 3167550,
   "name": "Tiny Pasture",
-  "players": 493,
+  "players": 498,
   "allTimePeak": 19732,
   "peak24h": 507,
   "peak24hAt": "2026-11-29T11:25:56.000Z",
-  "updatedAt": "2026-11-29T13:41:04.285Z",
+  "updatedAt": "2026-11-29T13:46:07.378Z",
   "img_url": "2025/02/tiny-pasture-cover-art-1.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-11-29T13:41:04.285Z",
-    "updatedAtTs": 1795959664,
+    "updatedAt": "2026-11-29T13:46:07.378Z",
+    "updatedAtTs": 1795959967,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1795959664,
-        493
+        1795959967,
+        498
       ],
       "peak24h": [
         1795951556,
         507
       ],
       "peak48h": [
-        1795786882,
-        519
+        1795787168,
+        516
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795786882,
-          519
-        ],
         [
           1795787168,
           516
@@ -2340,6 +2336,10 @@
         [
           1795959664,
           493
+        ],
+        [
+          1795959967,
+          498
         ]
       ],
       "hourlyPeak": [
@@ -5029,7 +5029,7 @@
         ],
         [
           1795784400,
-          516
+          519
         ]
       ],
       "dailyPeak": [
@@ -5474,6 +5474,6 @@
       ]
     }
   },
-  "peak48h": 519,
-  "peak48hAt": "2026-11-27T13:41:22.000Z"
+  "peak48h": 516,
+  "peak48hAt": "2026-11-27T13:46:08.000Z"
 }
