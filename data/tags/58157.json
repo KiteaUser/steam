@@ -3,16 +3,16 @@
   "appid": "1006510",
   "steamAppid": 1006510,
   "name": "Devotion",
-  "players": 1,
+  "players": 3,
   "allTimePeak": 13943,
   "peak24h": 5,
   "peak24hAt": "2026-11-28T15:26:04.000Z",
-  "updatedAt": "2026-11-29T05:41:04.840Z",
+  "updatedAt": "2026-11-29T05:46:09.628Z",
   "img_url": "2024/12/mixcollage-14-dec-2024-02-24-am-3289.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-11-29T05:41:04.840Z",
-    "updatedAtTs": 1795930864,
+    "updatedAt": "2026-11-29T05:46:09.628Z",
+    "updatedAtTs": 1795931169,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1795930864,
-        1
+        1795931169,
+        3
       ],
       "peak24h": [
         1795879564,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795758074,
-          2
-        ],
-        [
-          1795758365,
-          2
-        ],
         [
           1795758668,
           2
@@ -2340,6 +2332,10 @@
         [
           1795930864,
           1
+        ],
+        [
+          1795931169,
+          3
         ]
       ],
       "hourlyPeak": [
