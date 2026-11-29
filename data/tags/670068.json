@@ -3,16 +3,16 @@
   "appid": "334210",
   "steamAppid": 334210,
   "name": "Fortified",
-  "players": 1,
+  "players": 3,
   "allTimePeak": 138627,
   "peak24h": 4,
   "peak24hAt": "2026-11-28T18:51:09.000Z",
-  "updatedAt": "2026-11-29T03:01:32.383Z",
+  "updatedAt": "2026-11-29T03:06:00.039Z",
   "img_url": "2025/03/fortified-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-11-29T03:01:32.383Z",
-    "updatedAtTs": 1795921292,
+    "updatedAt": "2026-11-29T03:06:00.039Z",
+    "updatedAtTs": 1795921560,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1795921292,
-        1
+        1795921560,
+        3
       ],
       "peak24h": [
         1795891869,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795748759,
-          1
-        ],
         [
           1795762557,
           1
@@ -1472,6 +1468,10 @@
         [
           1795921292,
           1
+        ],
+        [
+          1795921560,
+          3
         ]
       ],
       "hourlyPeak": [
@@ -3349,6 +3349,10 @@
         ],
         [
           1795741200,
+          1
+        ],
+        [
+          1795748400,
           1
         ]
       ],
