@@ -7,12 +7,12 @@
   "allTimePeak": 18448,
   "peak24h": 1910,
   "peak24hAt": "2026-11-28T16:36:00.000Z",
-  "updatedAt": "2026-11-29T05:01:24.159Z",
+  "updatedAt": "2026-11-29T05:05:52.357Z",
   "img_url": "2025/03/foundation-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-11-29T05:01:24.159Z",
-    "updatedAtTs": 1795928484,
+    "updatedAt": "2026-11-29T05:05:52.357Z",
+    "updatedAtTs": 1795928752,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,7 +23,7 @@
     },
     "summary": {
       "current": [
-        1795928484,
+        1795928752,
         993
       ],
       "peak24h": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795755693,
-          639
-        ],
         [
           1795755971,
           639
@@ -2347,6 +2343,10 @@
         ],
         [
           1795928484,
+          993
+        ],
+        [
+          1795928752,
           993
         ]
       ],
@@ -5034,6 +5034,10 @@
         [
           1795752000,
           662
+        ],
+        [
+          1795755600,
+          639
         ]
       ],
       "dailyPeak": [
