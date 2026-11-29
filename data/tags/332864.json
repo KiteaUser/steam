@@ -3,16 +3,16 @@
   "appid": "505460",
   "steamAppid": 505460,
   "name": "Foxhole",
-  "players": 637,
+  "players": 621,
   "allTimePeak": 17704,
   "peak24h": 722,
   "peak24hAt": "2026-11-28T20:36:01.000Z",
-  "updatedAt": "2026-11-29T20:11:10.418Z",
+  "updatedAt": "2026-11-29T20:16:08.961Z",
   "img_url": "2025/03/foxhole-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-11-29T20:11:10.418Z",
-    "updatedAtTs": 1795983070,
+    "updatedAt": "2026-11-29T20:16:08.961Z",
+    "updatedAtTs": 1795983368,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1795983070,
-        637
+        1795983368,
+        621
       ],
       "peak24h": [
         1795898161,
         722
       ],
       "peak48h": [
-        1795810277,
-        2072
+        1795810571,
+        2070
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795810277,
-          2072
-        ],
         [
           1795810571,
           2070
@@ -2340,6 +2336,10 @@
         [
           1795983070,
           637
+        ],
+        [
+          1795983368,
+          621
         ]
       ],
       "hourlyPeak": [
@@ -5882,6 +5882,6 @@
       ]
     }
   },
-  "peak48h": 2072,
-  "peak48hAt": "2026-11-27T20:11:17.000Z"
+  "peak48h": 2070,
+  "peak48hAt": "2026-11-27T20:16:11.000Z"
 }
