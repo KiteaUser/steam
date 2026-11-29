@@ -3,16 +3,16 @@
   "appid": "2592160",
   "steamAppid": 2592160,
   "name": "Dispatch",
-  "players": 1018,
+  "players": 1025,
   "allTimePeak": 220060,
-  "peak24h": 1018,
-  "peak24hAt": "2026-11-29T20:31:16.000Z",
-  "updatedAt": "2026-11-29T20:36:00.533Z",
+  "peak24h": 1025,
+  "peak24hAt": "2026-11-29T20:41:10.000Z",
+  "updatedAt": "2026-11-29T20:41:10.662Z",
   "img_url": "2025/06/dispatch-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-11-29T20:36:00.533Z",
-    "updatedAtTs": 1795984560,
+    "updatedAt": "2026-11-29T20:41:10.662Z",
+    "updatedAtTs": 1795984870,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1795984560,
-        1018
+        1795984870,
+        1025
       ],
       "peak24h": [
-        1795984276,
-        1018
+        1795984870,
+        1025
       ],
       "peak48h": [
-        1795984276,
-        1018
+        1795984870,
+        1025
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795811764,
-          768
-        ],
-        [
-          1795812069,
-          768
-        ],
         [
           1795812381,
           777
@@ -2344,6 +2336,10 @@
         [
           1795984560,
           1018
+        ],
+        [
+          1795984870,
+          1025
         ]
       ],
       "hourlyPeak": [
@@ -5446,6 +5442,6 @@
       ]
     }
   },
-  "peak48h": 1018,
-  "peak48hAt": "2026-11-29T20:31:16.000Z"
+  "peak48h": 1025,
+  "peak48hAt": "2026-11-29T20:41:10.000Z"
 }
