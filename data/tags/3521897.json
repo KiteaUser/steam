@@ -3,16 +3,16 @@
   "appid": "2753900",
   "steamAppid": 2753900,
   "name": "The King is Watching",
-  "players": 396,
+  "players": 389,
   "allTimePeak": 17988,
   "peak24h": 396,
   "peak24hAt": "2026-11-29T13:05:56.000Z",
-  "updatedAt": "2026-11-29T13:05:56.484Z",
+  "updatedAt": "2026-11-29T13:11:10.986Z",
   "img_url": "2025/07/the-king-is-watching-tag-imae.jpeg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-11-29T13:05:56.484Z",
-    "updatedAtTs": 1795957556,
+    "updatedAt": "2026-11-29T13:11:10.986Z",
+    "updatedAtTs": 1795957870,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1795957556,
-        396
+        1795957870,
+        389
       ],
       "peak24h": [
         1795957556,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795784760,
-          329
-        ],
-        [
-          1795785058,
-          329
-        ],
         [
           1795785371,
           325
@@ -2348,6 +2340,10 @@
         [
           1795957556,
           396
+        ],
+        [
+          1795957870,
+          389
         ]
       ],
       "hourlyPeak": [
