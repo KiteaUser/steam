@@ -5,14 +5,14 @@
   "name": "Town to City",
   "players": 140,
   "allTimePeak": 642,
-  "peak24h": 215,
-  "peak24hAt": "2026-11-29T23:21:30.000Z",
-  "updatedAt": "2026-11-30T23:21:19.738Z",
+  "peak24h": 204,
+  "peak24hAt": "2026-11-29T23:31:26.000Z",
+  "updatedAt": "2026-11-30T23:27:01.093Z",
   "img_url": "",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-11-30T23:21:19.738Z",
-    "updatedAtTs": 1796080879,
+    "updatedAt": "2026-11-30T23:27:01.093Z",
+    "updatedAtTs": 1796081221,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,12 +23,12 @@
     },
     "summary": {
       "current": [
-        1796080879,
+        1796081221,
         140
       ],
       "peak24h": [
-        1795994490,
-        215
+        1795995086,
+        204
       ],
       "peak48h": [
         1795987264,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795908365,
-          199
-        ],
         [
           1795908682,
           198
@@ -2343,6 +2339,10 @@
         ],
         [
           1796080879,
+          140
+        ],
+        [
+          1796081221,
           140
         ]
       ],
