@@ -3,16 +3,16 @@
   "appid": "109600",
   "steamAppid": 109600,
   "name": "Neverwinter",
-  "players": 1019,
+  "players": 1024,
   "allTimePeak": 14866,
-  "peak24h": 1148,
-  "peak24hAt": "2026-11-29T19:11:13.000Z",
-  "updatedAt": "2026-11-30T19:06:19.797Z",
+  "peak24h": 1144,
+  "peak24hAt": "2026-11-29T19:16:07.000Z",
+  "updatedAt": "2026-11-30T19:11:15.178Z",
   "img_url": "2024/12/mixcollage-09-dec-2024-10-12-am-929.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-11-30T19:06:19.797Z",
-    "updatedAtTs": 1796065579,
+    "updatedAt": "2026-11-30T19:11:15.178Z",
+    "updatedAtTs": 1796065875,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,12 +23,12 @@
     },
     "summary": {
       "current": [
-        1796065579,
-        1019
+        1796065875,
+        1024
       ],
       "peak24h": [
-        1795979473,
-        1148
+        1795979767,
+        1144
       ],
       "peak48h": [
         1795974379,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795893073,
-          1115
-        ],
         [
           1795893362,
           1130
@@ -2344,6 +2340,10 @@
         [
           1796065579,
           1019
+        ],
+        [
+          1796065875,
+          1024
         ]
       ],
       "hourlyPeak": [
