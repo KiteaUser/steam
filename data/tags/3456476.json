@@ -3,16 +3,16 @@
   "appid": "269710",
   "steamAppid": 269710,
   "name": "Tumblestone",
-  "players": 10,
+  "players": 11,
   "allTimePeak": 13239,
-  "peak24h": 10,
-  "peak24hAt": "2026-11-30T19:16:12.000Z",
-  "updatedAt": "2026-11-30T19:31:29.496Z",
+  "peak24h": 11,
+  "peak24hAt": "2026-11-30T19:36:20.000Z",
+  "updatedAt": "2026-11-30T19:36:20.754Z",
   "img_url": "2025/04/mixcollage-08-apr-2025-01-44-pm-1509.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-11-30T19:31:29.496Z",
-    "updatedAtTs": 1796067089,
+    "updatedAt": "2026-11-30T19:36:20.754Z",
+    "updatedAtTs": 1796067380,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796067089,
-        10
+        1796067380,
+        11
       ],
       "peak24h": [
-        1796066172,
-        10
+        1796067380,
+        11
       ],
       "peak48h": [
-        1796066172,
-        10
+        1796067380,
+        11
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795894568,
-          5
-        ],
         [
           1795894879,
           5
@@ -2344,6 +2340,10 @@
         [
           1796067089,
           10
+        ],
+        [
+          1796067380,
+          11
         ]
       ],
       "hourlyPeak": [
@@ -5874,6 +5874,6 @@
       ]
     }
   },
-  "peak48h": 10,
-  "peak48hAt": "2026-11-30T19:16:12.000Z"
+  "peak48h": 11,
+  "peak48hAt": "2026-11-30T19:36:20.000Z"
 }
