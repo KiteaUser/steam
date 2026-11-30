@@ -3,16 +3,16 @@
   "appid": "2641470",
   "steamAppid": 2641470,
   "name": "Spectre Divide",
-  "players": 1,
+  "players": 2,
   "allTimePeak": 30971,
   "peak24h": 4,
   "peak24hAt": "2026-11-30T07:51:12.000Z",
-  "updatedAt": "2026-11-30T19:56:15.633Z",
+  "updatedAt": "2026-11-30T20:01:33.399Z",
   "img_url": "2024/12/mixcollage-11-dec-2024-10-20-pm-1986.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-11-30T19:56:15.633Z",
-    "updatedAtTs": 1796068575,
+    "updatedAt": "2026-11-30T20:01:33.399Z",
+    "updatedAtTs": 1796068893,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1796068575,
-        1
+        1796068893,
+        2
       ],
       "peak24h": [
         1796025072,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795896090,
-          2
-        ],
         [
           1795896363,
           2
@@ -2344,13 +2340,13 @@
         [
           1796068575,
           1
+        ],
+        [
+          1796068893,
+          2
         ]
       ],
       "hourlyPeak": [
-        [
-          1793476800,
-          2
-        ],
         [
           1793480400,
           2
@@ -5033,6 +5029,10 @@
         ],
         [
           1795892400,
+          2
+        ],
+        [
+          1795896000,
           2
         ]
       ],
