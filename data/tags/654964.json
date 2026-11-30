@@ -5,14 +5,14 @@
   "name": "Infection Free Zone",
   "players": 701,
   "allTimePeak": 19380,
-  "peak24h": 1033,
-  "peak24hAt": "2026-11-29T17:16:11.000Z",
-  "updatedAt": "2026-11-30T17:11:29.591Z",
+  "peak24h": 999,
+  "peak24hAt": "2026-11-29T17:31:20.000Z",
+  "updatedAt": "2026-11-30T17:16:21.540Z",
   "img_url": "2024/12/mixcollage-03-dec-2024-08-48-pm-2658.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-11-30T17:11:29.591Z",
-    "updatedAtTs": 1796058689,
+    "updatedAt": "2026-11-30T17:16:21.540Z",
+    "updatedAtTs": 1796058981,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,12 +23,12 @@
     },
     "summary": {
       "current": [
-        1796058689,
+        1796058981,
         701
       ],
       "peak24h": [
-        1795972571,
-        1033
+        1795973480,
+        999
       ],
       "peak48h": [
         1795965362,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795886179,
-          958
-        ],
         [
           1795886478,
           945
@@ -2343,6 +2339,10 @@
         ],
         [
           1796058689,
+          701
+        ],
+        [
+          1796058981,
           701
         ]
       ],
