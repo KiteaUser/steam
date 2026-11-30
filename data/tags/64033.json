@@ -3,16 +3,16 @@
   "appid": "2051620",
   "steamAppid": 2051620,
   "name": "Enlisted",
-  "players": 3870,
+  "players": 3867,
   "allTimePeak": 7518,
   "peak24h": 4551,
   "peak24hAt": "2026-11-29T18:21:03.000Z",
-  "updatedAt": "2026-11-30T18:11:13.408Z",
+  "updatedAt": "2026-11-30T18:16:17.372Z",
   "img_url": "2024/12/mixcollage-11-dec-2024-09-30-pm-4670.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-11-30T18:11:13.408Z",
-    "updatedAtTs": 1796062273,
+    "updatedAt": "2026-11-30T18:16:17.372Z",
+    "updatedAtTs": 1796062577,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796062273,
-        3870
+        1796062577,
+        3867
       ],
       "peak24h": [
         1795976463,
         4551
       ],
       "peak48h": [
-        1795889767,
+        1795890073,
         4659
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795889767,
-          4659
-        ],
         [
           1795890073,
           4659
@@ -2344,6 +2340,10 @@
         [
           1796062273,
           3870
+        ],
+        [
+          1796062577,
+          3867
         ]
       ],
       "hourlyPeak": [
@@ -5527,5 +5527,5 @@
     }
   },
   "peak48h": 4659,
-  "peak48hAt": "2026-11-28T18:16:07.000Z"
+  "peak48hAt": "2026-11-28T18:21:13.000Z"
 }
