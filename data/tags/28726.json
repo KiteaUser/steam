@@ -3,16 +3,16 @@
   "appid": "500",
   "steamAppid": 500,
   "name": "Left 4 Dead",
-  "players": 393,
+  "players": 378,
   "allTimePeak": 30616,
   "peak24h": 584,
   "peak24hAt": "2026-11-29T19:41:07.000Z",
-  "updatedAt": "2026-11-30T19:16:12.848Z",
+  "updatedAt": "2026-11-30T19:21:06.756Z",
   "img_url": "2024/12/mixcollage-11-dec-2024-10-25-am-8056.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-11-30T19:16:12.848Z",
-    "updatedAtTs": 1796066172,
+    "updatedAt": "2026-11-30T19:21:06.756Z",
+    "updatedAtTs": 1796066466,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796066172,
-        393
+        1796066466,
+        378
       ],
       "peak24h": [
         1795981267,
         584
       ],
       "peak48h": [
-        1795893665,
-        631
+        1795899967,
+        625
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795893665,
-          631
-        ],
         [
           1795893964,
           623
@@ -2344,6 +2340,10 @@
         [
           1796066172,
           393
+        ],
+        [
+          1796066466,
+          378
         ]
       ],
       "hourlyPeak": [
@@ -6086,6 +6086,6 @@
       ]
     }
   },
-  "peak48h": 631,
-  "peak48hAt": "2026-11-28T19:21:05.000Z"
+  "peak48h": 625,
+  "peak48hAt": "2026-11-28T21:06:07.000Z"
 }
