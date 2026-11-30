@@ -6,13 +6,13 @@
   "players": 981,
   "allTimePeak": 2797,
   "peak24h": 1380,
-  "peak24hAt": "2026-11-29T22:26:03.000Z",
-  "updatedAt": "2026-11-30T22:21:34.795Z",
+  "peak24hAt": "2026-11-29T22:41:01.000Z",
+  "updatedAt": "2026-11-30T22:26:10.384Z",
   "img_url": "2024/08/paralives.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-11-30T22:21:34.795Z",
-    "updatedAtTs": 1796077294,
+    "updatedAt": "2026-11-30T22:26:10.384Z",
+    "updatedAtTs": 1796077570,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,11 +23,11 @@
     },
     "summary": {
       "current": [
-        1796077294,
+        1796077570,
         981
       ],
       "peak24h": [
-        1795991163,
+        1795992061,
         1380
       ],
       "peak48h": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795904758,
-          1419
-        ],
         [
           1795905087,
           1385
@@ -2343,6 +2339,10 @@
         ],
         [
           1796077294,
+          981
+        ],
+        [
+          1796077570,
           981
         ]
       ],
