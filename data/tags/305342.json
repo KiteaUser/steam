@@ -3,16 +3,16 @@
   "appid": "207140",
   "steamAppid": 207140,
   "name": "SpeedRunners",
-  "players": 99,
+  "players": 89,
   "allTimePeak": 17212,
   "peak24h": 119,
   "peak24hAt": "2026-11-30T01:56:08.000Z",
-  "updatedAt": "2026-11-30T21:51:15.709Z",
+  "updatedAt": "2026-11-30T21:56:12.979Z",
   "img_url": "2024/11/mixcollage-28-nov-2024-12-33-am-397.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-11-30T21:51:15.709Z",
-    "updatedAtTs": 1796075475,
+    "updatedAt": "2026-11-30T21:56:12.979Z",
+    "updatedAtTs": 1796075772,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796075475,
-        99
+        1796075772,
+        89
       ],
       "peak24h": [
         1796003768,
         119
       ],
       "peak48h": [
-        1795902684,
-        153
+        1795903864,
+        147
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795902684,
-          153
-        ],
-        [
-          1795902965,
-          146
-        ],
         [
           1795903286,
           146
@@ -2348,6 +2340,10 @@
         [
           1796075475,
           99
+        ],
+        [
+          1796075772,
+          89
         ]
       ],
       "hourlyPeak": [
@@ -5037,7 +5033,7 @@
         ],
         [
           1795899600,
-          143
+          153
         ]
       ],
       "dailyPeak": [
@@ -6030,6 +6026,6 @@
       ]
     }
   },
-  "peak48h": 153,
-  "peak48hAt": "2026-11-28T21:51:24.000Z"
+  "peak48h": 147,
+  "peak48hAt": "2026-11-28T22:11:04.000Z"
 }
