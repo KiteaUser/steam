@@ -3,16 +3,16 @@
   "appid": "2379780",
   "steamAppid": 2379780,
   "name": "Balatro",
-  "players": 6623,
+  "players": 6585,
   "allTimePeak": 43905,
   "peak24h": 7203,
   "peak24hAt": "2026-12-01T15:06:12.000Z",
-  "updatedAt": "2026-12-01T22:06:04.999Z",
+  "updatedAt": "2026-12-01T22:11:06.451Z",
   "img_url": "2024/12/mixcollage-04-dec-2024-01-11-am-2970.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T22:06:04.999Z",
-    "updatedAtTs": 1796162764,
+    "updatedAt": "2026-12-01T22:11:06.451Z",
+    "updatedAtTs": 1796163066,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796162764,
-        6623
+        1796163066,
+        6585
       ],
       "peak24h": [
         1796137572,
         7203
       ],
       "peak48h": [
-        1795989966,
+        1795990267,
         7224
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795989966,
-          7224
-        ],
         [
           1795990267,
           7224
@@ -2340,6 +2336,10 @@
         [
           1796162764,
           6623
+        ],
+        [
+          1796163066,
+          6585
         ]
       ],
       "hourlyPeak": [
@@ -5411,5 +5411,5 @@
     }
   },
   "peak48h": 7224,
-  "peak48hAt": "2026-11-29T22:06:06.000Z"
+  "peak48hAt": "2026-11-29T22:11:07.000Z"
 }
