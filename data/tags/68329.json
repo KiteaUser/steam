@@ -6,13 +6,13 @@
   "players": 48,
   "allTimePeak": 13113,
   "peak24h": 53,
-  "peak24hAt": "2026-11-30T19:31:29.000Z",
-  "updatedAt": "2026-12-01T19:31:28.711Z",
+  "peak24hAt": "2026-11-30T19:36:20.000Z",
+  "updatedAt": "2026-12-01T19:36:11.856Z",
   "img_url": "2025/02/dirty-bomb-tag-cover.png",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T19:31:28.711Z",
-    "updatedAtTs": 1796153488,
+    "updatedAt": "2026-12-01T19:36:11.856Z",
+    "updatedAtTs": 1796153771,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,11 +23,11 @@
     },
     "summary": {
       "current": [
-        1796153488,
+        1796153771,
         48
       ],
       "peak24h": [
-        1796067089,
+        1796067380,
         53
       ],
       "peak48h": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795980962,
-          43
-        ],
         [
           1795981267,
           52
@@ -2335,6 +2331,10 @@
         ],
         [
           1796153488,
+          48
+        ],
+        [
+          1796153771,
           48
         ]
       ],
