@@ -3,16 +3,16 @@
   "appid": "2527500",
   "steamAppid": 2527500,
   "name": "MiSide",
-  "players": 586,
+  "players": 574,
   "allTimePeak": 23741,
   "peak24h": 610,
   "peak24hAt": "2026-12-01T14:31:47.000Z",
-  "updatedAt": "2026-12-01T15:22:17.571Z",
+  "updatedAt": "2026-12-01T15:26:53.542Z",
   "img_url": "2025/02/mixcollage-18-feb-2025-05-36-am-4149.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T15:22:17.571Z",
-    "updatedAtTs": 1796138537,
+    "updatedAt": "2026-12-01T15:26:53.542Z",
+    "updatedAtTs": 1796138813,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796138537,
-        586
+        1796138813,
+        574
       ],
       "peak24h": [
         1796135507,
         610
       ],
       "peak48h": [
-        1795965954,
+        1795966279,
         635
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795965954,
-          635
-        ],
         [
           1795966279,
           635
@@ -2340,6 +2336,10 @@
         [
           1796138537,
           586
+        ],
+        [
+          1796138813,
+          574
         ]
       ],
       "hourlyPeak": [
@@ -5371,5 +5371,5 @@
     }
   },
   "peak48h": 635,
-  "peak48hAt": "2026-11-29T15:25:54.000Z"
+  "peak48hAt": "2026-11-29T15:31:19.000Z"
 }
