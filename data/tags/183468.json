@@ -7,12 +7,12 @@
   "allTimePeak": 15568,
   "peak24h": 120,
   "peak24hAt": "2026-11-30T20:31:29.000Z",
-  "updatedAt": "2026-12-01T20:26:13.816Z",
+  "updatedAt": "2026-12-01T20:31:19.106Z",
   "img_url": "2022/10/AliensFireteamTagPage.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T20:26:13.816Z",
-    "updatedAtTs": 1796156773,
+    "updatedAt": "2026-12-01T20:31:19.106Z",
+    "updatedAtTs": 1796157079,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,7 +23,7 @@
     },
     "summary": {
       "current": [
-        1796156773,
+        1796157079,
         104
       ],
       "peak24h": [
@@ -31,8 +31,8 @@
         120
       ],
       "peak48h": [
-        1795984276,
-        133
+        1795985472,
+        125
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795984276,
-          133
-        ],
         [
           1795984560,
           117
@@ -2335,6 +2331,10 @@
         ],
         [
           1796156773,
+          104
+        ],
+        [
+          1796157079,
           104
         ]
       ],
@@ -5526,6 +5526,6 @@
       ]
     }
   },
-  "peak48h": 133,
-  "peak48hAt": "2026-11-29T20:31:16.000Z"
+  "peak48h": 125,
+  "peak48hAt": "2026-11-29T20:51:12.000Z"
 }

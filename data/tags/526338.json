@@ -3,16 +3,16 @@
   "appid": "284160",
   "steamAppid": 284160,
   "name": "BeamNGdrive",
-  "players": 20255,
+  "players": 20082,
   "allTimePeak": 47424,
   "peak24h": 23440,
   "peak24hAt": "2026-12-01T18:46:09.000Z",
-  "updatedAt": "2026-12-01T20:26:13.816Z",
+  "updatedAt": "2026-12-01T20:31:19.106Z",
   "img_url": "2024/11/mixcollage-21-nov-2024-10-52-pm-7165.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T20:26:13.816Z",
-    "updatedAtTs": 1796156773,
+    "updatedAt": "2026-12-01T20:31:19.106Z",
+    "updatedAtTs": 1796157079,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796156773,
-        20255
+        1796157079,
+        20082
       ],
       "peak24h": [
         1796150769,
         23440
       ],
       "peak48h": [
-        1795984276,
+        1795984560,
         25219
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795984276,
-          25219
-        ],
         [
           1795984560,
           25219
@@ -2336,6 +2332,10 @@
         [
           1796156773,
           20255
+        ],
+        [
+          1796157079,
+          20082
         ]
       ],
       "hourlyPeak": [
@@ -5863,5 +5863,5 @@
     }
   },
   "peak48h": 25219,
-  "peak48hAt": "2026-11-29T20:31:16.000Z"
+  "peak48hAt": "2026-11-29T20:36:00.000Z"
 }
