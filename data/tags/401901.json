@@ -3,16 +3,16 @@
   "appid": "1366540",
   "steamAppid": 1366540,
   "name": "Dyson Sphere Program",
-  "players": 3100,
+  "players": 2868,
   "allTimePeak": 59815,
   "peak24h": 3790,
   "peak24hAt": "2026-12-01T14:21:16.000Z",
-  "updatedAt": "2026-12-01T15:56:53.870Z",
+  "updatedAt": "2026-12-01T16:01:40.422Z",
   "img_url": "2024/12/mixcollage-08-dec-2024-11-55-pm-5416.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T15:56:53.870Z",
-    "updatedAtTs": 1796140613,
+    "updatedAt": "2026-12-01T16:01:40.422Z",
+    "updatedAtTs": 1796140900,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1796140613,
-        3100
+        1796140900,
+        2868
       ],
       "peak24h": [
         1796134876,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795968087,
-          3367
-        ],
         [
           1795968367,
           3290
@@ -2340,13 +2336,13 @@
         [
           1796140613,
           3100
+        ],
+        [
+          1796140900,
+          2868
         ]
       ],
       "hourlyPeak": [
-        [
-          1793548800,
-          4102
-        ],
         [
           1793552400,
           3418
@@ -5030,6 +5026,10 @@
         [
           1795964400,
           4110
+        ],
+        [
+          1795968000,
+          3367
         ]
       ],
       "dailyPeak": [

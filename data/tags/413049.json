@@ -3,16 +3,16 @@
   "appid": "1268750",
   "steamAppid": 1268750,
   "name": "Starship Troopers: Extermination",
-  "players": 209,
+  "players": 207,
   "allTimePeak": 16372,
   "peak24h": 266,
   "peak24hAt": "2026-12-01T13:51:13.000Z",
-  "updatedAt": "2026-12-01T15:56:53.870Z",
+  "updatedAt": "2026-12-01T16:01:40.422Z",
   "img_url": "2024/12/mixcollage-10-dec-2024-01-18-am-2997.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T15:56:53.870Z",
-    "updatedAtTs": 1796140613,
+    "updatedAt": "2026-12-01T16:01:40.422Z",
+    "updatedAtTs": 1796140900,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796140613,
-        209
+        1796140900,
+        207
       ],
       "peak24h": [
         1796133073,
         266
       ],
       "peak48h": [
-        1795968087,
+        1795968367,
         324
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795968087,
-          324
-        ],
         [
           1795968367,
           324
@@ -2340,13 +2336,13 @@
         [
           1796140613,
           209
+        ],
+        [
+          1796140900,
+          207
         ]
       ],
       "hourlyPeak": [
-        [
-          1793548800,
-          483
-        ],
         [
           1793552400,
           432
@@ -5030,6 +5026,10 @@
         [
           1795964400,
           332
+        ],
+        [
+          1795968000,
+          324
         ]
       ],
       "dailyPeak": [
@@ -5447,5 +5447,5 @@
     }
   },
   "peak48h": 324,
-  "peak48hAt": "2026-11-29T16:01:27.000Z"
+  "peak48hAt": "2026-11-29T16:06:07.000Z"
 }
