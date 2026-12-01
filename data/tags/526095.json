@@ -3,16 +3,16 @@
   "appid": "1782210",
   "steamAppid": 1782210,
   "name": "Crab Game",
-  "players": 813,
+  "players": 791,
   "allTimePeak": 75967,
   "peak24h": 838,
   "peak24hAt": "2026-12-01T14:16:31.000Z",
-  "updatedAt": "2026-12-01T14:51:30.548Z",
+  "updatedAt": "2026-12-01T14:56:06.796Z",
   "img_url": "2024/11/mixcollage-22-nov-2024-12-06-am-3261.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T14:51:30.548Z",
-    "updatedAtTs": 1796136690,
+    "updatedAt": "2026-12-01T14:56:06.796Z",
+    "updatedAtTs": 1796136966,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796136690,
-        813
+        1796136966,
+        791
       ],
       "peak24h": [
         1796134591,
         838
       ],
       "peak48h": [
-        1795964163,
-        933
+        1795964493,
+        932
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795964163,
-          933
-        ],
         [
           1795964493,
           932
@@ -2340,6 +2336,10 @@
         [
           1796136690,
           813
+        ],
+        [
+          1796136966,
+          791
         ]
       ],
       "hourlyPeak": [
@@ -5522,6 +5522,6 @@
       ]
     }
   },
-  "peak48h": 933,
-  "peak48hAt": "2026-11-29T14:56:03.000Z"
+  "peak48h": 932,
+  "peak48hAt": "2026-11-29T15:01:33.000Z"
 }

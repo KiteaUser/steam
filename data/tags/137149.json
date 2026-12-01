@@ -3,16 +3,16 @@
   "appid": "646570",
   "steamAppid": 646570,
   "name": "Slay the Spire",
-  "players": 7784,
+  "players": 7743,
   "allTimePeak": 57025,
   "peak24h": 7862,
   "peak24hAt": "2026-11-30T15:01:31.000Z",
-  "updatedAt": "2026-12-01T14:51:30.548Z",
+  "updatedAt": "2026-12-01T14:56:06.796Z",
   "img_url": "2024/12/mixcollage-09-dec-2024-12-25-am-4035.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T14:51:30.548Z",
-    "updatedAtTs": 1796136690,
+    "updatedAt": "2026-12-01T14:56:06.796Z",
+    "updatedAtTs": 1796136966,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796136690,
-        7784
+        1796136966,
+        7743
       ],
       "peak24h": [
         1796050891,
         7862
       ],
       "peak48h": [
-        1795964163,
+        1795964493,
         8063
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795964163,
-          8063
-        ],
         [
           1795964493,
           8063
@@ -2340,6 +2336,10 @@
         [
           1796136690,
           7784
+        ],
+        [
+          1796136966,
+          7743
         ]
       ],
       "hourlyPeak": [
@@ -5731,5 +5731,5 @@
     }
   },
   "peak48h": 8063,
-  "peak48hAt": "2026-11-29T14:56:03.000Z"
+  "peak48hAt": "2026-11-29T15:01:33.000Z"
 }
