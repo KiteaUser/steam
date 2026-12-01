@@ -3,16 +3,16 @@
   "appid": "249050",
   "steamAppid": 249050,
   "name": "Dungeon of the ENDLESS",
-  "players": 45,
+  "players": 43,
   "allTimePeak": 35159,
-  "peak24h": 52,
-  "peak24hAt": "2026-11-30T03:51:19.000Z",
-  "updatedAt": "2026-12-01T03:51:08.583Z",
+  "peak24h": 51,
+  "peak24hAt": "2026-11-30T22:56:16.000Z",
+  "updatedAt": "2026-12-01T03:56:08.381Z",
   "img_url": "2024/11/mixcollage-20-nov-2024-12-24-am-6062.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T03:51:08.583Z",
-    "updatedAtTs": 1796097068,
+    "updatedAt": "2026-12-01T03:56:08.381Z",
+    "updatedAtTs": 1796097368,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796097068,
-        45
+        1796097368,
+        43
       ],
       "peak24h": [
-        1796010679,
-        52
+        1796079376,
+        51
       ],
       "peak48h": [
-        1795924270,
+        1796007359,
         62
       ],
       "allTimePeak": [
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795924270,
-          62
-        ],
-        [
-          1795924568,
-          62
-        ],
         [
           1795924883,
           60
@@ -2348,6 +2340,10 @@
         [
           1796097068,
           45
+        ],
+        [
+          1796097368,
+          43
         ]
       ],
       "hourlyPeak": [
@@ -5907,5 +5903,5 @@
     }
   },
   "peak48h": 62,
-  "peak48hAt": "2026-11-29T03:51:10.000Z"
+  "peak48hAt": "2026-11-30T02:55:59.000Z"
 }
