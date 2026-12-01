@@ -6,13 +6,13 @@
   "players": 1,
   "allTimePeak": 12690,
   "peak24h": 1,
-  "peak24hAt": "2026-11-30T07:36:11.000Z",
-  "updatedAt": "2026-12-01T07:36:00.872Z",
+  "peak24hAt": "2026-11-30T07:41:17.000Z",
+  "updatedAt": "2026-12-01T07:41:03.438Z",
   "img_url": "sharedimages/2024/08/defiance-cover.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T07:36:00.872Z",
-    "updatedAtTs": 1796110560,
+    "updatedAt": "2026-12-01T07:41:03.438Z",
+    "updatedAtTs": 1796110863,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,11 +23,11 @@
     },
     "summary": {
       "current": [
-        1796110560,
+        1796110863,
         1
       ],
       "peak24h": [
-        1796024171,
+        1796024477,
         1
       ],
       "peak48h": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795937765,
-          1
-        ],
         [
           1795938065,
           1
@@ -1035,6 +1031,10 @@
         ],
         [
           1796110560,
+          1
+        ],
+        [
+          1796110863,
           1
         ]
       ],
