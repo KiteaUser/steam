@@ -3,16 +3,16 @@
   "appid": "1911610",
   "steamAppid": 1911610,
   "name": "Windblown",
-  "players": 109,
+  "players": 105,
   "allTimePeak": 10179,
   "peak24h": 150,
   "peak24hAt": "2026-12-01T20:48:01.000Z",
-  "updatedAt": "2026-12-01T21:46:11.620Z",
+  "updatedAt": "2026-12-01T21:51:22.972Z",
   "img_url": "2024/12/mixcollage-14-dec-2024-11-11-am-1936.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T21:46:11.620Z",
-    "updatedAtTs": 1796161571,
+    "updatedAt": "2026-12-01T21:51:22.972Z",
+    "updatedAtTs": 1796161882,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796161571,
-        109
+        1796161882,
+        105
       ],
       "peak24h": [
         1796158081,
         150
       ],
       "peak48h": [
-        1795988774,
-        169
+        1796072512,
+        167
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795988774,
-          169
-        ],
-        [
-          1795989070,
-          158
-        ],
         [
           1795989359,
           158
@@ -2340,6 +2332,10 @@
         [
           1796161571,
           109
+        ],
+        [
+          1796161882,
+          105
         ]
       ],
       "hourlyPeak": [
@@ -5378,6 +5374,6 @@
       ]
     }
   },
-  "peak48h": 169,
-  "peak48hAt": "2026-11-29T21:46:14.000Z"
+  "peak48h": 167,
+  "peak48hAt": "2026-11-30T21:01:52.000Z"
 }

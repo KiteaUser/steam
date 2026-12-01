@@ -3,16 +3,16 @@
   "appid": "745920",
   "steamAppid": 745920,
   "name": "Temtem",
-  "players": 87,
+  "players": 91,
   "allTimePeak": 39572,
   "peak24h": 94,
   "peak24hAt": "2026-11-30T21:56:12.000Z",
-  "updatedAt": "2026-12-01T21:46:11.620Z",
+  "updatedAt": "2026-12-01T21:51:22.972Z",
   "img_url": "2024/12/mixcollage-11-dec-2024-09-20-am-9739.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T21:46:11.620Z",
-    "updatedAtTs": 1796161571,
+    "updatedAt": "2026-12-01T21:51:22.972Z",
+    "updatedAtTs": 1796161882,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796161571,
-        87
+        1796161882,
+        91
       ],
       "peak24h": [
         1796075772,
         94
       ],
       "peak48h": [
-        1795989070,
+        1795989359,
         119
       ],
       "allTimePeak": [
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795988774,
-          118
-        ],
-        [
-          1795989070,
-          119
-        ],
         [
           1795989359,
           119
@@ -2340,6 +2332,10 @@
         [
           1796161571,
           87
+        ],
+        [
+          1796161882,
+          91
         ]
       ],
       "hourlyPeak": [
@@ -5607,5 +5603,5 @@
     }
   },
   "peak48h": 119,
-  "peak48hAt": "2026-11-29T21:51:10.000Z"
+  "peak48hAt": "2026-11-29T21:55:59.000Z"
 }
