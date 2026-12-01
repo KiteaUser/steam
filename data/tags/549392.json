@@ -3,16 +3,16 @@
   "appid": "1371980",
   "steamAppid": 1371980,
   "name": "No Rest for the Wicked",
-  "players": 1224,
+  "players": 1151,
   "allTimePeak": 62997,
   "peak24h": 1442,
   "peak24hAt": "2026-12-01T14:16:31.000Z",
-  "updatedAt": "2026-12-01T16:11:20.603Z",
+  "updatedAt": "2026-12-01T16:16:13.917Z",
   "img_url": "2024/12/mixcollage-12-dec-2024-11-49-pm-1577.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T16:11:20.603Z",
-    "updatedAtTs": 1796141480,
+    "updatedAt": "2026-12-01T16:16:13.917Z",
+    "updatedAtTs": 1796141773,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796141480,
-        1224
+        1796141773,
+        1151
       ],
       "peak24h": [
         1796134591,
         1442
       ],
       "peak48h": [
-        1795968962,
-        1508
+        1795969883,
+        1466
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795968683,
-          1477
-        ],
-        [
-          1795968962,
-          1508
-        ],
         [
           1795969272,
           1462
@@ -2344,6 +2336,10 @@
         [
           1796141480,
           1224
+        ],
+        [
+          1796141773,
+          1151
         ]
       ],
       "hourlyPeak": [
@@ -5406,6 +5402,6 @@
       ]
     }
   },
-  "peak48h": 1508,
-  "peak48hAt": "2026-11-29T16:16:02.000Z"
+  "peak48h": 1466,
+  "peak48hAt": "2026-11-29T16:31:23.000Z"
 }
