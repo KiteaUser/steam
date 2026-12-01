@@ -3,16 +3,16 @@
   "appid": "1636440",
   "steamAppid": 1636440,
   "name": "SILENT HILL: Townfall",
-  "players": 301,
+  "players": 299,
   "allTimePeak": 8360,
   "peak24h": 308,
   "peak24hAt": "2026-12-01T20:01:23.000Z",
-  "updatedAt": "2026-12-01T20:56:07.508Z",
+  "updatedAt": "2026-12-01T21:01:47.341Z",
   "img_url": "2026/06/silent-hill-townfall-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T20:56:07.508Z",
-    "updatedAtTs": 1796158567,
+    "updatedAt": "2026-12-01T21:01:47.341Z",
+    "updatedAtTs": 1796158907,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796158567,
-        301
+        1796158907,
+        299
       ],
       "peak24h": [
         1796155283,
         308
       ],
       "peak48h": [
-        1795986096,
-        491
+        1795986367,
+        481
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795986096,
-          491
-        ],
         [
           1795986367,
           481
@@ -2336,13 +2332,13 @@
         [
           1796158567,
           301
+        ],
+        [
+          1796158907,
+          299
         ]
       ],
       "hourlyPeak": [
-        [
-          1793566800,
-          804
-        ],
         [
           1793570400,
           775
@@ -5026,6 +5022,10 @@
         [
           1795982400,
           497
+        ],
+        [
+          1795986000,
+          491
         ]
       ],
       "dailyPeak": [
@@ -5194,6 +5194,6 @@
       ]
     }
   },
-  "peak48h": 491,
-  "peak48hAt": "2026-11-29T21:01:36.000Z"
+  "peak48h": 481,
+  "peak48hAt": "2026-11-29T21:06:07.000Z"
 }

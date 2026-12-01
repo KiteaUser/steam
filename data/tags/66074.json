@@ -3,16 +3,16 @@
   "appid": "1172380",
   "steamAppid": 1172380,
   "name": "STAR WARS Jedi: Fallen Order",
-  "players": 1065,
+  "players": 1011,
   "allTimePeak": 46550,
-  "peak24h": 1077,
-  "peak24hAt": "2026-11-30T20:56:22.000Z",
-  "updatedAt": "2026-12-01T20:56:07.508Z",
+  "peak24h": 1074,
+  "peak24hAt": "2026-12-01T20:21:58.000Z",
+  "updatedAt": "2026-12-01T21:01:47.341Z",
   "img_url": "2025/02/star-wars-jedi-fallen-order-tag-cover-1.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T20:56:07.508Z",
-    "updatedAtTs": 1796158567,
+    "updatedAt": "2026-12-01T21:01:47.341Z",
+    "updatedAtTs": 1796158907,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796158567,
-        1065
+        1796158907,
+        1011
       ],
       "peak24h": [
-        1796072182,
-        1077
+        1796156518,
+        1074
       ],
       "peak48h": [
-        1795986096,
-        1410
+        1795986367,
+        1395
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795986096,
-          1410
-        ],
         [
           1795986367,
           1395
@@ -2336,13 +2332,13 @@
         [
           1796158567,
           1065
+        ],
+        [
+          1796158907,
+          1011
         ]
       ],
       "hourlyPeak": [
-        [
-          1793566800,
-          868
-        ],
         [
           1793570400,
           783
@@ -5026,6 +5022,10 @@
         [
           1795982400,
           1491
+        ],
+        [
+          1795986000,
+          1410
         ]
       ],
       "dailyPeak": [
@@ -5610,6 +5610,6 @@
       ]
     }
   },
-  "peak48h": 1410,
-  "peak48hAt": "2026-11-29T21:01:36.000Z"
+  "peak48h": 1395,
+  "peak48hAt": "2026-11-29T21:06:07.000Z"
 }

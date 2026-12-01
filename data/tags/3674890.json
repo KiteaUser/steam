@@ -3,16 +3,16 @@
   "appid": "3948120",
   "steamAppid": 3948120,
   "name": "Scritchy Scratchy",
-  "players": 1040,
+  "players": 1036,
   "allTimePeak": 23881,
   "peak24h": 1193,
   "peak24hAt": "2026-11-30T21:01:52.000Z",
-  "updatedAt": "2026-12-01T20:56:07.508Z",
+  "updatedAt": "2026-12-01T21:01:47.341Z",
   "img_url": "2026/03/scritchy-scratchy-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T20:56:07.508Z",
-    "updatedAtTs": 1796158567,
+    "updatedAt": "2026-12-01T21:01:47.341Z",
+    "updatedAtTs": 1796158907,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796158567,
-        1040
+        1796158907,
+        1036
       ],
       "peak24h": [
         1796072512,
         1193
       ],
       "peak48h": [
-        1795986096,
-        1372
+        1795986367,
+        1359
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795986096,
-          1372
-        ],
         [
           1795986367,
           1359
@@ -2336,13 +2332,13 @@
         [
           1796158567,
           1040
+        ],
+        [
+          1796158907,
+          1036
         ]
       ],
       "hourlyPeak": [
-        [
-          1793566800,
-          1599
-        ],
         [
           1793570400,
           1616
@@ -5026,6 +5022,10 @@
         [
           1795982400,
           1356
+        ],
+        [
+          1795986000,
+          1372
         ]
       ],
       "dailyPeak": [
@@ -5306,6 +5306,6 @@
       ]
     }
   },
-  "peak48h": 1372,
-  "peak48hAt": "2026-11-29T21:01:36.000Z"
+  "peak48h": 1359,
+  "peak48hAt": "2026-11-29T21:06:07.000Z"
 }

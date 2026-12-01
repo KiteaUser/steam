@@ -3,16 +3,16 @@
   "appid": "2255370",
   "steamAppid": 2255370,
   "name": "Directive 8020",
-  "players": 21,
+  "players": 24,
   "allTimePeak": 3021,
   "peak24h": 35,
   "peak24hAt": "2026-11-30T21:36:16.000Z",
-  "updatedAt": "2026-12-01T20:56:07.508Z",
+  "updatedAt": "2026-12-01T21:01:47.341Z",
   "img_url": "2025/02/directive-8020-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T20:56:07.508Z",
-    "updatedAtTs": 1796158567,
+    "updatedAt": "2026-12-01T21:01:47.341Z",
+    "updatedAtTs": 1796158907,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796158567,
-        21
+        1796158907,
+        24
       ],
       "peak24h": [
         1796074576,
         35
       ],
       "peak48h": [
-        1795986096,
-        41
+        1795986367,
+        39
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795986096,
-          41
-        ],
         [
           1795986367,
           39
@@ -2336,13 +2332,13 @@
         [
           1796158567,
           21
+        ],
+        [
+          1796158907,
+          24
         ]
       ],
       "hourlyPeak": [
-        [
-          1793566800,
-          139
-        ],
         [
           1793570400,
           134
@@ -5026,6 +5022,10 @@
         [
           1795982400,
           47
+        ],
+        [
+          1795986000,
+          41
         ]
       ],
       "dailyPeak": [
@@ -5298,6 +5298,6 @@
       ]
     }
   },
-  "peak48h": 41,
-  "peak48hAt": "2026-11-29T21:01:36.000Z"
+  "peak48h": 39,
+  "peak48hAt": "2026-11-29T21:06:07.000Z"
 }

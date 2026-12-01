@@ -3,16 +3,16 @@
   "appid": "49540",
   "steamAppid": 49540,
   "name": "Aliens: Colonial Marines",
-  "players": 24,
+  "players": 21,
   "allTimePeak": 13266,
   "peak24h": 37,
   "peak24hAt": "2026-11-30T21:16:16.000Z",
-  "updatedAt": "2026-12-01T20:56:07.508Z",
+  "updatedAt": "2026-12-01T21:01:47.341Z",
   "img_url": "2024/12/mixcollage-09-dec-2024-03-04-am-5474.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T20:56:07.508Z",
-    "updatedAtTs": 1796158567,
+    "updatedAt": "2026-12-01T21:01:47.341Z",
+    "updatedAtTs": 1796158907,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796158567,
-        24
+        1796158907,
+        21
       ],
       "peak24h": [
         1796073376,
         37
       ],
       "peak48h": [
-        1795986096,
+        1795986367,
         61
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795986096,
-          61
-        ],
         [
           1795986367,
           61
@@ -2336,13 +2332,13 @@
         [
           1796158567,
           24
+        ],
+        [
+          1796158907,
+          21
         ]
       ],
       "hourlyPeak": [
-        [
-          1793566800,
-          26
-        ],
         [
           1793570400,
           22
@@ -5026,6 +5022,10 @@
         [
           1795982400,
           55
+        ],
+        [
+          1795986000,
+          61
         ]
       ],
       "dailyPeak": [
@@ -5935,5 +5935,5 @@
     }
   },
   "peak48h": 61,
-  "peak48hAt": "2026-11-29T21:01:36.000Z"
+  "peak48hAt": "2026-11-29T21:06:07.000Z"
 }
