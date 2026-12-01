@@ -5,14 +5,14 @@
   "name": "MISERY",
   "players": 1064,
   "allTimePeak": 18585,
-  "peak24h": 1192,
-  "peak24hAt": "2026-11-30T19:36:20.000Z",
-  "updatedAt": "2026-12-01T19:36:11.856Z",
+  "peak24h": 1167,
+  "peak24hAt": "2026-11-30T19:41:19.000Z",
+  "updatedAt": "2026-12-01T19:41:13.461Z",
   "img_url": "2025/07/misery-tag-image.jpeg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T19:36:11.856Z",
-    "updatedAtTs": 1796153771,
+    "updatedAt": "2026-12-01T19:41:13.461Z",
+    "updatedAtTs": 1796154073,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,12 +23,12 @@
     },
     "summary": {
       "current": [
-        1796153771,
+        1796154073,
         1064
       ],
       "peak24h": [
-        1796067380,
-        1192
+        1796067679,
+        1167
       ],
       "peak48h": [
         1795982475,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795981267,
-          1661
-        ],
         [
           1795981569,
           1715
@@ -2335,6 +2331,10 @@
         ],
         [
           1796153771,
+          1064
+        ],
+        [
+          1796154073,
           1064
         ]
       ],
