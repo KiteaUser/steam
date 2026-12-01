@@ -3,16 +3,16 @@
   "appid": "8870",
   "steamAppid": 8870,
   "name": "BioShock Infinite",
-  "players": 137,
+  "players": 127,
   "allTimePeak": 65332,
   "peak24h": 272,
   "peak24hAt": "2026-11-30T17:56:08.000Z",
-  "updatedAt": "2026-12-01T07:51:23.983Z",
+  "updatedAt": "2026-12-01T07:56:20.023Z",
   "img_url": "2022/09/bioshock-infinite.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T07:51:23.983Z",
-    "updatedAtTs": 1796111483,
+    "updatedAt": "2026-12-01T07:56:20.023Z",
+    "updatedAtTs": 1796111780,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1796111483,
-        137
+        1796111780,
+        127
       ],
       "peak24h": [
         1796061368,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795938961,
-          195
-        ],
         [
           1795939277,
           195
@@ -2344,6 +2340,10 @@
         [
           1796111483,
           137
+        ],
+        [
+          1796111780,
+          127
         ]
       ],
       "hourlyPeak": [
