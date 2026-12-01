@@ -3,16 +3,16 @@
   "appid": "238320",
   "steamAppid": 238320,
   "name": "Outlast",
-  "players": 418,
+  "players": 417,
   "allTimePeak": 11827,
-  "peak24h": 457,
-  "peak24hAt": "2026-11-30T20:01:33.000Z",
-  "updatedAt": "2026-12-01T20:01:23.900Z",
+  "peak24h": 455,
+  "peak24hAt": "2026-12-01T18:36:06.000Z",
+  "updatedAt": "2026-12-01T20:06:06.187Z",
   "img_url": "2024/12/mixcollage-04-dec-2024-08-05-pm-8837.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T20:01:23.900Z",
-    "updatedAtTs": 1796155283,
+    "updatedAt": "2026-12-01T20:06:06.187Z",
+    "updatedAtTs": 1796155566,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796155283,
-        418
+        1796155566,
+        417
       ],
       "peak24h": [
-        1796068893,
-        457
+        1796150166,
+        455
       ],
       "peak48h": [
-        1795982766,
+        1795983070,
         626
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795982766,
-          626
-        ],
         [
           1795983070,
           626
@@ -2336,6 +2332,10 @@
         [
           1796155283,
           418
+        ],
+        [
+          1796155566,
+          417
         ]
       ],
       "hourlyPeak": [
@@ -5911,5 +5911,5 @@
     }
   },
   "peak48h": 626,
-  "peak48hAt": "2026-11-29T20:06:06.000Z"
+  "peak48hAt": "2026-11-29T20:11:10.000Z"
 }
