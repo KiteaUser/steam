@@ -3,16 +3,16 @@
   "appid": "637090",
   "steamAppid": 637090,
   "name": "BATTLETECH",
-  "players": 1065,
+  "players": 1037,
   "allTimePeak": 35767,
   "peak24h": 1203,
   "peak24hAt": "2026-12-01T21:08:29.000Z",
-  "updatedAt": "2026-12-01T23:16:25.067Z",
+  "updatedAt": "2026-12-01T23:21:57.100Z",
   "img_url": "2024/12/mixcollage-11-dec-2024-08-55-am-5587.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T23:16:25.067Z",
-    "updatedAtTs": 1796166985,
+    "updatedAt": "2026-12-01T23:21:57.100Z",
+    "updatedAtTs": 1796167317,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796166985,
-        1065
+        1796167317,
+        1037
       ],
       "peak24h": [
         1796159309,
         1203
       ],
       "peak48h": [
-        1795994490,
+        1795994761,
         1363
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795994490,
-          1363
-        ],
         [
           1795994761,
           1363
@@ -2336,6 +2332,10 @@
         [
           1796166985,
           1065
+        ],
+        [
+          1796167317,
+          1037
         ]
       ],
       "hourlyPeak": [
@@ -5731,5 +5731,5 @@
     }
   },
   "peak48h": 1363,
-  "peak48hAt": "2026-11-29T23:21:30.000Z"
+  "peak48hAt": "2026-11-29T23:26:01.000Z"
 }
