@@ -3,16 +3,16 @@
   "appid": "294040",
   "steamAppid": 294040,
   "name": "Loot Hero DX",
-  "players": 2,
+  "players": 1,
   "allTimePeak": 14306,
   "peak24h": 2,
   "peak24hAt": "2026-11-30T12:11:11.000Z",
-  "updatedAt": "2026-12-01T02:06:00.580Z",
+  "updatedAt": "2026-12-01T02:11:17.310Z",
   "img_url": "2025/04/mixcollage-04-apr-2025-12-13-pm-1617.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T02:06:00.580Z",
-    "updatedAtTs": 1796090760,
+    "updatedAt": "2026-12-01T02:11:17.310Z",
+    "updatedAtTs": 1796091077,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796090760,
-        2
+        1796091077,
+        1
       ],
       "peak24h": [
         1796040671,
         2
       ],
       "peak48h": [
-        1795918271,
+        1795918866,
         2
       ],
       "allTimePeak": [
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795917974,
-          1
-        ],
-        [
-          1795918271,
-          2
-        ],
         [
           1795918580,
           1
@@ -748,6 +740,10 @@
         [
           1796090760,
           2
+        ],
+        [
+          1796091077,
+          1
         ]
       ],
       "hourlyPeak": [
@@ -1662,6 +1658,10 @@
         [
           1795899600,
           1
+        ],
+        [
+          1795917600,
+          2
         ]
       ],
       "dailyPeak": [
@@ -2451,5 +2451,5 @@
     }
   },
   "peak48h": 2,
-  "peak48hAt": "2026-11-29T02:11:11.000Z"
+  "peak48hAt": "2026-11-29T02:21:06.000Z"
 }

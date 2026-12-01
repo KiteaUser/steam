@@ -3,16 +3,16 @@
   "appid": "930210",
   "steamAppid": 930210,
   "name": "HuniePop 2: Double Date",
-  "players": 69,
+  "players": 65,
   "allTimePeak": 15388,
   "peak24h": 91,
   "peak24hAt": "2026-11-30T02:46:01.000Z",
-  "updatedAt": "2026-12-01T02:06:00.580Z",
+  "updatedAt": "2026-12-01T02:11:17.310Z",
   "img_url": "",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T02:06:00.580Z",
-    "updatedAtTs": 1796090760,
+    "updatedAt": "2026-12-01T02:11:17.310Z",
+    "updatedAtTs": 1796091077,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796090760,
-        69
+        1796091077,
+        65
       ],
       "peak24h": [
         1796006761,
         91
       ],
       "peak48h": [
-        1795918271,
+        1795930864,
         99
       ],
       "allTimePeak": [
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795917974,
-          96
-        ],
-        [
-          1795918271,
-          99
-        ],
         [
           1795918580,
           96
@@ -2348,6 +2340,10 @@
         [
           1796090760,
           69
+        ],
+        [
+          1796091077,
+          65
         ]
       ],
       "hourlyPeak": [
@@ -5563,5 +5559,5 @@
     }
   },
   "peak48h": 99,
-  "peak48hAt": "2026-11-29T02:11:11.000Z"
+  "peak48hAt": "2026-11-29T05:41:04.000Z"
 }
