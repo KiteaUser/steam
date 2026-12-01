@@ -3,16 +3,16 @@
   "appid": "2709570",
   "steamAppid": 2709570,
   "name": "Supermarket Together",
-  "players": 5052,
+  "players": 4927,
   "allTimePeak": 47836,
   "peak24h": 6151,
   "peak24hAt": "2026-12-01T14:31:47.000Z",
-  "updatedAt": "2026-12-01T16:01:40.422Z",
+  "updatedAt": "2026-12-01T16:06:17.354Z",
   "img_url": "2024/11/mixcollage-29-nov-2024-03-05-am-2650.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T16:01:40.422Z",
-    "updatedAtTs": 1796140900,
+    "updatedAt": "2026-12-01T16:06:17.354Z",
+    "updatedAtTs": 1796141177,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796140900,
-        5052
+        1796141177,
+        4927
       ],
       "peak24h": [
         1796135507,
         6151
       ],
       "peak48h": [
-        1795968367,
-        6677
+        1795968683,
+        6474
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795968367,
-          6677
-        ],
         [
           1795968683,
           6474
@@ -2340,6 +2336,10 @@
         [
           1796140900,
           5052
+        ],
+        [
+          1796141177,
+          4927
         ]
       ],
       "hourlyPeak": [
@@ -5029,7 +5029,7 @@
         ],
         [
           1795968000,
-          6626
+          6677
         ]
       ],
       "dailyPeak": [
@@ -5386,6 +5386,6 @@
       ]
     }
   },
-  "peak48h": 6677,
-  "peak48hAt": "2026-11-29T16:06:07.000Z"
+  "peak48h": 6474,
+  "peak48hAt": "2026-11-29T16:11:23.000Z"
 }
