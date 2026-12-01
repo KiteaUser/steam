@@ -3,16 +3,16 @@
   "appid": "205100",
   "steamAppid": 205100,
   "name": "Dishonored",
-  "players": 537,
+  "players": 546,
   "allTimePeak": 19938,
   "peak24h": 603,
   "peak24hAt": "2026-11-30T21:31:19.000Z",
-  "updatedAt": "2026-12-01T21:13:20.440Z",
+  "updatedAt": "2026-12-01T21:16:14.568Z",
   "img_url": "2024/12/mixcollage-08-dec-2024-07-04-pm-4062-1.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T21:13:20.440Z",
-    "updatedAtTs": 1796159600,
+    "updatedAt": "2026-12-01T21:16:14.568Z",
+    "updatedAtTs": 1796159774,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796159600,
-        537
+        1796159774,
+        546
       ],
       "peak24h": [
         1796074279,
         603
       ],
       "peak48h": [
-        1795986963,
-        818
+        1795987264,
+        787
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795986963,
-          818
-        ],
         [
           1795987264,
           787
@@ -2336,6 +2332,10 @@
         [
           1796159600,
           537
+        ],
+        [
+          1796159774,
+          546
         ]
       ],
       "hourlyPeak": [
@@ -5950,6 +5950,6 @@
       ]
     }
   },
-  "peak48h": 818,
-  "peak48hAt": "2026-11-29T21:16:03.000Z"
+  "peak48h": 787,
+  "peak48hAt": "2026-11-29T21:21:04.000Z"
 }

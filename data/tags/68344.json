@@ -3,16 +3,16 @@
   "appid": "858810",
   "steamAppid": 858810,
   "name": "Dawn of Man",
-  "players": 360,
+  "players": 329,
   "allTimePeak": 23864,
   "peak24h": 361,
   "peak24hAt": "2026-12-01T20:21:58.000Z",
-  "updatedAt": "2026-12-01T21:13:20.440Z",
+  "updatedAt": "2026-12-01T21:16:14.568Z",
   "img_url": "2024/12/mixcollage-13-dec-2024-10-54-am-1065.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T21:13:20.440Z",
-    "updatedAtTs": 1796159600,
+    "updatedAt": "2026-12-01T21:16:14.568Z",
+    "updatedAtTs": 1796159774,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796159600,
-        360
+        1796159774,
+        329
       ],
       "peak24h": [
         1796156518,
         361
       ],
       "peak48h": [
-        1795986963,
+        1795987264,
         381
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795986963,
-          381
-        ],
         [
           1795987264,
           381
@@ -2336,6 +2332,10 @@
         [
           1796159600,
           360
+        ],
+        [
+          1796159774,
+          329
         ]
       ],
       "hourlyPeak": [
@@ -5643,5 +5643,5 @@
     }
   },
   "peak48h": 381,
-  "peak48hAt": "2026-11-29T21:16:03.000Z"
+  "peak48hAt": "2026-11-29T21:21:04.000Z"
 }
