@@ -7,12 +7,12 @@
   "allTimePeak": 12674,
   "peak24h": 1100,
   "peak24hAt": "2026-12-01T14:21:16.000Z",
-  "updatedAt": "2026-12-01T18:36:06.262Z",
+  "updatedAt": "2026-12-01T18:42:06.769Z",
   "img_url": "2026/02/humanitz-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T18:36:06.262Z",
-    "updatedAtTs": 1796150166,
+    "updatedAt": "2026-12-01T18:42:06.769Z",
+    "updatedAtTs": 1796150526,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,7 +23,7 @@
     },
     "summary": {
       "current": [
-        1796150166,
+        1796150526,
         874
       ],
       "peak24h": [
@@ -31,8 +31,8 @@
         1100
       ],
       "peak48h": [
-        1795977684,
-        1263
+        1795978265,
+        1260
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795977684,
-          1263
-        ],
         [
           1795977974,
           1245
@@ -2335,6 +2331,10 @@
         ],
         [
           1796150166,
+          874
+        ],
+        [
+          1796150526,
           874
         ]
       ],
@@ -5426,6 +5426,6 @@
       ]
     }
   },
-  "peak48h": 1263,
-  "peak48hAt": "2026-11-29T18:41:24.000Z"
+  "peak48h": 1260,
+  "peak48hAt": "2026-11-29T18:51:05.000Z"
 }
