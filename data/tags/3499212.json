@@ -3,16 +3,16 @@
   "appid": "3363680",
   "steamAppid": 3363680,
   "name": "EverSiege: Untold Ages",
-  "players": 21,
+  "players": 23,
   "allTimePeak": 3411,
   "peak24h": 32,
   "peak24hAt": "2026-11-30T19:36:20.000Z",
-  "updatedAt": "2026-12-01T18:31:24.533Z",
+  "updatedAt": "2026-12-01T18:36:06.262Z",
   "img_url": "2026/03/eversiege-untold-ages-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T18:31:24.533Z",
-    "updatedAtTs": 1796149884,
+    "updatedAt": "2026-12-01T18:36:06.262Z",
+    "updatedAtTs": 1796150166,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796149884,
-        21
+        1796150166,
+        23
       ],
       "peak24h": [
         1796067380,
         32
       ],
       "peak48h": [
-        1795977360,
-        48
+        1795978560,
+        40
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795977360,
-          48
-        ],
         [
           1795977684,
           39
@@ -2336,6 +2332,10 @@
         [
           1796149884,
           21
+        ],
+        [
+          1796150166,
+          23
         ]
       ],
       "hourlyPeak": [
@@ -5306,6 +5306,6 @@
       ]
     }
   },
-  "peak48h": 48,
-  "peak48hAt": "2026-11-29T18:36:00.000Z"
+  "peak48h": 40,
+  "peak48hAt": "2026-11-29T18:56:00.000Z"
 }

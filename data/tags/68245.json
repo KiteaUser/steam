@@ -3,16 +3,16 @@
   "appid": "24240",
   "steamAppid": 24240,
   "name": "PAYDAY: The Heist",
-  "players": 65,
+  "players": 61,
   "allTimePeak": 50316,
   "peak24h": 71,
   "peak24hAt": "2026-12-01T16:06:17.000Z",
-  "updatedAt": "2026-12-01T18:31:24.533Z",
+  "updatedAt": "2026-12-01T18:36:06.262Z",
   "img_url": "2024/12/mixcollage-05-dec-2024-02-36-am-3809.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T18:31:24.533Z",
-    "updatedAtTs": 1796149884,
+    "updatedAt": "2026-12-01T18:36:06.262Z",
+    "updatedAtTs": 1796150166,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796149884,
-        65
+        1796150166,
+        61
       ],
       "peak24h": [
         1796141177,
         71
       ],
       "peak48h": [
-        1795977360,
+        1795977684,
         84
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795977360,
-          84
-        ],
         [
           1795977684,
           84
@@ -2336,6 +2332,10 @@
         [
           1796149884,
           65
+        ],
+        [
+          1796150166,
+          61
         ]
       ],
       "hourlyPeak": [
@@ -5963,5 +5963,5 @@
     }
   },
   "peak48h": 84,
-  "peak48hAt": "2026-11-29T18:36:00.000Z"
+  "peak48hAt": "2026-11-29T18:41:24.000Z"
 }
