@@ -3,16 +3,16 @@
   "appid": "3357650",
   "steamAppid": 3357650,
   "name": "Pragmata",
-  "players": 452,
+  "players": 438,
   "allTimePeak": 68687,
   "peak24h": 665,
   "peak24hAt": "2026-12-01T14:36:09.000Z",
-  "updatedAt": "2026-12-01T23:01:23.699Z",
+  "updatedAt": "2026-12-01T23:08:16.304Z",
   "img_url": "2025/06/pragmata-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T23:01:23.699Z",
-    "updatedAtTs": 1796166083,
+    "updatedAt": "2026-12-01T23:08:16.304Z",
+    "updatedAtTs": 1796166496,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796166083,
-        452
+        1796166496,
+        438
       ],
       "peak24h": [
         1796135769,
         665
       ],
       "peak48h": [
-        1795993293,
-        670
+        1796135769,
+        665
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795993293,
-          670
-        ],
-        [
-          1795993583,
-          655
-        ],
         [
           1795993877,
           619
@@ -2340,6 +2332,10 @@
         [
           1796166083,
           452
+        ],
+        [
+          1796166496,
+          438
         ]
       ],
       "hourlyPeak": [
@@ -5026,6 +5022,10 @@
         [
           1795989600,
           733
+        ],
+        [
+          1795993200,
+          670
         ]
       ],
       "dailyPeak": [
@@ -5302,6 +5302,6 @@
       ]
     }
   },
-  "peak48h": 670,
-  "peak48hAt": "2026-11-29T23:01:33.000Z"
+  "peak48h": 665,
+  "peak48hAt": "2026-12-01T14:36:09.000Z"
 }
