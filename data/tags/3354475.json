@@ -3,16 +3,16 @@
   "appid": "99900",
   "steamAppid": 99900,
   "name": "Spiral Knights",
-  "players": 248,
+  "players": 252,
   "allTimePeak": 13143,
   "peak24h": 363,
   "peak24hAt": "2026-11-30T21:11:10.000Z",
-  "updatedAt": "2026-12-01T20:51:09.436Z",
+  "updatedAt": "2026-12-01T20:56:07.508Z",
   "img_url": "2025/01/mixcollage-02-jan-2025-06-48-pm-6256.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T20:51:09.436Z",
-    "updatedAtTs": 1796158269,
+    "updatedAt": "2026-12-01T20:56:07.508Z",
+    "updatedAtTs": 1796158567,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796158269,
-        248
+        1796158567,
+        252
       ],
       "peak24h": [
         1796073070,
         363
       ],
       "peak48h": [
-        1795985764,
+        1795986096,
         390
       ],
       "allTimePeak": [
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795985472,
-          382
-        ],
-        [
-          1795985764,
-          390
-        ],
         [
           1795986096,
           390
@@ -2340,6 +2332,10 @@
         [
           1796158269,
           248
+        ],
+        [
+          1796158567,
+          252
         ]
       ],
       "hourlyPeak": [
@@ -5029,7 +5025,7 @@
         ],
         [
           1795982400,
-          389
+          390
         ]
       ],
       "dailyPeak": [
@@ -5967,5 +5963,5 @@
     }
   },
   "peak48h": 390,
-  "peak48hAt": "2026-11-29T20:56:04.000Z"
+  "peak48hAt": "2026-11-29T21:01:36.000Z"
 }
