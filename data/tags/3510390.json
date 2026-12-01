@@ -3,16 +3,16 @@
   "appid": "207890",
   "steamAppid": 207890,
   "name": "Football Manager 2013",
-  "players": 64,
+  "players": 63,
   "allTimePeak": 87719,
   "peak24h": 199,
   "peak24hAt": "2026-11-30T20:01:33.000Z",
-  "updatedAt": "2026-12-01T05:55:56.766Z",
+  "updatedAt": "2026-12-01T06:01:30.845Z",
   "img_url": "2025/07/football-manager-2013.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T05:55:56.766Z",
-    "updatedAtTs": 1796104556,
+    "updatedAt": "2026-12-01T06:01:30.845Z",
+    "updatedAtTs": 1796104890,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1796104556,
-        64
+        1796104890,
+        63
       ],
       "peak24h": [
         1796068893,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795931763,
-          77
-        ],
-        [
-          1795932087,
-          74
-        ],
         [
           1795932354,
           75
@@ -2348,13 +2340,13 @@
         [
           1796104556,
           64
+        ],
+        [
+          1796104890,
+          63
         ]
       ],
       "hourlyPeak": [
-        [
-          1793512800,
-          92
-        ],
         [
           1793516400,
           109
@@ -5037,7 +5029,11 @@
         ],
         [
           1795928400,
-          75
+          77
+        ],
+        [
+          1795932000,
+          74
         ]
       ],
       "dailyPeak": [
