@@ -3,16 +3,16 @@
   "appid": "619820",
   "steamAppid": 619820,
   "name": "Heroes of Hammerwatch II",
-  "players": 281,
+  "players": 282,
   "allTimePeak": 21237,
   "peak24h": 375,
   "peak24hAt": "2026-12-01T14:21:16.000Z",
-  "updatedAt": "2026-12-01T22:21:16.461Z",
+  "updatedAt": "2026-12-01T22:25:59.031Z",
   "img_url": "2025/01/mixcollage-22-jan-2025-02-13-am-72.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T22:21:16.461Z",
-    "updatedAtTs": 1796163676,
+    "updatedAt": "2026-12-01T22:25:59.031Z",
+    "updatedAtTs": 1796163959,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796163676,
-        281
+        1796163959,
+        282
       ],
       "peak24h": [
         1796134876,
         375
       ],
       "peak48h": [
-        1795990886,
-        470
+        1795991490,
+        464
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795990886,
-          470
-        ],
         [
           1795991163,
           462
@@ -2340,6 +2336,10 @@
         [
           1796163676,
           281
+        ],
+        [
+          1796163959,
+          282
         ]
       ],
       "hourlyPeak": [
@@ -5366,6 +5366,6 @@
       ]
     }
   },
-  "peak48h": 470,
-  "peak48hAt": "2026-11-29T22:21:26.000Z"
+  "peak48h": 464,
+  "peak48hAt": "2026-11-29T22:31:30.000Z"
 }
