@@ -3,16 +3,16 @@
   "appid": "424370",
   "steamAppid": 424370,
   "name": "Wolcen: Lords of Mayhem",
-  "players": 30,
+  "players": 31,
   "allTimePeak": 127542,
   "peak24h": 39,
   "peak24hAt": "2026-11-30T21:56:12.000Z",
-  "updatedAt": "2026-12-01T21:21:03.719Z",
+  "updatedAt": "2026-12-01T21:26:10.432Z",
   "img_url": "2024/12/mixcollage-04-dec-2024-02-48-am-5164.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T21:21:03.719Z",
-    "updatedAtTs": 1796160063,
+    "updatedAt": "2026-12-01T21:26:10.432Z",
+    "updatedAtTs": 1796160370,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796160063,
-        30
+        1796160370,
+        31
       ],
       "peak24h": [
         1796075772,
         39
       ],
       "peak48h": [
-        1795987264,
+        1796048788,
         44
       ],
       "allTimePeak": [
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795987264,
-          44
-        ],
-        [
-          1795987564,
-          41
-        ],
         [
           1795987888,
           38
@@ -2340,6 +2332,10 @@
         [
           1796160063,
           30
+        ],
+        [
+          1796160370,
+          31
         ]
       ],
       "hourlyPeak": [
@@ -5791,5 +5787,5 @@
     }
   },
   "peak48h": 44,
-  "peak48hAt": "2026-11-29T21:21:04.000Z"
+  "peak48hAt": "2026-11-30T14:26:28.000Z"
 }

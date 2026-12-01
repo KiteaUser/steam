@@ -3,16 +3,16 @@
   "appid": "2582320",
   "steamAppid": 2582320,
   "name": "Mixtape",
-  "players": 15,
+  "players": 20,
   "allTimePeak": 2216,
   "peak24h": 25,
   "peak24hAt": "2026-11-30T22:06:06.000Z",
-  "updatedAt": "2026-12-01T21:21:03.719Z",
+  "updatedAt": "2026-12-01T21:26:10.432Z",
   "img_url": "2024/12/mixcollage-12-dec-2024-09-44-pm-2028.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T21:21:03.719Z",
-    "updatedAtTs": 1796160063,
+    "updatedAt": "2026-12-01T21:26:10.432Z",
+    "updatedAtTs": 1796160370,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796160063,
-        15
+        1796160370,
+        20
       ],
       "peak24h": [
         1796076366,
         25
       ],
       "peak48h": [
-        1795987264,
-        34
+        1795987888,
+        30
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795987264,
-          34
-        ],
-        [
-          1795987564,
-          31
-        ],
         [
           1795987888,
           30
@@ -2340,6 +2332,10 @@
         [
           1796160063,
           15
+        ],
+        [
+          1796160370,
+          20
         ]
       ],
       "hourlyPeak": [
@@ -5302,6 +5298,6 @@
       ]
     }
   },
-  "peak48h": 34,
-  "peak48hAt": "2026-11-29T21:21:04.000Z"
+  "peak48h": 30,
+  "peak48hAt": "2026-11-29T21:31:28.000Z"
 }

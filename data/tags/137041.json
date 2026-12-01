@@ -3,16 +3,16 @@
   "appid": "234140",
   "steamAppid": 234140,
   "name": "Mad Max",
-  "players": 1126,
+  "players": 1108,
   "allTimePeak": 33356,
   "peak24h": 1334,
   "peak24hAt": "2026-12-01T18:42:06.000Z",
-  "updatedAt": "2026-12-01T21:21:03.719Z",
+  "updatedAt": "2026-12-01T21:26:10.432Z",
   "img_url": "2024/12/mixcollage-08-dec-2024-08-05-pm-2609.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T21:21:03.719Z",
-    "updatedAtTs": 1796160063,
+    "updatedAt": "2026-12-01T21:26:10.432Z",
+    "updatedAtTs": 1796160370,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796160063,
-        1126
+        1796160370,
+        1108
       ],
       "peak24h": [
         1796150526,
         1334
       ],
       "peak48h": [
-        1795987264,
-        1454
+        1795988160,
+        1425
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795987264,
-          1454
-        ],
-        [
-          1795987564,
-          1425
-        ],
         [
           1795987888,
           1410
@@ -2340,6 +2332,10 @@
         [
           1796160063,
           1126
+        ],
+        [
+          1796160370,
+          1108
         ]
       ],
       "hourlyPeak": [
@@ -5886,6 +5882,6 @@
       ]
     }
   },
-  "peak48h": 1454,
-  "peak48hAt": "2026-11-29T21:21:04.000Z"
+  "peak48h": 1425,
+  "peak48hAt": "2026-11-29T21:36:00.000Z"
 }
