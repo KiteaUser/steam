@@ -3,16 +3,16 @@
   "appid": "3932890",
   "steamAppid": 3932890,
   "name": "Escape from Tarkov",
-  "players": 32929,
+  "players": 32705,
   "allTimePeak": 47800,
   "peak24h": 33425,
   "peak24hAt": "2026-12-01T14:01:38.000Z",
-  "updatedAt": "2026-12-01T14:26:04.513Z",
+  "updatedAt": "2026-12-01T14:31:47.933Z",
   "img_url": "2024/12/mixcollage-04-dec-2024-07-18-pm-4147.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T14:26:04.513Z",
-    "updatedAtTs": 1796135164,
+    "updatedAt": "2026-12-01T14:31:47.933Z",
+    "updatedAtTs": 1796135507,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796135164,
-        32929
+        1796135507,
+        32705
       ],
       "peak24h": [
         1796133698,
         33425
       ],
       "peak48h": [
-        1795962686,
-        35702
+        1795962962,
+        35436
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795962686,
-          35702
-        ],
         [
           1795962962,
           35436
@@ -2340,6 +2336,10 @@
         [
           1796135164,
           32929
+        ],
+        [
+          1796135507,
+          32705
         ]
       ],
       "hourlyPeak": [
@@ -5326,6 +5326,6 @@
       ]
     }
   },
-  "peak48h": 35702,
-  "peak48hAt": "2026-11-29T14:31:26.000Z"
+  "peak48h": 35436,
+  "peak48hAt": "2026-11-29T14:36:02.000Z"
 }

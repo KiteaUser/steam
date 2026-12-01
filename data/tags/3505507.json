@@ -3,16 +3,16 @@
   "appid": "3527290",
   "steamAppid": 3527290,
   "name": "PEAK",
-  "players": 14626,
+  "players": 14555,
   "allTimePeak": 170759,
   "peak24h": 14675,
   "peak24hAt": "2026-12-01T14:16:31.000Z",
-  "updatedAt": "2026-12-01T14:26:04.513Z",
+  "updatedAt": "2026-12-01T14:31:47.933Z",
   "img_url": "2025/09/peak-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T14:26:04.513Z",
-    "updatedAtTs": 1796135164,
+    "updatedAt": "2026-12-01T14:31:47.933Z",
+    "updatedAtTs": 1796135507,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796135164,
-        14626
+        1796135507,
+        14555
       ],
       "peak24h": [
         1796134591,
         14675
       ],
       "peak48h": [
-        1795962686,
+        1795963278,
         18299
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795962686,
-          18299
-        ],
         [
           1795962962,
           18114
@@ -2340,6 +2336,10 @@
         [
           1796135164,
           14626
+        ],
+        [
+          1796135507,
+          14555
         ]
       ],
       "hourlyPeak": [
@@ -5347,5 +5347,5 @@
     }
   },
   "peak48h": 18299,
-  "peak48hAt": "2026-11-29T14:31:26.000Z"
+  "peak48hAt": "2026-11-29T14:41:18.000Z"
 }

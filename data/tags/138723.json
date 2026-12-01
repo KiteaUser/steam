@@ -3,16 +3,16 @@
   "appid": "1145360",
   "steamAppid": 1145360,
   "name": "Hades",
-  "players": 6832,
+  "players": 6823,
   "allTimePeak": 54240,
   "peak24h": 6832,
   "peak24hAt": "2026-12-01T14:26:04.000Z",
-  "updatedAt": "2026-12-01T14:26:04.513Z",
+  "updatedAt": "2026-12-01T14:31:47.933Z",
   "img_url": "2024/12/mixcollage-07-dec-2024-08-21-am-6673.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T14:26:04.513Z",
-    "updatedAtTs": 1796135164,
+    "updatedAt": "2026-12-01T14:31:47.933Z",
+    "updatedAtTs": 1796135507,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796135164,
-        6832
+        1796135507,
+        6823
       ],
       "peak24h": [
         1796135164,
         6832
       ],
       "peak48h": [
-        1795962686,
+        1795962962,
         7687
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795962686,
-          7687
-        ],
         [
           1795962962,
           7687
@@ -2340,6 +2336,10 @@
         [
           1796135164,
           6832
+        ],
+        [
+          1796135507,
+          6823
         ]
       ],
       "hourlyPeak": [
@@ -5611,5 +5611,5 @@
     }
   },
   "peak48h": 7687,
-  "peak48hAt": "2026-11-29T14:31:26.000Z"
+  "peak48hAt": "2026-11-29T14:36:02.000Z"
 }
