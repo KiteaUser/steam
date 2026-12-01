@@ -3,16 +3,16 @@
   "appid": "2104890",
   "steamAppid": 2104890,
   "name": "RoadCraft",
-  "players": 1851,
+  "players": 1836,
   "allTimePeak": 33761,
   "peak24h": 2062,
   "peak24hAt": "2026-11-30T19:41:19.000Z",
-  "updatedAt": "2026-12-01T18:21:11.140Z",
+  "updatedAt": "2026-12-01T18:25:59.189Z",
   "img_url": "2025/04/roadcraft-tag-image.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T18:21:11.140Z",
-    "updatedAtTs": 1796149271,
+    "updatedAt": "2026-12-01T18:25:59.189Z",
+    "updatedAtTs": 1796149559,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1796149271,
-        1851
+        1796149559,
+        1836
       ],
       "peak24h": [
         1796067679,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795976759,
-          2518
-        ],
         [
           1795977082,
           2509
@@ -2336,6 +2332,10 @@
         [
           1796149271,
           1851
+        ],
+        [
+          1796149559,
+          1836
         ]
       ],
       "hourlyPeak": [
