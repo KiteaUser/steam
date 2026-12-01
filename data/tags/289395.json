@@ -3,16 +3,16 @@
   "appid": "72850",
   "steamAppid": 72850,
   "name": "The Elder Scrolls V: Skyrim",
-  "players": 1528,
+  "players": 1481,
   "allTimePeak": 287411,
   "peak24h": 1610,
-  "peak24hAt": "2026-11-30T21:11:10.000Z",
-  "updatedAt": "2026-12-01T21:08:29.649Z",
+  "peak24hAt": "2026-11-30T21:21:24.000Z",
+  "updatedAt": "2026-12-01T21:13:20.440Z",
   "img_url": "2025/07/skyrim-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T21:08:29.649Z",
-    "updatedAtTs": 1796159309,
+    "updatedAt": "2026-12-01T21:13:20.440Z",
+    "updatedAtTs": 1796159600,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796159309,
-        1528
+        1796159600,
+        1481
       ],
       "peak24h": [
-        1796073070,
+        1796073684,
         1610
       ],
       "peak48h": [
-        1795986669,
+        1795986963,
         1878
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795986669,
-          1878
-        ],
         [
           1795986963,
           1878
@@ -2336,6 +2332,10 @@
         [
           1796159309,
           1528
+        ],
+        [
+          1796159600,
+          1481
         ]
       ],
       "hourlyPeak": [
@@ -5963,5 +5963,5 @@
     }
   },
   "peak48h": 1878,
-  "peak48hAt": "2026-11-29T21:11:09.000Z"
+  "peak48hAt": "2026-11-29T21:16:03.000Z"
 }
