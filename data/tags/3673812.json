@@ -3,16 +3,16 @@
   "appid": "2253100",
   "steamAppid": 2253100,
   "name": "Everwind",
-  "players": 60,
+  "players": 59,
   "allTimePeak": 11022,
   "peak24h": 158,
   "peak24hAt": "2026-11-30T20:21:17.000Z",
-  "updatedAt": "2026-12-01T06:31:18.563Z",
+  "updatedAt": "2026-12-01T06:36:03.973Z",
   "img_url": "2026/03/everwind-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T06:31:18.563Z",
-    "updatedAtTs": 1796106678,
+    "updatedAt": "2026-12-01T06:36:03.973Z",
+    "updatedAtTs": 1796106963,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1796106678,
-        60
+        1796106963,
+        59
       ],
       "peak24h": [
         1796070077,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795934160,
-          92
-        ],
         [
           1795934461,
           92
@@ -2344,6 +2340,10 @@
         [
           1796106678,
           60
+        ],
+        [
+          1796106963,
+          59
         ]
       ],
       "hourlyPeak": [
