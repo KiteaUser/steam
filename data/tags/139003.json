@@ -3,16 +3,16 @@
   "appid": "1167630",
   "steamAppid": 1167630,
   "name": "Teardown",
-  "players": 2418,
+  "players": 2385,
   "allTimePeak": 15172,
   "peak24h": 2647,
   "peak24hAt": "2026-12-01T18:01:34.000Z",
-  "updatedAt": "2026-12-01T19:21:09.825Z",
+  "updatedAt": "2026-12-01T19:27:50.431Z",
   "img_url": "2024/12/mixcollage-04-dec-2024-02-22-am-8016.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T19:21:09.825Z",
-    "updatedAtTs": 1796152869,
+    "updatedAt": "2026-12-01T19:27:50.431Z",
+    "updatedAtTs": 1796153270,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796152869,
-        2418
+        1796153270,
+        2385
       ],
       "peak24h": [
         1796148094,
         2647
       ],
       "peak48h": [
-        1795980079,
-        3246
+        1795980685,
+        3226
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795980079,
-          3246
-        ],
-        [
-          1795980366,
-          3246
-        ],
         [
           1795980685,
           3226
@@ -2340,6 +2332,10 @@
         [
           1796152869,
           2418
+        ],
+        [
+          1796153270,
+          2385
         ]
       ],
       "hourlyPeak": [
@@ -5570,6 +5566,6 @@
       ]
     }
   },
-  "peak48h": 3246,
-  "peak48hAt": "2026-11-29T19:21:19.000Z"
+  "peak48h": 3226,
+  "peak48hAt": "2026-11-29T19:31:25.000Z"
 }
