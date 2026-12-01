@@ -3,16 +3,16 @@
   "appid": "43160",
   "steamAppid": 43160,
   "name": "Metro: Last Light",
-  "players": 186,
+  "players": 182,
   "allTimePeak": 37815,
   "peak24h": 199,
   "peak24hAt": "2026-11-30T16:31:33.000Z",
-  "updatedAt": "2026-12-01T15:16:06.778Z",
+  "updatedAt": "2026-12-01T15:22:17.571Z",
   "img_url": "2025/02/metro-last-light-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T15:16:06.778Z",
-    "updatedAtTs": 1796138166,
+    "updatedAt": "2026-12-01T15:22:17.571Z",
+    "updatedAtTs": 1796138537,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796138166,
-        186
+        1796138537,
+        182
       ],
       "peak24h": [
         1796056293,
         199
       ],
       "peak48h": [
-        1795965662,
+        1795965954,
         241
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795965662,
-          241
-        ],
         [
           1795965954,
           241
@@ -2340,6 +2336,10 @@
         [
           1796138166,
           186
+        ],
+        [
+          1796138537,
+          182
         ]
       ],
       "hourlyPeak": [
@@ -5029,7 +5029,7 @@
         ],
         [
           1795964400,
-          229
+          241
         ]
       ],
       "dailyPeak": [
@@ -5931,5 +5931,5 @@
     }
   },
   "peak48h": 241,
-  "peak48hAt": "2026-11-29T15:21:02.000Z"
+  "peak48hAt": "2026-11-29T15:25:54.000Z"
 }
