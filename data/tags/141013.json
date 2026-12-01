@@ -3,16 +3,16 @@
   "appid": "250320",
   "steamAppid": 250320,
   "name": "The Wolf Among Us",
-  "players": 52,
+  "players": 49,
   "allTimePeak": 14321,
   "peak24h": 61,
   "peak24hAt": "2026-11-30T21:56:12.000Z",
-  "updatedAt": "2026-12-01T21:35:57.629Z",
+  "updatedAt": "2026-12-01T21:42:02.559Z",
   "img_url": "2024/12/mixcollage-11-dec-2024-09-17-am-6127.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T21:35:57.629Z",
-    "updatedAtTs": 1796160957,
+    "updatedAt": "2026-12-01T21:42:02.559Z",
+    "updatedAtTs": 1796161322,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796160957,
-        52
+        1796161322,
+        49
       ],
       "peak24h": [
         1796075772,
         61
       ],
       "peak48h": [
-        1795988160,
-        91
+        1795989683,
+        89
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795988160,
-          91
-        ],
-        [
-          1795988472,
-          89
-        ],
         [
           1795988774,
           85
@@ -2340,6 +2332,10 @@
         [
           1796160957,
           52
+        ],
+        [
+          1796161322,
+          49
         ]
       ],
       "hourlyPeak": [
@@ -5906,6 +5902,6 @@
       ]
     }
   },
-  "peak48h": 91,
-  "peak48hAt": "2026-11-29T21:36:00.000Z"
+  "peak48h": 89,
+  "peak48hAt": "2026-11-29T22:01:23.000Z"
 }

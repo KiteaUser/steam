@@ -3,16 +3,16 @@
   "appid": "3164500",
   "steamAppid": 3164500,
   "name": "Schedule I",
-  "players": 7157,
+  "players": 7135,
   "allTimePeak": 459075,
-  "peak24h": 7502,
-  "peak24hAt": "2026-11-30T21:36:16.000Z",
-  "updatedAt": "2026-12-01T21:35:57.629Z",
+  "peak24h": 7459,
+  "peak24hAt": "2026-11-30T21:51:15.000Z",
+  "updatedAt": "2026-12-01T21:42:02.559Z",
   "img_url": "2025/03/schedule-i-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T21:35:57.629Z",
-    "updatedAtTs": 1796160957,
+    "updatedAt": "2026-12-01T21:42:02.559Z",
+    "updatedAtTs": 1796161322,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796160957,
-        7157
+        1796161322,
+        7135
       ],
       "peak24h": [
-        1796074576,
-        7502
+        1796075475,
+        7459
       ],
       "peak48h": [
-        1795988160,
-        10256
+        1795989070,
+        10028
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795988160,
-          10256
-        ],
-        [
-          1795988472,
-          10256
-        ],
         [
           1795988774,
           10022
@@ -2340,6 +2332,10 @@
         [
           1796160957,
           7157
+        ],
+        [
+          1796161322,
+          7135
         ]
       ],
       "hourlyPeak": [
@@ -5358,6 +5354,6 @@
       ]
     }
   },
-  "peak48h": 10256,
-  "peak48hAt": "2026-11-29T21:36:00.000Z"
+  "peak48h": 10028,
+  "peak48hAt": "2026-11-29T21:51:10.000Z"
 }

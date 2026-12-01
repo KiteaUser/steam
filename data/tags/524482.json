@@ -3,16 +3,16 @@
   "appid": "1128810",
   "steamAppid": 1128810,
   "name": "RISK: Global Domination",
-  "players": 2283,
+  "players": 2279,
   "allTimePeak": 11716,
   "peak24h": 2342,
   "peak24hAt": "2026-12-01T20:48:01.000Z",
-  "updatedAt": "2026-12-01T21:35:57.629Z",
+  "updatedAt": "2026-12-01T21:42:02.559Z",
   "img_url": "2024/11/mixcollage-21-nov-2024-04-10-am-6312.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T21:35:57.629Z",
-    "updatedAtTs": 1796160957,
+    "updatedAt": "2026-12-01T21:42:02.559Z",
+    "updatedAtTs": 1796161322,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796160957,
-        2283
+        1796161322,
+        2279
       ],
       "peak24h": [
         1796158081,
         2342
       ],
       "peak48h": [
-        1795988472,
-        2513
+        1795988774,
+        2463
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795988160,
-          2510
-        ],
-        [
-          1795988472,
-          2513
-        ],
         [
           1795988774,
           2463
@@ -2340,6 +2332,10 @@
         [
           1796160957,
           2283
+        ],
+        [
+          1796161322,
+          2279
         ]
       ],
       "hourlyPeak": [
@@ -5602,6 +5598,6 @@
       ]
     }
   },
-  "peak48h": 2513,
-  "peak48hAt": "2026-11-29T21:41:12.000Z"
+  "peak48h": 2463,
+  "peak48hAt": "2026-11-29T21:46:14.000Z"
 }

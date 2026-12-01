@@ -3,16 +3,16 @@
   "appid": "945360",
   "steamAppid": 945360,
   "name": "Among Us",
-  "players": 5848,
+  "players": 5746,
   "allTimePeak": 447476,
   "peak24h": 6379,
   "peak24hAt": "2026-12-01T20:36:06.000Z",
-  "updatedAt": "2026-12-01T21:35:57.629Z",
+  "updatedAt": "2026-12-01T21:42:02.559Z",
   "img_url": "2024/12/mixcollage-07-dec-2024-07-57-am-5073.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T21:35:57.629Z",
-    "updatedAtTs": 1796160957,
+    "updatedAt": "2026-12-01T21:42:02.559Z",
+    "updatedAtTs": 1796161322,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796160957,
-        5848
+        1796161322,
+        5746
       ],
       "peak24h": [
         1796157366,
         6379
       ],
       "peak48h": [
-        1795988160,
+        1795988774,
         7549
       ],
       "allTimePeak": [
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795988160,
-          7549
-        ],
-        [
-          1795988472,
-          7261
-        ],
         [
           1795988774,
           7549
@@ -2340,6 +2332,10 @@
         [
           1796160957,
           5848
+        ],
+        [
+          1796161322,
+          5746
         ]
       ],
       "hourlyPeak": [
@@ -5663,5 +5659,5 @@
     }
   },
   "peak48h": 7549,
-  "peak48hAt": "2026-11-29T21:36:00.000Z"
+  "peak48hAt": "2026-11-29T21:46:14.000Z"
 }
