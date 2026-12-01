@@ -3,16 +3,16 @@
   "appid": "464920",
   "steamAppid": 464920,
   "name": "Surviving Mars",
-  "players": 265,
+  "players": 262,
   "allTimePeak": 23744,
   "peak24h": 273,
   "peak24hAt": "2026-12-01T20:41:17.000Z",
-  "updatedAt": "2026-12-01T21:31:23.742Z",
+  "updatedAt": "2026-12-01T21:35:57.629Z",
   "img_url": "2024/12/mixcollage-04-dec-2024-02-06-pm-8334.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-01T21:31:23.742Z",
-    "updatedAtTs": 1796160683,
+    "updatedAt": "2026-12-01T21:35:57.629Z",
+    "updatedAtTs": 1796160957,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796160683,
-        265
+        1796160957,
+        262
       ],
       "peak24h": [
         1796157677,
         273
       ],
       "peak48h": [
-        1795987888,
-        292
+        1795988472,
+        281
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795987888,
-          292
-        ],
         [
           1795988160,
           276
@@ -2340,6 +2336,10 @@
         [
           1796160683,
           265
+        ],
+        [
+          1796160957,
+          262
         ]
       ],
       "hourlyPeak": [
@@ -5734,6 +5734,6 @@
       ]
     }
   },
-  "peak48h": 292,
-  "peak48hAt": "2026-11-29T21:31:28.000Z"
+  "peak48h": 281,
+  "peak48hAt": "2026-11-29T21:41:12.000Z"
 }
