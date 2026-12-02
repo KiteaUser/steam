@@ -3,16 +3,16 @@
   "appid": "1599600",
   "steamAppid": 1599600,
   "name": "PlateUp",
-  "players": 1441,
+  "players": 1456,
   "allTimePeak": 12460,
   "peak24h": 1582,
   "peak24hAt": "2026-12-01T14:46:09.000Z",
-  "updatedAt": "2026-12-02T03:11:03.675Z",
+  "updatedAt": "2026-12-02T03:16:16.155Z",
   "img_url": "2024/11/mixcollage-30-nov-2024-08-36-am-6090.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-02T03:11:03.675Z",
-    "updatedAtTs": 1796181063,
+    "updatedAt": "2026-12-02T03:16:16.155Z",
+    "updatedAtTs": 1796181376,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796181063,
-        1441
+        1796181376,
+        1456
       ],
       "peak24h": [
         1796136369,
         1582
       ],
       "peak48h": [
-        1796008279,
-        1700
+        1796009172,
+        1625
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796008279,
-          1700
-        ],
-        [
-          1796008571,
-          1625
-        ],
         [
           1796008869,
           1615
@@ -2332,6 +2324,10 @@
         [
           1796181063,
           1441
+        ],
+        [
+          1796181376,
+          1456
         ]
       ],
       "hourlyPeak": [
@@ -5478,6 +5474,6 @@
       ]
     }
   },
-  "peak48h": 1700,
-  "peak48hAt": "2026-11-30T03:11:19.000Z"
+  "peak48h": 1625,
+  "peak48hAt": "2026-11-30T03:26:12.000Z"
 }

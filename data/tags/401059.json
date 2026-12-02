@@ -3,16 +3,16 @@
   "appid": "1869590",
   "steamAppid": 1869590,
   "name": "Omega Strikers",
-  "players": 97,
+  "players": 84,
   "allTimePeak": 19257,
   "peak24h": 119,
   "peak24hAt": "2026-12-01T13:56:11.000Z",
-  "updatedAt": "2026-12-02T03:11:03.675Z",
+  "updatedAt": "2026-12-02T03:16:16.155Z",
   "img_url": "2024/12/mixcollage-11-dec-2024-12-50-am-5234.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-02T03:11:03.675Z",
-    "updatedAtTs": 1796181063,
+    "updatedAt": "2026-12-02T03:16:16.155Z",
+    "updatedAtTs": 1796181376,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796181063,
-        97
+        1796181376,
+        84
       ],
       "peak24h": [
         1796133371,
         119
       ],
       "peak48h": [
-        1796008571,
-        150
+        1796044877,
+        141
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796008279,
-          133
-        ],
-        [
-          1796008571,
-          150
-        ],
         [
           1796008869,
           124
@@ -2328,6 +2320,10 @@
         [
           1796181063,
           97
+        ],
+        [
+          1796181376,
+          84
         ]
       ],
       "hourlyPeak": [
@@ -5470,6 +5466,6 @@
       ]
     }
   },
-  "peak48h": 150,
-  "peak48hAt": "2026-11-30T03:16:11.000Z"
+  "peak48h": 141,
+  "peak48hAt": "2026-11-30T13:21:17.000Z"
 }
