@@ -3,16 +3,16 @@
   "appid": "2141910",
   "steamAppid": 2141910,
   "name": "Magic: The Gathering Arena",
-  "players": 8993,
+  "players": 9005,
   "allTimePeak": 18047,
   "peak24h": 9258,
-  "peak24hAt": "2026-12-01T22:25:59.000Z",
-  "updatedAt": "2026-12-02T22:21:17.393Z",
+  "peak24hAt": "2026-12-01T22:31:18.000Z",
+  "updatedAt": "2026-12-02T22:26:17.904Z",
   "img_url": "2024/12/mixcollage-05-dec-2024-01-42-pm-222.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-02T22:21:17.393Z",
-    "updatedAtTs": 1796250077,
+    "updatedAt": "2026-12-02T22:26:17.904Z",
+    "updatedAtTs": 1796250377,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796250077,
-        8993
+        1796250377,
+        9005
       ],
       "peak24h": [
-        1796163959,
+        1796164278,
         9258
       ],
       "peak48h": [
-        1796077294,
-        9668
+        1796077877,
+        9634
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796077294,
-          9668
-        ],
-        [
-          1796077570,
-          9660
-        ],
         [
           1796077877,
           9634
@@ -2324,6 +2316,10 @@
         [
           1796250077,
           8993
+        ],
+        [
+          1796250377,
+          9005
         ]
       ],
       "hourlyPeak": [
@@ -5434,6 +5430,6 @@
       ]
     }
   },
-  "peak48h": 9668,
-  "peak48hAt": "2026-11-30T22:21:34.000Z"
+  "peak48h": 9634,
+  "peak48hAt": "2026-11-30T22:31:17.000Z"
 }
