@@ -3,16 +3,16 @@
   "appid": "552990",
   "steamAppid": 552990,
   "name": "World of Warships",
-  "players": 6658,
+  "players": 6585,
   "allTimePeak": 411338,
   "peak24h": 10876,
   "peak24hAt": "2026-12-02T14:31:26.000Z",
-  "updatedAt": "2026-12-02T19:01:35.493Z",
+  "updatedAt": "2026-12-02T19:06:20.356Z",
   "img_url": "2024/08/world-of-warships.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-02T19:01:35.493Z",
-    "updatedAtTs": 1796238095,
+    "updatedAt": "2026-12-02T19:06:20.356Z",
+    "updatedAtTs": 1796238380,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1796238095,
-        6658
+        1796238380,
+        6585
       ],
       "peak24h": [
         1796221886,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796065297,
-          6013
-        ],
-        [
-          1796065579,
-          6013
-        ],
         [
           1796065875,
           5958
@@ -2328,6 +2320,10 @@
         [
           1796238095,
           6658
+        ],
+        [
+          1796238380,
+          6585
         ]
       ],
       "hourlyPeak": [
@@ -5014,6 +5010,10 @@
         [
           1796061600,
           6681
+        ],
+        [
+          1796065200,
+          6013
         ]
       ],
       "dailyPeak": [

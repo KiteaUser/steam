@@ -3,16 +3,16 @@
   "appid": "834910",
   "steamAppid": 834910,
   "name": "ATLAS",
-  "players": 278,
+  "players": 281,
   "allTimePeak": 58939,
-  "peak24h": 279,
-  "peak24hAt": "2026-12-01T19:31:28.000Z",
-  "updatedAt": "2026-12-02T19:01:35.493Z",
+  "peak24h": 281,
+  "peak24hAt": "2026-12-02T19:06:20.000Z",
+  "updatedAt": "2026-12-02T19:06:20.356Z",
   "img_url": "2025/06/atlas-tag-page-cover-art_upscayl_2x_ultramix_balanced.png",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-02T19:01:35.493Z",
-    "updatedAtTs": 1796238095,
+    "updatedAt": "2026-12-02T19:06:20.356Z",
+    "updatedAtTs": 1796238380,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796238095,
-        278
+        1796238380,
+        281
       ],
       "peak24h": [
-        1796153488,
-        279
+        1796238380,
+        281
       ],
       "peak48h": [
-        1796065297,
+        1796066172,
         310
       ],
       "allTimePeak": [
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796065297,
-          310
-        ],
-        [
-          1796065579,
-          310
-        ],
         [
           1796065875,
           302
@@ -2332,6 +2324,10 @@
         [
           1796238095,
           278
+        ],
+        [
+          1796238380,
+          281
         ]
       ],
       "hourlyPeak": [
@@ -5018,6 +5014,10 @@
         [
           1796061600,
           305
+        ],
+        [
+          1796065200,
+          310
         ]
       ],
       "dailyPeak": [
@@ -5651,5 +5651,5 @@
     }
   },
   "peak48h": 310,
-  "peak48hAt": "2026-11-30T19:01:37.000Z"
+  "peak48hAt": "2026-11-30T19:16:12.000Z"
 }
