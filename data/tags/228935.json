@@ -3,16 +3,16 @@
   "appid": "1818750",
   "steamAppid": 1818750,
   "name": "MultiVersus",
-  "players": 6,
+  "players": 8,
   "allTimePeak": 153433,
   "peak24h": 31,
   "peak24hAt": "2026-12-02T00:26:02.000Z",
-  "updatedAt": "2026-12-02T07:21:22.861Z",
+  "updatedAt": "2026-12-02T07:26:20.192Z",
   "img_url": "2024/12/mixcollage-07-dec-2024-08-01-am-3721.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-02T07:21:22.861Z",
-    "updatedAtTs": 1796196082,
+    "updatedAt": "2026-12-02T07:26:20.192Z",
+    "updatedAtTs": 1796196380,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1796196082,
-        6
+        1796196380,
+        8
       ],
       "peak24h": [
         1796171162,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796023571,
-          5
-        ],
         [
           1796023893,
           6
@@ -2328,6 +2324,10 @@
         [
           1796196082,
           6
+        ],
+        [
+          1796196380,
+          8
         ]
       ],
       "hourlyPeak": [
