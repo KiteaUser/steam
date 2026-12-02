@@ -3,16 +3,16 @@
   "appid": "3500390",
   "steamAppid": 3500390,
   "name": "Mega Man Star Force Legacy Collection",
-  "players": 32,
+  "players": 35,
   "allTimePeak": 2851,
   "peak24h": 38,
   "peak24hAt": "2026-12-01T13:06:03.000Z",
-  "updatedAt": "2026-12-02T02:26:08.699Z",
+  "updatedAt": "2026-12-02T02:31:39.745Z",
   "img_url": "2026/01/mega-man-star-force-legacy-collection.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-02T02:26:08.699Z",
-    "updatedAtTs": 1796178368,
+    "updatedAt": "2026-12-02T02:31:39.745Z",
+    "updatedAtTs": 1796178699,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796178368,
-        32
+        1796178699,
+        35
       ],
       "peak24h": [
         1796130363,
         38
       ],
       "peak48h": [
-        1796005882,
+        1796006164,
         39
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796005882,
-          39
-        ],
         [
           1796006164,
           39
@@ -2328,6 +2324,10 @@
         [
           1796178368,
           32
+        ],
+        [
+          1796178699,
+          35
         ]
       ],
       "hourlyPeak": [
@@ -5303,5 +5303,5 @@
     }
   },
   "peak48h": 39,
-  "peak48hAt": "2026-11-30T02:31:22.000Z"
+  "peak48hAt": "2026-11-30T02:36:04.000Z"
 }
