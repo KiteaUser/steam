@@ -7,12 +7,12 @@
   "allTimePeak": 120,
   "peak24h": 5,
   "peak24hAt": "2026-12-01T20:36:06.000Z",
-  "updatedAt": "2026-12-02T15:26:30.644Z",
+  "updatedAt": "2026-12-02T15:31:36.442Z",
   "img_url": "2026/02/aphelion-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-02T15:26:30.644Z",
-    "updatedAtTs": 1796225190,
+    "updatedAt": "2026-12-02T15:31:36.442Z",
+    "updatedAtTs": 1796225496,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,7 +23,7 @@
     },
     "summary": {
       "current": [
-        1796225190,
+        1796225496,
         2
       ],
       "peak24h": [
@@ -31,7 +31,7 @@
         5
       ],
       "peak48h": [
-        1796052692,
+        1796052962,
         5
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796052692,
-          5
-        ],
         [
           1796052962,
           5
@@ -1335,6 +1331,10 @@
         ],
         [
           1796225190,
+          2
+        ],
+        [
+          1796225496,
           2
         ]
       ],
@@ -4095,5 +4095,5 @@
     }
   },
   "peak48h": 5,
-  "peak48hAt": "2026-11-30T15:31:32.000Z"
+  "peak48hAt": "2026-11-30T15:36:02.000Z"
 }
