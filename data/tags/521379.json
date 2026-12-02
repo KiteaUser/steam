@@ -3,16 +3,16 @@
   "appid": "823130",
   "steamAppid": 823130,
   "name": "Totally Accurate Battlegrounds",
-  "players": 39,
+  "players": 32,
   "allTimePeak": 29438,
   "peak24h": 79,
   "peak24hAt": "2026-12-01T14:11:08.000Z",
-  "updatedAt": "2026-12-02T01:21:16.726Z",
+  "updatedAt": "2026-12-02T01:26:14.565Z",
   "img_url": "2024/11/mixcollage-26-nov-2024-11-57-am-504.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-02T01:21:16.726Z",
-    "updatedAtTs": 1796174476,
+    "updatedAt": "2026-12-02T01:26:14.565Z",
+    "updatedAtTs": 1796174774,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796174476,
-        39
+        1796174774,
+        32
       ],
       "peak24h": [
         1796134268,
         79
       ],
       "peak48h": [
-        1796001682,
-        133
+        1796002281,
+        130
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796001682,
-          133
-        ],
-        [
-          1796001961,
-          123
-        ],
         [
           1796002281,
           130
@@ -2336,6 +2328,10 @@
         [
           1796174476,
           39
+        ],
+        [
+          1796174774,
+          32
         ]
       ],
       "hourlyPeak": [
@@ -5025,7 +5021,7 @@
         ],
         [
           1796000400,
-          126
+          133
         ]
       ],
       "dailyPeak": [
@@ -5682,6 +5678,6 @@
       ]
     }
   },
-  "peak48h": 133,
-  "peak48hAt": "2026-11-30T01:21:22.000Z"
+  "peak48h": 130,
+  "peak48hAt": "2026-11-30T01:31:21.000Z"
 }
