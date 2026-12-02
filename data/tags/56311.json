@@ -3,16 +3,16 @@
   "appid": "200710",
   "steamAppid": 200710,
   "name": "Torchlight II",
-  "players": 340,
+  "players": 352,
   "allTimePeak": 54821,
   "peak24h": 382,
   "peak24hAt": "2026-12-01T14:56:06.000Z",
-  "updatedAt": "2026-12-02T14:46:17.812Z",
+  "updatedAt": "2026-12-02T14:51:13.164Z",
   "img_url": "2024/12/mixcollage-06-dec-2024-03-51-pm-7452.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-02T14:46:17.812Z",
-    "updatedAtTs": 1796222777,
+    "updatedAt": "2026-12-02T14:51:13.164Z",
+    "updatedAtTs": 1796223073,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796222777,
-        340
+        1796223073,
+        352
       ],
       "peak24h": [
         1796136966,
         382
       ],
       "peak48h": [
-        1796049982,
+        1796050577,
         395
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796049982,
-          395
-        ],
         [
           1796050287,
           389
@@ -2328,6 +2324,10 @@
         [
           1796222777,
           340
+        ],
+        [
+          1796223073,
+          352
         ]
       ],
       "hourlyPeak": [
@@ -5017,7 +5017,7 @@
         ],
         [
           1796047200,
-          392
+          395
         ]
       ],
       "dailyPeak": [
@@ -5951,5 +5951,5 @@
     }
   },
   "peak48h": 395,
-  "peak48hAt": "2026-11-30T14:46:22.000Z"
+  "peak48hAt": "2026-11-30T14:56:17.000Z"
 }
