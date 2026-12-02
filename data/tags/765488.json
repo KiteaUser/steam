@@ -3,16 +3,16 @@
   "appid": "3070070",
   "steamAppid": 3070070,
   "name": "TCG Card Shop Simulator",
-  "players": 2139,
+  "players": 2111,
   "allTimePeak": 53453,
   "peak24h": 2160,
   "peak24hAt": "2026-12-02T21:11:16.000Z",
-  "updatedAt": "2026-12-02T21:26:06.508Z",
+  "updatedAt": "2026-12-02T21:31:26.476Z",
   "img_url": "2025/03/mixcollage-04-mar-2025-10-11-am-7189.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-02T21:26:06.508Z",
-    "updatedAtTs": 1796246766,
+    "updatedAt": "2026-12-02T21:31:26.476Z",
+    "updatedAtTs": 1796247086,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796246766,
-        2139
+        1796247086,
+        2111
       ],
       "peak24h": [
         1796245876,
         2160
       ],
       "peak48h": [
-        1796074279,
-        2214
+        1796076090,
+        2204
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796074279,
-          2214
-        ],
         [
           1796074576,
           2201
@@ -2320,6 +2316,10 @@
         [
           1796246766,
           2139
+        ],
+        [
+          1796247086,
+          2111
         ]
       ],
       "hourlyPeak": [
@@ -5009,7 +5009,7 @@
         ],
         [
           1796072400,
-          2201
+          2214
         ]
       ],
       "dailyPeak": [
@@ -5366,6 +5366,6 @@
       ]
     }
   },
-  "peak48h": 2214,
-  "peak48hAt": "2026-11-30T21:31:19.000Z"
+  "peak48h": 2204,
+  "peak48hAt": "2026-11-30T22:01:30.000Z"
 }
