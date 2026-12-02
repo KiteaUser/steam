@@ -3,16 +3,16 @@
   "appid": "1104280",
   "steamAppid": 1104280,
   "name": "The Slormancer",
-  "players": 32,
+  "players": 31,
   "allTimePeak": 10989,
   "peak24h": 57,
   "peak24hAt": "2026-12-01T14:56:06.000Z",
-  "updatedAt": "2026-12-02T03:51:10.975Z",
+  "updatedAt": "2026-12-02T03:56:05.621Z",
   "img_url": "2024/11/mixcollage-29-nov-2024-10-37-am-5229.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-02T03:51:10.975Z",
-    "updatedAtTs": 1796183470,
+    "updatedAt": "2026-12-02T03:56:05.621Z",
+    "updatedAtTs": 1796183765,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1796183470,
-        32
+        1796183765,
+        31
       ],
       "peak24h": [
         1796136966,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796010679,
-          34
-        ],
-        [
-          1796010962,
-          32
-        ],
         [
           1796011298,
           32
@@ -2332,6 +2324,10 @@
         [
           1796183470,
           32
+        ],
+        [
+          1796183765,
+          31
         ]
       ],
       "hourlyPeak": [

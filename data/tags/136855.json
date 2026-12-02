@@ -3,16 +3,16 @@
   "appid": "544750",
   "steamAppid": 544750,
   "name": "SOULCALIBUR VI",
-  "players": 137,
+  "players": 148,
   "allTimePeak": 14684,
   "peak24h": 150,
   "peak24hAt": "2026-12-02T02:51:09.000Z",
-  "updatedAt": "2026-12-02T03:51:10.975Z",
+  "updatedAt": "2026-12-02T03:56:05.621Z",
   "img_url": "2022/11/SoulCalibur6TagPage.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-02T03:51:10.975Z",
-    "updatedAtTs": 1796183470,
+    "updatedAt": "2026-12-02T03:56:05.621Z",
+    "updatedAtTs": 1796183765,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796183470,
-        137
+        1796183765,
+        148
       ],
       "peak24h": [
         1796179869,
         150
       ],
       "peak48h": [
-        1796010679,
-        151
+        1796179869,
+        150
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796010679,
-          151
-        ],
-        [
-          1796010962,
-          151
-        ],
         [
           1796011298,
           143
@@ -2340,6 +2332,10 @@
         [
           1796183470,
           137
+        ],
+        [
+          1796183765,
+          148
         ]
       ],
       "hourlyPeak": [
@@ -5670,6 +5666,6 @@
       ]
     }
   },
-  "peak48h": 151,
-  "peak48hAt": "2026-11-30T03:51:19.000Z"
+  "peak48h": 150,
+  "peak48hAt": "2026-12-02T02:51:09.000Z"
 }
