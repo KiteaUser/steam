@@ -3,16 +3,16 @@
   "appid": "2071280",
   "steamAppid": 2071280,
   "name": "Ravenswatch",
-  "players": 1506,
+  "players": 1502,
   "allTimePeak": 10018,
   "peak24h": 1646,
   "peak24hAt": "2026-12-01T20:56:07.000Z",
-  "updatedAt": "2026-12-02T20:46:18.558Z",
+  "updatedAt": "2026-12-02T20:51:09.622Z",
   "img_url": "2024/11/mixcollage-25-nov-2024-04-47-pm-9295.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-02T20:46:18.558Z",
-    "updatedAtTs": 1796244378,
+    "updatedAt": "2026-12-02T20:51:09.622Z",
+    "updatedAtTs": 1796244669,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796244378,
-        1506
+        1796244669,
+        1502
       ],
       "peak24h": [
         1796158567,
         1646
       ],
       "peak48h": [
-        1796071579,
-        1729
+        1796071881,
+        1722
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796071579,
-          1729
-        ],
         [
           1796071881,
           1722
@@ -2324,6 +2320,10 @@
         [
           1796244378,
           1506
+        ],
+        [
+          1796244669,
+          1502
         ]
       ],
       "hourlyPeak": [
@@ -5013,7 +5013,7 @@
         ],
         [
           1796068800,
-          1713
+          1729
         ]
       ],
       "dailyPeak": [
@@ -5438,6 +5438,6 @@
       ]
     }
   },
-  "peak48h": 1729,
-  "peak48hAt": "2026-11-30T20:46:19.000Z"
+  "peak48h": 1722,
+  "peak48hAt": "2026-11-30T20:51:21.000Z"
 }

@@ -3,16 +3,16 @@
   "appid": "2989180",
   "steamAppid": 2989180,
   "name": "Darwin's Paradox",
-  "players": 30,
+  "players": 31,
   "allTimePeak": 221,
-  "peak24h": 30,
-  "peak24hAt": "2026-12-02T18:36:06.000Z",
-  "updatedAt": "2026-12-02T20:46:18.558Z",
+  "peak24h": 31,
+  "peak24hAt": "2026-12-02T20:51:09.000Z",
+  "updatedAt": "2026-12-02T20:51:09.622Z",
   "img_url": "2025/02/darwin-s-paradox-cover-1.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-02T20:46:18.558Z",
-    "updatedAtTs": 1796244378,
+    "updatedAt": "2026-12-02T20:51:09.622Z",
+    "updatedAtTs": 1796244669,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796244378,
-        30
+        1796244669,
+        31
       ],
       "peak24h": [
-        1796236566,
-        30
+        1796244669,
+        31
       ],
       "peak48h": [
-        1796071579,
-        35
+        1796071881,
+        32
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796071579,
-          35
-        ],
         [
           1796071881,
           32
@@ -2332,6 +2328,10 @@
         [
           1796244378,
           30
+        ],
+        [
+          1796244669,
+          31
         ]
       ],
       "hourlyPeak": [
@@ -5302,6 +5302,6 @@
       ]
     }
   },
-  "peak48h": 35,
-  "peak48hAt": "2026-11-30T20:46:19.000Z"
+  "peak48h": 32,
+  "peak48hAt": "2026-11-30T20:51:21.000Z"
 }
