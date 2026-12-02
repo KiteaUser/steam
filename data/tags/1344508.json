@@ -3,16 +3,16 @@
   "appid": "744900",
   "steamAppid": 744900,
   "name": "Dead Frontier 2",
-  "players": 1005,
+  "players": 1024,
   "allTimePeak": 10101,
   "peak24h": 1164,
   "peak24hAt": "2026-12-02T13:56:05.000Z",
-  "updatedAt": "2026-12-02T15:31:36.442Z",
+  "updatedAt": "2026-12-02T15:36:05.283Z",
   "img_url": "2025/02/mixcollage-07-feb-2025-09-59-am-8017.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-02T15:31:36.442Z",
-    "updatedAtTs": 1796225496,
+    "updatedAt": "2026-12-02T15:36:05.283Z",
+    "updatedAtTs": 1796225765,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1796225496,
-        1005
+        1796225765,
+        1024
       ],
       "peak24h": [
         1796219765,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796052962,
-          1044
-        ],
         [
           1796053276,
           1044
@@ -2324,6 +2320,10 @@
         [
           1796225496,
           1005
+        ],
+        [
+          1796225765,
+          1024
         ]
       ],
       "hourlyPeak": [
