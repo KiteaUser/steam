@@ -7,12 +7,12 @@
   "allTimePeak": 11073,
   "peak24h": 640,
   "peak24hAt": "2026-12-02T02:26:08.000Z",
-  "updatedAt": "2026-12-02T03:21:03.697Z",
+  "updatedAt": "2026-12-02T03:25:54.103Z",
   "img_url": "2025/11/vein-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-02T03:21:03.697Z",
-    "updatedAtTs": 1796181663,
+    "updatedAt": "2026-12-02T03:25:54.103Z",
+    "updatedAtTs": 1796181954,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,7 +23,7 @@
     },
     "summary": {
       "current": [
-        1796181663,
+        1796181954,
         582
       ],
       "peak24h": [
@@ -31,8 +31,8 @@
         640
       ],
       "peak48h": [
-        1796008869,
-        652
+        1796071579,
+        640
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796008869,
-          652
-        ],
         [
           1796009172,
           633
@@ -2335,6 +2331,10 @@
         ],
         [
           1796181663,
+          582
+        ],
+        [
+          1796181954,
           582
         ]
       ],
@@ -5330,6 +5330,6 @@
       ]
     }
   },
-  "peak48h": 652,
-  "peak48hAt": "2026-11-30T03:21:09.000Z"
+  "peak48h": 640,
+  "peak48hAt": "2026-11-30T20:46:19.000Z"
 }
