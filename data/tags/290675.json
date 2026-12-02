@@ -3,16 +3,16 @@
   "appid": "22370",
   "steamAppid": 22370,
   "name": "Fallout 3",
-  "players": 303,
+  "players": 299,
   "allTimePeak": 11471,
   "peak24h": 353,
   "peak24hAt": "2026-12-01T20:51:09.000Z",
-  "updatedAt": "2026-12-02T00:26:02.050Z",
+  "updatedAt": "2026-12-02T00:31:20.735Z",
   "img_url": "2024/12/mixcollage-06-dec-2024-09-48-pm-8939.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-02T00:26:02.050Z",
-    "updatedAtTs": 1796171162,
+    "updatedAt": "2026-12-02T00:31:20.735Z",
+    "updatedAtTs": 1796171480,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796171162,
-        303
+        1796171480,
+        299
       ],
       "peak24h": [
         1796158269,
         353
       ],
       "peak48h": [
-        1795998680,
-        395
+        1795999873,
+        386
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1795998680,
-          395
-        ],
         [
           1795998965,
           382
@@ -2336,6 +2332,10 @@
         [
           1796171162,
           303
+        ],
+        [
+          1796171480,
+          299
         ]
       ],
       "hourlyPeak": [
@@ -5025,7 +5025,7 @@
         ],
         [
           1795996800,
-          383
+          395
         ]
       ],
       "dailyPeak": [
@@ -5966,6 +5966,6 @@
       ]
     }
   },
-  "peak48h": 395,
-  "peak48hAt": "2026-11-30T00:31:20.000Z"
+  "peak48h": 386,
+  "peak48hAt": "2026-11-30T00:51:13.000Z"
 }
