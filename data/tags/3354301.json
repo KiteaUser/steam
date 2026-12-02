@@ -3,16 +3,16 @@
   "appid": "209670",
   "steamAppid": 209670,
   "name": "Cortex Command",
-  "players": 8,
+  "players": 9,
   "allTimePeak": 62839,
-  "peak24h": 8,
-  "peak24hAt": "2026-12-01T22:56:14.000Z",
-  "updatedAt": "2026-12-02T16:16:06.331Z",
+  "peak24h": 9,
+  "peak24hAt": "2026-12-02T16:21:15.000Z",
+  "updatedAt": "2026-12-02T16:21:15.683Z",
   "img_url": "2025/01/mixcollage-04-jan-2025-02-56-am-6452.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-02T16:16:06.331Z",
-    "updatedAtTs": 1796228166,
+    "updatedAt": "2026-12-02T16:21:15.683Z",
+    "updatedAtTs": 1796228475,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796228166,
-        8
+        1796228475,
+        9
       ],
       "peak24h": [
-        1796165774,
-        8
+        1796228475,
+        9
       ],
       "peak48h": [
-        1796165774,
-        8
+        1796228475,
+        9
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796055374,
-          3
-        ],
         [
           1796055705,
           3
@@ -2328,6 +2324,10 @@
         [
           1796228166,
           8
+        ],
+        [
+          1796228475,
+          9
         ]
       ],
       "hourlyPeak": [
@@ -5950,6 +5950,6 @@
       ]
     }
   },
-  "peak48h": 8,
-  "peak48hAt": "2026-12-01T22:56:14.000Z"
+  "peak48h": 9,
+  "peak48hAt": "2026-12-02T16:21:15.000Z"
 }
