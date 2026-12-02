@@ -3,16 +3,16 @@
   "appid": "3041230",
   "steamAppid": 3041230,
   "name": "Windrose",
-  "players": 1980,
+  "players": 2003,
   "allTimePeak": 211121,
-  "peak24h": 2100,
-  "peak24hAt": "2026-12-01T20:11:10.000Z",
-  "updatedAt": "2026-12-02T20:11:06.408Z",
+  "peak24h": 2083,
+  "peak24hAt": "2026-12-01T20:26:13.000Z",
+  "updatedAt": "2026-12-02T20:16:19.378Z",
   "img_url": "2026/04/windrose-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-02T20:11:06.408Z",
-    "updatedAtTs": 1796242266,
+    "updatedAt": "2026-12-02T20:16:19.378Z",
+    "updatedAtTs": 1796242579,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796242266,
-        1980
+        1796242579,
+        2003
       ],
       "peak24h": [
-        1796155870,
-        2100
+        1796156773,
+        2083
       ],
       "peak48h": [
-        1796069778,
-        2234
+        1796070360,
+        2216
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796069471,
-          2220
-        ],
-        [
-          1796069778,
-          2234
-        ],
         [
           1796070077,
           2205
@@ -2332,6 +2324,10 @@
         [
           1796242266,
           1980
+        ],
+        [
+          1796242579,
+          2003
         ]
       ],
       "hourlyPeak": [
@@ -5302,6 +5298,6 @@
       ]
     }
   },
-  "peak48h": 2234,
-  "peak48hAt": "2026-11-30T20:16:18.000Z"
+  "peak48h": 2216,
+  "peak48hAt": "2026-11-30T20:26:00.000Z"
 }

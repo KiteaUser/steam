@@ -3,16 +3,16 @@
   "appid": "438740",
   "steamAppid": 438740,
   "name": "Friday the 13th: The Game",
-  "players": 6,
+  "players": 7,
   "allTimePeak": 16096,
-  "peak24h": 17,
-  "peak24hAt": "2026-12-01T20:11:10.000Z",
-  "updatedAt": "2026-12-02T20:11:06.408Z",
+  "peak24h": 13,
+  "peak24hAt": "2026-12-01T20:21:58.000Z",
+  "updatedAt": "2026-12-02T20:16:19.378Z",
   "img_url": "",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-02T20:11:06.408Z",
-    "updatedAtTs": 1796242266,
+    "updatedAt": "2026-12-02T20:16:19.378Z",
+    "updatedAtTs": 1796242579,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,12 +23,12 @@
     },
     "summary": {
       "current": [
-        1796242266,
-        6
+        1796242579,
+        7
       ],
       "peak24h": [
-        1796155870,
-        17
+        1796156518,
+        13
       ],
       "peak48h": [
         1796154974,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796069471,
-          7
-        ],
-        [
-          1796069778,
-          7
-        ],
         [
           1796070077,
           3
@@ -2328,6 +2320,10 @@
         [
           1796242266,
           6
+        ],
+        [
+          1796242579,
+          7
         ]
       ],
       "hourlyPeak": [
