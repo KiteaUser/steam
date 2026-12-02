@@ -7,12 +7,12 @@
   "allTimePeak": 10930,
   "peak24h": 2,
   "peak24hAt": "2026-12-01T12:46:14.000Z",
-  "updatedAt": "2026-12-02T09:01:31.077Z",
+  "updatedAt": "2026-12-02T09:06:12.365Z",
   "img_url": "2025/07/nether.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-02T09:01:31.077Z",
-    "updatedAtTs": 1796202091,
+    "updatedAt": "2026-12-02T09:06:12.365Z",
+    "updatedAtTs": 1796202372,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,7 +23,7 @@
     },
     "summary": {
       "current": [
-        1796202091,
+        1796202372,
         1
       ],
       "peak24h": [
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796029297,
-          1
-        ],
-        [
-          1796029568,
-          1
-        ],
         [
           1796029871,
           1
@@ -1817,6 +1809,10 @@
         ],
         [
           1796025600,
+          1
+        ],
+        [
+          1796029200,
           1
         ]
       ],
