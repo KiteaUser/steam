@@ -3,16 +3,16 @@
   "appid": "3017860",
   "steamAppid": 3017860,
   "name": "DOOM: The Dark Ages",
-  "players": 1102,
+  "players": 1041,
   "allTimePeak": 31470,
-  "peak24h": 1212,
-  "peak24hAt": "2026-12-01T21:01:47.000Z",
-  "updatedAt": "2026-12-02T21:01:28.589Z",
+  "peak24h": 1193,
+  "peak24hAt": "2026-12-01T21:08:29.000Z",
+  "updatedAt": "2026-12-02T21:06:22.171Z",
   "img_url": "2025/02/doom-the-dark-ages-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-02T21:01:28.589Z",
-    "updatedAtTs": 1796245288,
+    "updatedAt": "2026-12-02T21:06:22.171Z",
+    "updatedAtTs": 1796245582,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796245288,
-        1102
+        1796245582,
+        1041
       ],
       "peak24h": [
-        1796158907,
-        1212
+        1796159309,
+        1193
       ],
       "peak48h": [
-        1796072512,
+        1796072783,
         1297
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796072512,
-          1297
-        ],
         [
           1796072783,
           1297
@@ -2324,6 +2320,10 @@
         [
           1796245288,
           1102
+        ],
+        [
+          1796245582,
+          1041
         ]
       ],
       "hourlyPeak": [
@@ -5010,6 +5010,10 @@
         [
           1796068800,
           1299
+        ],
+        [
+          1796072400,
+          1297
         ]
       ],
       "dailyPeak": [
@@ -5335,5 +5339,5 @@
     }
   },
   "peak48h": 1297,
-  "peak48hAt": "2026-11-30T21:01:52.000Z"
+  "peak48hAt": "2026-11-30T21:06:23.000Z"
 }
