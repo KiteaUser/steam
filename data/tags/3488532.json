@@ -3,16 +3,16 @@
   "appid": "3681810",
   "steamAppid": 3681810,
   "name": "Blue Protocol: Star Resonance",
-  "players": 255,
+  "players": 251,
   "allTimePeak": 94459,
   "peak24h": 301,
   "peak24hAt": "2026-12-02T19:16:32.000Z",
-  "updatedAt": "2026-12-03T17:56:08.303Z",
+  "updatedAt": "2026-12-03T18:01:36.501Z",
   "img_url": "2025/10/blue-protocol-star-resonance-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-03T17:56:08.303Z",
-    "updatedAtTs": 1796320568,
+    "updatedAt": "2026-12-03T18:01:36.501Z",
+    "updatedAtTs": 1796320896,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796320568,
-        255
+        1796320896,
+        251
       ],
       "peak24h": [
         1796238992,
         301
       ],
       "peak48h": [
-        1796148094,
+        1796148670,
         327
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796148094,
-          327
-        ],
         [
           1796148670,
           327
@@ -2316,13 +2312,13 @@
         [
           1796320568,
           255
+        ],
+        [
+          1796320896,
+          251
         ]
       ],
       "hourlyPeak": [
-        [
-          1793728800,
-          386
-        ],
         [
           1793732400,
           384
@@ -5006,6 +5002,10 @@
         [
           1796144400,
           316
+        ],
+        [
+          1796148000,
+          327
         ]
       ],
       "dailyPeak": [
@@ -5315,5 +5315,5 @@
     }
   },
   "peak48h": 327,
-  "peak48hAt": "2026-12-01T18:01:34.000Z"
+  "peak48hAt": "2026-12-01T18:11:10.000Z"
 }
