@@ -3,16 +3,16 @@
   "appid": "24200",
   "steamAppid": 24200,
   "name": "DC Universe Online",
-  "players": 640,
+  "players": 633,
   "allTimePeak": 17701,
   "peak24h": 692,
   "peak24hAt": "2026-12-02T01:46:11.000Z",
-  "updatedAt": "2026-12-03T01:26:33.496Z",
+  "updatedAt": "2026-12-03T01:31:27.042Z",
   "img_url": "2022/10/DCUniverseOnlineTagPage.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-03T01:26:33.496Z",
-    "updatedAtTs": 1796261193,
+    "updatedAt": "2026-12-03T01:31:27.042Z",
+    "updatedAtTs": 1796261487,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1796261193,
-        640
+        1796261487,
+        633
       ],
       "peak24h": [
         1796175971,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796088682,
-          591
-        ],
         [
           1796088975,
           602
@@ -2320,6 +2316,10 @@
         [
           1796261193,
           640
+        ],
+        [
+          1796261487,
+          633
         ]
       ],
       "hourlyPeak": [
