@@ -3,16 +3,16 @@
   "appid": "1562430",
   "steamAppid": 1562430,
   "name": "DREDGE",
-  "players": 605,
+  "players": 583,
   "allTimePeak": 12686,
   "peak24h": 647,
   "peak24hAt": "2026-12-03T20:26:09.000Z",
-  "updatedAt": "2026-12-03T21:41:03.072Z",
+  "updatedAt": "2026-12-03T21:46:13.760Z",
   "img_url": "2024/12/mixcollage-11-dec-2024-01-23-am-8944.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-03T21:41:03.072Z",
-    "updatedAtTs": 1796334063,
+    "updatedAt": "2026-12-03T21:46:13.760Z",
+    "updatedAtTs": 1796334373,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796334063,
-        605
+        1796334373,
+        583
       ],
       "peak24h": [
         1796329569,
         647
       ],
       "peak48h": [
-        1796161322,
-        681
+        1796161882,
+        672
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796161322,
-          681
-        ],
-        [
-          1796161571,
-          648
-        ],
         [
           1796161882,
           672
@@ -2324,6 +2316,10 @@
         [
           1796334063,
           605
+        ],
+        [
+          1796334373,
+          583
         ]
       ],
       "hourlyPeak": [
@@ -5442,6 +5438,6 @@
       ]
     }
   },
-  "peak48h": 681,
-  "peak48hAt": "2026-12-01T21:42:02.000Z"
+  "peak48h": 672,
+  "peak48hAt": "2026-12-01T21:51:22.000Z"
 }
