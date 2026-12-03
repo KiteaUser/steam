@@ -3,16 +3,16 @@
   "appid": "2956680",
   "steamAppid": 2956680,
   "name": "LORT",
-  "players": 182,
+  "players": 181,
   "allTimePeak": 9899,
   "peak24h": 208,
   "peak24hAt": "2026-12-02T04:16:04.000Z",
-  "updatedAt": "2026-12-03T03:31:20.868Z",
+  "updatedAt": "2026-12-03T03:36:05.246Z",
   "img_url": "2026/01/lort-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-03T03:31:20.868Z",
-    "updatedAtTs": 1796268680,
+    "updatedAt": "2026-12-03T03:36:05.246Z",
+    "updatedAtTs": 1796268965,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796268680,
-        182
+        1796268965,
+        181
       ],
       "peak24h": [
         1796184964,
         208
       ],
       "peak48h": [
-        1796095885,
+        1796096176,
         220
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796095885,
-          220
-        ],
         [
           1796096176,
           220
@@ -2328,6 +2324,10 @@
         [
           1796268680,
           182
+        ],
+        [
+          1796268965,
+          181
         ]
       ],
       "hourlyPeak": [
@@ -5017,7 +5017,7 @@
         ],
         [
           1796094000,
-          217
+          220
         ]
       ],
       "dailyPeak": [
@@ -5315,5 +5315,5 @@
     }
   },
   "peak48h": 220,
-  "peak48hAt": "2026-12-01T03:31:25.000Z"
+  "peak48hAt": "2026-12-01T03:36:16.000Z"
 }
