@@ -3,16 +3,16 @@
   "appid": "252490",
   "steamAppid": 252490,
   "name": "Rust",
-  "players": 70966,
+  "players": 76426,
   "allTimePeak": 262284,
   "peak24h": 76542,
   "peak24hAt": "2026-12-03T18:36:32.000Z",
-  "updatedAt": "2026-12-03T18:46:40.688Z",
+  "updatedAt": "2026-12-03T18:51:16.169Z",
   "img_url": "2024/12/mixcollage-05-dec-2024-06-31-am-4613.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-03T18:46:40.688Z",
-    "updatedAtTs": 1796323600,
+    "updatedAt": "2026-12-03T18:51:16.169Z",
+    "updatedAtTs": 1796323876,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796323600,
-        70966
+        1796323876,
+        76426
       ],
       "peak24h": [
         1796322992,
         76542
       ],
       "peak48h": [
-        1796151071,
+        1796151384,
         80336
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796151071,
-          80336
-        ],
         [
           1796151384,
           80336
@@ -2324,6 +2320,10 @@
         [
           1796323600,
           70966
+        ],
+        [
+          1796323876,
+          76426
         ]
       ],
       "hourlyPeak": [
@@ -5891,5 +5891,5 @@
     }
   },
   "peak48h": 80336,
-  "peak48hAt": "2026-12-01T18:51:11.000Z"
+  "peak48hAt": "2026-12-01T18:56:24.000Z"
 }
