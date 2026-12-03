@@ -3,16 +3,16 @@
   "appid": "269710",
   "steamAppid": 269710,
   "name": "Tumblestone",
-  "players": 3,
+  "players": 4,
   "allTimePeak": 13239,
   "peak24h": 7,
   "peak24hAt": "2026-12-02T02:01:24.000Z",
-  "updatedAt": "2026-12-03T00:46:12.154Z",
+  "updatedAt": "2026-12-03T00:51:16.354Z",
   "img_url": "2025/04/mixcollage-08-apr-2025-01-44-pm-1509.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-03T00:46:12.154Z",
-    "updatedAtTs": 1796258772,
+    "updatedAt": "2026-12-03T00:51:16.354Z",
+    "updatedAtTs": 1796259076,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796258772,
-        3
+        1796259076,
+        4
       ],
       "peak24h": [
         1796176884,
         7
       ],
       "peak48h": [
-        1796085975,
+        1796086277,
         9
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796085975,
-          9
-        ],
         [
           1796086277,
           9
@@ -2236,6 +2232,10 @@
         [
           1796258772,
           3
+        ],
+        [
+          1796259076,
+          4
         ]
       ],
       "hourlyPeak": [
@@ -5671,5 +5671,5 @@
     }
   },
   "peak48h": 9,
-  "peak48hAt": "2026-12-01T00:46:15.000Z"
+  "peak48hAt": "2026-12-01T00:51:17.000Z"
 }
