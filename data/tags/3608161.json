@@ -3,16 +3,16 @@
   "appid": "4069520",
   "steamAppid": 4069520,
   "name": "Super Battle Golf",
-  "players": 1120,
+  "players": 1091,
   "allTimePeak": 20421,
   "peak24h": 1120,
   "peak24hAt": "2026-12-03T03:11:11.000Z",
-  "updatedAt": "2026-12-03T03:11:11.602Z",
+  "updatedAt": "2026-12-03T03:16:16.519Z",
   "img_url": "2026/02/super-battle-golf-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-03T03:11:11.602Z",
-    "updatedAtTs": 1796267471,
+    "updatedAt": "2026-12-03T03:16:16.519Z",
+    "updatedAtTs": 1796267776,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796267471,
-        1120
+        1796267776,
+        1091
       ],
       "peak24h": [
         1796267471,
         1120
       ],
       "peak48h": [
-        1796094684,
+        1796094981,
         1173
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796094684,
-          1173
-        ],
         [
           1796094981,
           1173
@@ -2328,6 +2324,10 @@
         [
           1796267471,
           1120
+        ],
+        [
+          1796267776,
+          1091
         ]
       ],
       "hourlyPeak": [
@@ -5017,7 +5017,7 @@
         ],
         [
           1796094000,
-          1126
+          1173
         ]
       ],
       "dailyPeak": [
@@ -5311,5 +5311,5 @@
     }
   },
   "peak48h": 1173,
-  "peak48hAt": "2026-12-01T03:11:24.000Z"
+  "peak48hAt": "2026-12-01T03:16:21.000Z"
 }
