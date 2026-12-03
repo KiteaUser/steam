@@ -3,16 +3,16 @@
   "appid": "3115220",
   "steamAppid": 3115220,
   "name": "Town to City",
-  "players": 161,
+  "players": 170,
   "allTimePeak": 642,
-  "peak24h": 166,
-  "peak24hAt": "2026-12-03T20:01:57.000Z",
-  "updatedAt": "2026-12-03T20:11:10.328Z",
+  "peak24h": 170,
+  "peak24hAt": "2026-12-03T20:16:25.000Z",
+  "updatedAt": "2026-12-03T20:16:25.005Z",
   "img_url": "",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-03T20:11:10.328Z",
-    "updatedAtTs": 1796328670,
+    "updatedAt": "2026-12-03T20:16:25.005Z",
+    "updatedAtTs": 1796328985,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796328670,
-        161
+        1796328985,
+        170
       ],
       "peak24h": [
-        1796328117,
-        166
+        1796328985,
+        170
       ],
       "peak48h": [
-        1796328117,
-        166
+        1796328985,
+        170
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796156173,
-          141
-        ],
         [
           1796156518,
           140
@@ -2316,6 +2312,10 @@
         [
           1796328670,
           161
+        ],
+        [
+          1796328985,
+          170
         ]
       ],
       "hourlyPeak": [
@@ -5274,6 +5274,6 @@
       ]
     }
   },
-  "peak48h": 166,
-  "peak48hAt": "2026-12-03T20:01:57.000Z"
+  "peak48h": 170,
+  "peak48hAt": "2026-12-03T20:16:25.000Z"
 }

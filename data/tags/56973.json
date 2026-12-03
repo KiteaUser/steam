@@ -3,16 +3,16 @@
   "appid": "200510",
   "steamAppid": 200510,
   "name": "XCOM: Enemy Unknown",
-  "players": 600,
+  "players": 625,
   "allTimePeak": 70568,
-  "peak24h": 608,
-  "peak24hAt": "2026-12-03T20:01:57.000Z",
-  "updatedAt": "2026-12-03T20:11:10.328Z",
+  "peak24h": 625,
+  "peak24hAt": "2026-12-03T20:16:25.000Z",
+  "updatedAt": "2026-12-03T20:16:25.005Z",
   "img_url": "2024/12/mixcollage-14-dec-2024-06-24-pm-9994.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-03T20:11:10.328Z",
-    "updatedAtTs": 1796328670,
+    "updatedAt": "2026-12-03T20:16:25.005Z",
+    "updatedAtTs": 1796328985,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796328670,
-        600
+        1796328985,
+        625
       ],
       "peak24h": [
-        1796328117,
-        608
+        1796328985,
+        625
       ],
       "peak48h": [
-        1796156173,
+        1796156518,
         656
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796156173,
-          656
-        ],
         [
           1796156518,
           656
@@ -2320,6 +2316,10 @@
         [
           1796328670,
           600
+        ],
+        [
+          1796328985,
+          625
         ]
       ],
       "hourlyPeak": [
@@ -5943,5 +5943,5 @@
     }
   },
   "peak48h": 656,
-  "peak48hAt": "2026-12-01T20:16:13.000Z"
+  "peak48hAt": "2026-12-01T20:21:58.000Z"
 }
