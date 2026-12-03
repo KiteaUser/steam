@@ -3,16 +3,16 @@
   "appid": "624090",
   "steamAppid": 624090,
   "name": "Football Manager 2018",
-  "players": 399,
+  "players": 392,
   "allTimePeak": 71575,
   "peak24h": 413,
   "peak24hAt": "2026-12-02T21:16:20.000Z",
-  "updatedAt": "2026-12-03T21:11:14.842Z",
+  "updatedAt": "2026-12-03T21:16:04.288Z",
   "img_url": "",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-03T21:11:14.842Z",
-    "updatedAtTs": 1796332274,
+    "updatedAt": "2026-12-03T21:16:04.288Z",
+    "updatedAtTs": 1796332564,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796332274,
-        399
+        1796332564,
+        392
       ],
       "peak24h": [
         1796246180,
         413
       ],
       "peak48h": [
-        1796159600,
-        434
+        1796159774,
+        421
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796159600,
-          434
-        ],
         [
           1796159774,
           421
@@ -2324,6 +2320,10 @@
         [
           1796332274,
           399
+        ],
+        [
+          1796332564,
+          392
         ]
       ],
       "hourlyPeak": [
@@ -5702,6 +5702,6 @@
       ]
     }
   },
-  "peak48h": 434,
-  "peak48hAt": "2026-12-01T21:13:20.000Z"
+  "peak48h": 421,
+  "peak48hAt": "2026-12-01T21:16:14.000Z"
 }
