@@ -5,14 +5,14 @@
   "name": "Depth",
   "players": 11,
   "allTimePeak": 10916,
-  "peak24h": 25,
-  "peak24hAt": "2026-12-02T21:06:22.000Z",
-  "updatedAt": "2026-12-03T21:06:06.137Z",
+  "peak24h": 24,
+  "peak24hAt": "2026-12-02T21:11:16.000Z",
+  "updatedAt": "2026-12-03T21:11:14.842Z",
   "img_url": "2024/11/mixcollage-24-nov-2024-05-41-pm-3497.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-03T21:06:06.137Z",
-    "updatedAtTs": 1796331966,
+    "updatedAt": "2026-12-03T21:11:14.842Z",
+    "updatedAtTs": 1796332274,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,12 +23,12 @@
     },
     "summary": {
       "current": [
-        1796331966,
+        1796332274,
         11
       ],
       "peak24h": [
-        1796245582,
-        25
+        1796245876,
+        24
       ],
       "peak48h": [
         1796160683,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796159309,
-          29
-        ],
         [
           1796159600,
           29
@@ -2315,6 +2311,10 @@
         ],
         [
           1796331966,
+          11
+        ],
+        [
+          1796332274,
           11
         ]
       ],

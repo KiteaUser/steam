@@ -3,16 +3,16 @@
   "appid": "3419520",
   "steamAppid": 3419520,
   "name": "Quarantine Zone: The Last Check",
-  "players": 553,
+  "players": 529,
   "allTimePeak": 31653,
-  "peak24h": 572,
-  "peak24hAt": "2026-12-02T21:06:22.000Z",
-  "updatedAt": "2026-12-03T21:06:06.137Z",
+  "peak24h": 571,
+  "peak24hAt": "2026-12-03T19:01:36.000Z",
+  "updatedAt": "2026-12-03T21:11:14.842Z",
   "img_url": "2025/11/quarantine-zone-the-last-check-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-03T21:06:06.137Z",
-    "updatedAtTs": 1796331966,
+    "updatedAt": "2026-12-03T21:11:14.842Z",
+    "updatedAtTs": 1796332274,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796331966,
-        553
+        1796332274,
+        529
       ],
       "peak24h": [
-        1796245582,
-        572
+        1796324496,
+        571
       ],
       "peak48h": [
-        1796159309,
+        1796159600,
         635
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796159309,
-          635
-        ],
         [
           1796159600,
           635
@@ -2320,6 +2316,10 @@
         [
           1796331966,
           553
+        ],
+        [
+          1796332274,
+          529
         ]
       ],
       "hourlyPeak": [
@@ -5009,7 +5009,7 @@
         ],
         [
           1796158800,
-          627
+          635
         ]
       ],
       "dailyPeak": [
@@ -5307,5 +5307,5 @@
     }
   },
   "peak48h": 635,
-  "peak48hAt": "2026-12-01T21:08:29.000Z"
+  "peak48hAt": "2026-12-01T21:13:20.000Z"
 }
