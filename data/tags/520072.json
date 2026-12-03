@@ -5,14 +5,14 @@
   "name": "Gauntlet",
   "players": 80,
   "allTimePeak": 12730,
-  "peak24h": 86,
-  "peak24hAt": "2026-12-02T02:41:12.000Z",
-  "updatedAt": "2026-12-03T02:41:04.416Z",
+  "peak24h": 80,
+  "peak24hAt": "2026-12-03T02:26:18.000Z",
+  "updatedAt": "2026-12-03T02:46:08.247Z",
   "img_url": "2024/11/mixcollage-25-nov-2024-12-53-pm-235.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-03T02:41:04.416Z",
-    "updatedAtTs": 1796265664,
+    "updatedAt": "2026-12-03T02:46:08.247Z",
+    "updatedAtTs": 1796265968,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,12 +23,12 @@
     },
     "summary": {
       "current": [
-        1796265664,
+        1796265968,
         80
       ],
       "peak24h": [
-        1796179272,
-        86
+        1796264778,
+        80
       ],
       "peak48h": [
         1796178966,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796092886,
-          77
-        ],
         [
           1796093190,
           81
@@ -2327,6 +2323,10 @@
         ],
         [
           1796265664,
+          80
+        ],
+        [
+          1796265968,
           80
         ]
       ],
