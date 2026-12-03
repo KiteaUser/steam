@@ -3,16 +3,16 @@
   "appid": "1692250",
   "steamAppid": 1692250,
   "name": "F1 22",
-  "players": 79,
+  "players": 77,
   "allTimePeak": 25172,
   "peak24h": 81,
   "peak24hAt": "2026-12-03T17:06:07.000Z",
-  "updatedAt": "2026-12-03T20:06:13.851Z",
+  "updatedAt": "2026-12-03T20:11:10.328Z",
   "img_url": "",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-03T20:06:13.851Z",
-    "updatedAtTs": 1796328373,
+    "updatedAt": "2026-12-03T20:11:10.328Z",
+    "updatedAtTs": 1796328670,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796328373,
-        79
+        1796328670,
+        77
       ],
       "peak24h": [
         1796317567,
         81
       ],
       "peak48h": [
-        1796155870,
+        1796156173,
         98
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796155870,
-          98
-        ],
         [
           1796156173,
           98
@@ -2316,6 +2312,10 @@
         [
           1796328117,
           79
+        ],
+        [
+          1796328670,
+          77
         ]
       ],
       "hourlyPeak": [
@@ -5471,5 +5471,5 @@
     }
   },
   "peak48h": 98,
-  "peak48hAt": "2026-12-01T20:11:10.000Z"
+  "peak48hAt": "2026-12-01T20:16:13.000Z"
 }
