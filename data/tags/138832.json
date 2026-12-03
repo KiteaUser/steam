@@ -3,16 +3,16 @@
   "appid": "740130",
   "steamAppid": 740130,
   "name": "Tales of ARISE",
-  "players": 188,
+  "players": 187,
   "allTimePeak": 60274,
   "peak24h": 207,
   "peak24hAt": "2026-12-03T13:51:29.000Z",
-  "updatedAt": "2026-12-03T14:51:26.924Z",
+  "updatedAt": "2026-12-03T14:56:01.749Z",
   "img_url": "2024/12/mixcollage-06-dec-2024-07-51-am-315.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-03T14:51:26.924Z",
-    "updatedAtTs": 1796309486,
+    "updatedAt": "2026-12-03T14:56:01.749Z",
+    "updatedAtTs": 1796309761,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796309486,
-        188
+        1796309761,
+        187
       ],
       "peak24h": [
         1796305889,
         207
       ],
       "peak48h": [
-        1796136690,
+        1796305889,
         207
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796136690,
-          207
-        ],
         [
           1796136966,
           198
@@ -2332,6 +2328,10 @@
         [
           1796309486,
           188
+        ],
+        [
+          1796309761,
+          187
         ]
       ],
       "hourlyPeak": [
@@ -5021,7 +5021,7 @@
         ],
         [
           1796133600,
-          205
+          207
         ]
       ],
       "dailyPeak": [
@@ -5527,5 +5527,5 @@
     }
   },
   "peak48h": 207,
-  "peak48hAt": "2026-12-01T14:51:30.000Z"
+  "peak48hAt": "2026-12-03T13:51:29.000Z"
 }
