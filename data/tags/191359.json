@@ -3,16 +3,16 @@
   "appid": "859580",
   "steamAppid": 859580,
   "name": "Imperator: Rome",
-  "players": 290,
+  "players": 287,
   "allTimePeak": 41945,
   "peak24h": 348,
   "peak24hAt": "2026-12-03T19:56:09.000Z",
-  "updatedAt": "2026-12-03T21:51:15.042Z",
+  "updatedAt": "2026-12-03T21:56:12.650Z",
   "img_url": "2024/12/mixcollage-08-dec-2024-03-21-pm-8707.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-03T21:51:15.042Z",
-    "updatedAtTs": 1796334675,
+    "updatedAt": "2026-12-03T21:56:12.650Z",
+    "updatedAtTs": 1796334972,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796334675,
-        290
+        1796334972,
+        287
       ],
       "peak24h": [
         1796327769,
         348
       ],
       "peak48h": [
-        1796161882,
-        362
+        1796327769,
+        348
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796161882,
-          362
-        ],
-        [
-          1796162161,
-          346
-        ],
         [
           1796162503,
           332
@@ -2320,6 +2312,10 @@
         [
           1796334675,
           290
+        ],
+        [
+          1796334972,
+          287
         ]
       ],
       "hourlyPeak": [
@@ -5630,6 +5626,6 @@
       ]
     }
   },
-  "peak48h": 362,
-  "peak48hAt": "2026-12-01T21:51:22.000Z"
+  "peak48h": 348,
+  "peak48hAt": "2026-12-03T19:56:09.000Z"
 }
