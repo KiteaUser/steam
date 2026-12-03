@@ -3,16 +3,16 @@
   "appid": "278360",
   "steamAppid": 278360,
   "name": "A Story About My Uncle",
-  "players": 1,
+  "players": 2,
   "allTimePeak": 190590,
   "peak24h": 11,
   "peak24hAt": "2026-12-02T17:21:12.000Z",
-  "updatedAt": "2026-12-03T13:41:13.343Z",
+  "updatedAt": "2026-12-03T13:46:25.847Z",
   "img_url": "2024/12/mixcollage-29-dec-2024-09-44-am-8505.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-03T13:41:13.343Z",
-    "updatedAtTs": 1796305273,
+    "updatedAt": "2026-12-03T13:46:25.847Z",
+    "updatedAtTs": 1796305585,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1796305273,
-        1
+        1796305585,
+        2
       ],
       "peak24h": [
         1796232072,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796132490,
-          6
-        ],
-        [
-          1796132783,
-          6
-        ],
         [
           1796133073,
           8
@@ -2300,6 +2292,10 @@
         [
           1796305273,
           1
+        ],
+        [
+          1796305585,
+          2
         ]
       ],
       "hourlyPeak": [

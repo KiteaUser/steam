@@ -3,16 +3,16 @@
   "appid": "3167020",
   "steamAppid": 3167020,
   "name": "Escape from Duckov",
-  "players": 4522,
+  "players": 4528,
   "allTimePeak": 301322,
   "peak24h": 4705,
   "peak24hAt": "2026-12-02T14:06:16.000Z",
-  "updatedAt": "2026-12-03T13:41:13.343Z",
+  "updatedAt": "2026-12-03T13:46:25.847Z",
   "img_url": "2025/10/escape-from-duckov-tag-image.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-03T13:41:13.343Z",
-    "updatedAtTs": 1796305273,
+    "updatedAt": "2026-12-03T13:46:25.847Z",
+    "updatedAtTs": 1796305585,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796305273,
-        4522
+        1796305585,
+        4528
       ],
       "peak24h": [
         1796220376,
         4705
       ],
       "peak48h": [
-        1796132783,
+        1796133073,
         4934
       ],
       "allTimePeak": [
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796132490,
-          4876
-        ],
-        [
-          1796132783,
-          4934
-        ],
         [
           1796133073,
           4934
@@ -2328,6 +2320,10 @@
         [
           1796305273,
           4522
+        ],
+        [
+          1796305585,
+          4528
         ]
       ],
       "hourlyPeak": [
@@ -5017,7 +5013,7 @@
         ],
         [
           1796130000,
-          4888
+          4934
         ]
       ],
       "dailyPeak": [
@@ -5327,5 +5323,5 @@
     }
   },
   "peak48h": 4934,
-  "peak48hAt": "2026-12-01T13:46:23.000Z"
+  "peak48hAt": "2026-12-01T13:51:13.000Z"
 }
