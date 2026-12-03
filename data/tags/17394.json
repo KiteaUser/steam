@@ -3,16 +3,16 @@
   "appid": "227700",
   "steamAppid": 227700,
   "name": "Firefall",
-  "players": 1,
+  "players": 2,
   "allTimePeak": 13397,
   "peak24h": 3,
   "peak24hAt": "2026-12-02T19:26:06.000Z",
-  "updatedAt": "2026-12-03T18:26:15.573Z",
+  "updatedAt": "2026-12-03T18:31:26.358Z",
   "img_url": "",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-03T18:26:15.573Z",
-    "updatedAtTs": 1796322375,
+    "updatedAt": "2026-12-03T18:31:26.358Z",
+    "updatedAtTs": 1796322686,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1796322375,
-        1
+        1796322686,
+        2
       ],
       "peak24h": [
         1796239566,
@@ -440,6 +440,10 @@
         [
           1796319684,
           1
+        ],
+        [
+          1796322686,
+          2
         ]
       ],
       "hourlyPeak": [
