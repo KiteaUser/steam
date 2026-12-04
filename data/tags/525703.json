@@ -3,16 +3,16 @@
   "appid": "274940",
   "steamAppid": 274940,
   "name": "Depth",
-  "players": 5,
+  "players": 3,
   "allTimePeak": 10916,
   "peak24h": 22,
   "peak24hAt": "2026-12-04T01:11:18.000Z",
-  "updatedAt": "2026-12-04T07:51:15.668Z",
+  "updatedAt": "2026-12-04T07:56:13.629Z",
   "img_url": "2024/11/mixcollage-24-nov-2024-05-41-pm-3497.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-04T07:51:15.668Z",
-    "updatedAtTs": 1796370675,
+    "updatedAt": "2026-12-04T07:56:13.629Z",
+    "updatedAtTs": 1796370973,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1796370675,
-        5
+        1796370973,
+        3
       ],
       "peak24h": [
         1796346678,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796198168,
-          15
-        ],
         [
           1796198476,
           13
@@ -2316,6 +2312,10 @@
         [
           1796370675,
           5
+        ],
+        [
+          1796370973,
+          3
         ]
       ],
       "hourlyPeak": [
