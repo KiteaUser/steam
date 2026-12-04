@@ -7,12 +7,12 @@
   "allTimePeak": 2797,
   "peak24h": 978,
   "peak24hAt": "2026-12-03T21:01:22.000Z",
-  "updatedAt": "2026-12-04T05:21:09.600Z",
+  "updatedAt": "2026-12-04T05:26:03.001Z",
   "img_url": "2024/08/paralives.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-04T05:21:09.600Z",
-    "updatedAtTs": 1796361669,
+    "updatedAt": "2026-12-04T05:26:03.001Z",
+    "updatedAtTs": 1796361963,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,7 +23,7 @@
     },
     "summary": {
       "current": [
-        1796361669,
+        1796361963,
         588
       ],
       "peak24h": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796189160,
-          585
-        ],
         [
           1796189482,
           592
@@ -2315,6 +2311,10 @@
         ],
         [
           1796361669,
+          588
+        ],
+        [
+          1796361963,
           588
         ]
       ],
