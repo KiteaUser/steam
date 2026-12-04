@@ -3,16 +3,16 @@
   "appid": "2324650",
   "steamAppid": 2324650,
   "name": "The Murder of Sonic the Hedgehog",
-  "players": 20,
+  "players": 17,
   "allTimePeak": 15543,
   "peak24h": 26,
   "peak24hAt": "2026-12-03T22:41:10.000Z",
-  "updatedAt": "2026-12-04T02:56:13.099Z",
+  "updatedAt": "2026-12-04T03:01:32.144Z",
   "img_url": "2024/11/mixcollage-30-nov-2024-12-32-pm-9293.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-04T02:56:13.099Z",
-    "updatedAtTs": 1796352973,
+    "updatedAt": "2026-12-04T03:01:32.144Z",
+    "updatedAtTs": 1796353292,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796352973,
-        20
+        1796353292,
+        17
       ],
       "peak24h": [
         1796337670,
         26
       ],
       "peak48h": [
-        1796180489,
+        1796180767,
         35
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796180489,
-          35
-        ],
         [
           1796180767,
           35
@@ -2320,13 +2316,13 @@
         [
           1796352973,
           20
+        ],
+        [
+          1796353292,
+          17
         ]
       ],
       "hourlyPeak": [
-        [
-          1793761200,
-          18
-        ],
         [
           1793764800,
           15
@@ -5010,6 +5006,10 @@
         [
           1796176800,
           34
+        ],
+        [
+          1796180400,
+          35
         ]
       ],
       "dailyPeak": [
@@ -5443,5 +5443,5 @@
     }
   },
   "peak48h": 35,
-  "peak48hAt": "2026-12-02T03:01:29.000Z"
+  "peak48hAt": "2026-12-02T03:06:07.000Z"
 }
