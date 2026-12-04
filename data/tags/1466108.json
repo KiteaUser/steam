@@ -3,16 +3,16 @@
   "appid": "473690",
   "steamAppid": 473690,
   "name": "Absolver",
-  "players": 28,
+  "players": 36,
   "allTimePeak": 18921,
   "peak24h": 46,
   "peak24hAt": "2026-12-04T03:06:21.000Z",
-  "updatedAt": "2026-12-04T21:11:27.533Z",
+  "updatedAt": "2026-12-04T21:17:05.857Z",
   "img_url": "2024/12/mixcollage-15-dec-2024-03-38-pm-2652.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-04T21:11:27.533Z",
-    "updatedAtTs": 1796418687,
+    "updatedAt": "2026-12-04T21:17:05.857Z",
+    "updatedAtTs": 1796419025,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796418687,
-        28
+        1796419025,
+        36
       ],
       "peak24h": [
         1796353581,
         46
       ],
       "peak48h": [
-        1796246180,
+        1796246472,
         56
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796246180,
-          56
-        ],
         [
           1796246472,
           56
@@ -2316,6 +2312,10 @@
         [
           1796418687,
           28
+        ],
+        [
+          1796419025,
+          36
         ]
       ],
       "hourlyPeak": [
@@ -5771,5 +5771,5 @@
     }
   },
   "peak48h": 56,
-  "peak48hAt": "2026-12-02T21:16:20.000Z"
+  "peak48hAt": "2026-12-02T21:21:12.000Z"
 }
