@@ -3,16 +3,16 @@
   "appid": "220",
   "steamAppid": 220,
   "name": "Half-Life 2",
-  "players": 1036,
+  "players": 1024,
   "allTimePeak": 64085,
   "peak24h": 1750,
   "peak24hAt": "2026-12-03T18:16:21.000Z",
-  "updatedAt": "2026-12-04T02:51:26.802Z",
+  "updatedAt": "2026-12-04T02:56:13.099Z",
   "img_url": "2024/12/mixcollage-05-dec-2024-07-00-am-3978.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-04T02:51:26.802Z",
-    "updatedAtTs": 1796352686,
+    "updatedAt": "2026-12-04T02:56:13.099Z",
+    "updatedAtTs": 1796352973,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1796352686,
-        1036
+        1796352973,
+        1024
       ],
       "peak24h": [
         1796321781,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796180167,
-          986
-        ],
         [
           1796180489,
           975
@@ -2316,6 +2312,10 @@
         [
           1796352686,
           1036
+        ],
+        [
+          1796352973,
+          1024
         ]
       ],
       "hourlyPeak": [
