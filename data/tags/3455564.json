@@ -3,16 +3,16 @@
   "appid": "1046930",
   "steamAppid": 1046930,
   "name": "Dota Underlords",
-  "players": 770,
+  "players": 758,
   "allTimePeak": 202334,
   "peak24h": 895,
   "peak24hAt": "2026-12-04T14:36:11.000Z",
-  "updatedAt": "2026-12-04T17:56:13.219Z",
+  "updatedAt": "2026-12-04T18:01:36.384Z",
   "img_url": "2025/08/dota-underlords-tag-page-cover-art_upscayl_2x_ultramix_balanced.png",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-04T17:56:13.219Z",
-    "updatedAtTs": 1796406973,
+    "updatedAt": "2026-12-04T18:01:36.384Z",
+    "updatedAtTs": 1796407296,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796406973,
-        770
+        1796407296,
+        758
       ],
       "peak24h": [
         1796394971,
         895
       ],
       "peak48h": [
-        1796234493,
-        897
+        1796394971,
+        895
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796234493,
-          897
-        ],
         [
           1796234771,
           853
@@ -2328,13 +2324,13 @@
         [
           1796406973,
           770
+        ],
+        [
+          1796407296,
+          758
         ]
       ],
       "hourlyPeak": [
-        [
-          1793815200,
-          940
-        ],
         [
           1793818800,
           925
@@ -5018,6 +5014,10 @@
         [
           1796230800,
           897
+        ],
+        [
+          1796234400,
+          897
         ]
       ],
       "dailyPeak": [
@@ -5634,6 +5634,6 @@
       ]
     }
   },
-  "peak48h": 897,
-  "peak48hAt": "2026-12-02T18:01:33.000Z"
+  "peak48h": 895,
+  "peak48hAt": "2026-12-04T14:36:11.000Z"
 }
