@@ -3,16 +3,16 @@
   "appid": "10",
   "steamAppid": 10,
   "name": "Counter-Strike",
-  "players": 6720,
+  "players": 6654,
   "allTimePeak": 319586,
   "peak24h": 13142,
   "peak24hAt": "2026-12-03T18:46:40.000Z",
-  "updatedAt": "2026-12-04T01:26:48.887Z",
+  "updatedAt": "2026-12-04T01:31:23.923Z",
   "img_url": "2024/12/counter-strike-tag-page-cover-art-1.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-04T01:26:48.887Z",
-    "updatedAtTs": 1796347608,
+    "updatedAt": "2026-12-04T01:31:23.923Z",
+    "updatedAtTs": 1796347883,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1796347608,
-        6720
+        1796347883,
+        6654
       ],
       "peak24h": [
         1796323600,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796175082,
-          5004
-        ],
         [
           1796175359,
           4935
@@ -2316,6 +2312,10 @@
         [
           1796347608,
           6720
+        ],
+        [
+          1796347883,
+          6654
         ]
       ],
       "hourlyPeak": [
