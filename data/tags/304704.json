@@ -3,16 +3,16 @@
   "appid": "803330",
   "steamAppid": 803330,
   "name": "Destroy All Humans",
-  "players": 31,
+  "players": 34,
   "allTimePeak": 12423,
-  "peak24h": 33,
-  "peak24hAt": "2026-12-03T22:01:30.000Z",
-  "updatedAt": "2026-12-04T21:21:16.356Z",
+  "peak24h": 34,
+  "peak24hAt": "2026-12-04T21:28:01.000Z",
+  "updatedAt": "2026-12-04T21:28:01.487Z",
   "img_url": "2024/11/mixcollage-28-nov-2024-05-58-pm-3653.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-04T21:21:16.356Z",
-    "updatedAtTs": 1796419276,
+    "updatedAt": "2026-12-04T21:28:01.487Z",
+    "updatedAtTs": 1796419681,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796419276,
-        31
+        1796419681,
+        34
       ],
       "peak24h": [
-        1796335290,
-        33
+        1796419681,
+        34
       ],
       "peak48h": [
-        1796246766,
-        33
+        1796419681,
+        34
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796246766,
-          33
-        ],
         [
           1796247086,
           33
@@ -2316,6 +2312,10 @@
         [
           1796419276,
           31
+        ],
+        [
+          1796419681,
+          34
         ]
       ],
       "hourlyPeak": [
@@ -5570,6 +5570,6 @@
       ]
     }
   },
-  "peak48h": 33,
-  "peak48hAt": "2026-12-02T21:26:06.000Z"
+  "peak48h": 34,
+  "peak48hAt": "2026-12-04T21:28:01.000Z"
 }
