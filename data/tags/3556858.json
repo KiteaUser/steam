@@ -3,16 +3,16 @@
   "appid": "1857950",
   "steamAppid": 1857950,
   "name": "VEIN",
-  "players": 543,
+  "players": 547,
   "allTimePeak": 11073,
   "peak24h": 566,
   "peak24hAt": "2026-12-03T19:51:11.000Z",
-  "updatedAt": "2026-12-04T02:31:21.414Z",
+  "updatedAt": "2026-12-04T02:36:06.924Z",
   "img_url": "2025/11/vein-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-04T02:31:21.414Z",
-    "updatedAtTs": 1796351481,
+    "updatedAt": "2026-12-04T02:36:06.924Z",
+    "updatedAtTs": 1796351766,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796351481,
-        543
+        1796351766,
+        547
       ],
       "peak24h": [
         1796327471,
         566
       ],
       "peak48h": [
-        1796178966,
-        640
+        1796179272,
+        591
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796178699,
-          636
-        ],
-        [
-          1796178966,
-          640
-        ],
         [
           1796179272,
           591
@@ -2328,6 +2320,10 @@
         [
           1796351481,
           543
+        ],
+        [
+          1796351766,
+          547
         ]
       ],
       "hourlyPeak": [
@@ -5330,6 +5326,6 @@
       ]
     }
   },
-  "peak48h": 640,
-  "peak48hAt": "2026-12-02T02:36:06.000Z"
+  "peak48h": 591,
+  "peak48hAt": "2026-12-02T02:41:12.000Z"
 }

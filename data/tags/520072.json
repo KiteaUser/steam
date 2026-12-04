@@ -3,16 +3,16 @@
   "appid": "258970",
   "steamAppid": 258970,
   "name": "Gauntlet",
-  "players": 57,
+  "players": 60,
   "allTimePeak": 12730,
   "peak24h": 83,
   "peak24hAt": "2026-12-03T02:51:20.000Z",
-  "updatedAt": "2026-12-04T02:31:21.414Z",
+  "updatedAt": "2026-12-04T02:36:06.924Z",
   "img_url": "2024/11/mixcollage-25-nov-2024-12-53-pm-235.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-04T02:31:21.414Z",
-    "updatedAtTs": 1796351481,
+    "updatedAt": "2026-12-04T02:36:06.924Z",
+    "updatedAtTs": 1796351766,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796351481,
-        57
+        1796351766,
+        60
       ],
       "peak24h": [
         1796266280,
         83
       ],
       "peak48h": [
-        1796178966,
+        1796179272,
         86
       ],
       "allTimePeak": [
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796178699,
-          79
-        ],
-        [
-          1796178966,
-          86
-        ],
         [
           1796179272,
           86
@@ -2328,6 +2320,10 @@
         [
           1796351481,
           57
+        ],
+        [
+          1796351766,
+          60
         ]
       ],
       "hourlyPeak": [
@@ -5017,7 +5013,7 @@
         ],
         [
           1796176800,
-          77
+          86
         ]
       ],
       "dailyPeak": [
@@ -5863,5 +5859,5 @@
     }
   },
   "peak48h": 86,
-  "peak48hAt": "2026-12-02T02:36:06.000Z"
+  "peak48hAt": "2026-12-02T02:41:12.000Z"
 }

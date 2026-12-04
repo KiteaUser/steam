@@ -3,16 +3,16 @@
   "appid": "2551020",
   "steamAppid": 2551020,
   "name": "One-armed robber",
-  "players": 300,
+  "players": 301,
   "allTimePeak": 13663,
   "peak24h": 822,
   "peak24hAt": "2026-12-03T19:31:26.000Z",
-  "updatedAt": "2026-12-04T02:31:21.414Z",
+  "updatedAt": "2026-12-04T02:36:06.924Z",
   "img_url": "2024/11/mixcollage-24-nov-2024-10-50-am-3449.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-04T02:31:21.414Z",
-    "updatedAtTs": 1796351481,
+    "updatedAt": "2026-12-04T02:36:06.924Z",
+    "updatedAtTs": 1796351766,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796351481,
-        300
+        1796351766,
+        301
       ],
       "peak24h": [
         1796326286,
         822
       ],
       "peak48h": [
-        1796178966,
-        1107
+        1796179572,
+        1082
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796178699,
-          1104
-        ],
-        [
-          1796178966,
-          1107
-        ],
         [
           1796179272,
           1068
@@ -2328,6 +2320,10 @@
         [
           1796351481,
           300
+        ],
+        [
+          1796351766,
+          301
         ]
       ],
       "hourlyPeak": [
@@ -5418,6 +5414,6 @@
       ]
     }
   },
-  "peak48h": 1107,
-  "peak48hAt": "2026-12-02T02:36:06.000Z"
+  "peak48h": 1082,
+  "peak48hAt": "2026-12-02T02:46:12.000Z"
 }
