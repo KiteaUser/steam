@@ -3,16 +3,16 @@
   "appid": "599140",
   "steamAppid": 599140,
   "name": "Graveyard Keeper",
-  "players": 1153,
+  "players": 1155,
   "allTimePeak": 46305,
-  "peak24h": 1216,
-  "peak24hAt": "2026-12-03T20:41:11.000Z",
-  "updatedAt": "2026-12-04T20:36:11.903Z",
+  "peak24h": 1201,
+  "peak24hAt": "2026-12-03T20:46:16.000Z",
+  "updatedAt": "2026-12-04T20:41:17.992Z",
   "img_url": "2025/02/mixcollage-08-feb-2025-10-06-am-6940.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-04T20:36:11.903Z",
-    "updatedAtTs": 1796416571,
+    "updatedAt": "2026-12-04T20:41:17.992Z",
+    "updatedAtTs": 1796416877,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796416571,
-        1153
+        1796416877,
+        1155
       ],
       "peak24h": [
-        1796330471,
-        1216
+        1796330776,
+        1201
       ],
       "peak48h": [
-        1796244067,
-        1255
+        1796327769,
+        1250
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796244067,
-          1255
-        ],
         [
           1796244378,
           1245
@@ -2328,6 +2324,10 @@
         [
           1796416571,
           1153
+        ],
+        [
+          1796416877,
+          1155
         ]
       ],
       "hourlyPeak": [
@@ -5730,6 +5730,6 @@
       ]
     }
   },
-  "peak48h": 1255,
-  "peak48hAt": "2026-12-02T20:41:07.000Z"
+  "peak48h": 1250,
+  "peak48hAt": "2026-12-03T19:56:09.000Z"
 }
