@@ -3,16 +3,16 @@
   "appid": "3097560",
   "steamAppid": 3097560,
   "name": "Liar's Bar",
-  "players": 781,
+  "players": 779,
   "allTimePeak": 113798,
   "peak24h": 892,
   "peak24hAt": "2026-12-04T15:06:55.000Z",
-  "updatedAt": "2026-12-04T20:46:03.521Z",
+  "updatedAt": "2026-12-04T20:51:15.196Z",
   "img_url": "2024/12/mixcollage-15-dec-2024-08-41-am-5588.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-04T20:46:03.521Z",
-    "updatedAtTs": 1796417163,
+    "updatedAt": "2026-12-04T20:51:15.196Z",
+    "updatedAtTs": 1796417475,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796417163,
-        781
+        1796417475,
+        779
       ],
       "peak24h": [
         1796396815,
         892
       ],
       "peak48h": [
-        1796244378,
-        970
+        1796244966,
+        965
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796244378,
-          970
-        ],
-        [
-          1796244669,
-          965
-        ],
         [
           1796244966,
           965
@@ -2328,6 +2320,10 @@
         [
           1796417163,
           781
+        ],
+        [
+          1796417475,
+          779
         ]
       ],
       "hourlyPeak": [
@@ -5378,6 +5374,6 @@
       ]
     }
   },
-  "peak48h": 970,
-  "peak48hAt": "2026-12-02T20:46:18.000Z"
+  "peak48h": 965,
+  "peak48hAt": "2026-12-02T20:56:06.000Z"
 }
