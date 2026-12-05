@@ -3,16 +3,16 @@
   "appid": "4025700",
   "steamAppid": 4025700,
   "name": "Heartopia",
-  "players": 9598,
+  "players": 9563,
   "allTimePeak": 66118,
   "peak24h": 9645,
   "peak24hAt": "2026-12-05T14:51:05.000Z",
-  "updatedAt": "2026-12-05T15:11:11.913Z",
+  "updatedAt": "2026-12-05T15:16:10.246Z",
   "img_url": "2026/01/heartopia-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-05T15:11:11.913Z",
-    "updatedAtTs": 1796483471,
+    "updatedAt": "2026-12-05T15:16:10.246Z",
+    "updatedAtTs": 1796483770,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796483471,
-        9598
+        1796483770,
+        9563
       ],
       "peak24h": [
         1796482265,
         9645
       ],
       "peak48h": [
-        1796310677,
+        1796311024,
         10149
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796310677,
-          10149
-        ],
         [
           1796311024,
           10149
@@ -2332,6 +2328,10 @@
         [
           1796483471,
           9598
+        ],
+        [
+          1796483770,
+          9563
         ]
       ],
       "hourlyPeak": [
@@ -5021,7 +5021,7 @@
         ],
         [
           1796310000,
-          10019
+          10149
         ]
       ],
       "dailyPeak": [
@@ -5327,5 +5327,5 @@
     }
   },
   "peak48h": 10149,
-  "peak48hAt": "2026-12-03T15:11:17.000Z"
+  "peak48hAt": "2026-12-03T15:17:04.000Z"
 }
