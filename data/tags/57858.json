@@ -3,16 +3,16 @@
   "appid": "312670",
   "steamAppid": 312670,
   "name": "Strange Brigade",
-  "players": 75,
+  "players": 74,
   "allTimePeak": 22426,
-  "peak24h": 76,
-  "peak24hAt": "2026-12-04T14:31:13.000Z",
-  "updatedAt": "2026-12-05T14:31:13.305Z",
+  "peak24h": 75,
+  "peak24hAt": "2026-12-04T14:56:07.000Z",
+  "updatedAt": "2026-12-05T14:36:18.657Z",
   "img_url": "2024/11/mixcollage-19-nov-2024-02-07-pm-6827.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-05T14:31:13.305Z",
-    "updatedAtTs": 1796481073,
+    "updatedAt": "2026-12-05T14:36:18.657Z",
+    "updatedAtTs": 1796481378,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796481073,
-        75
+        1796481378,
+        74
       ],
       "peak24h": [
-        1796394673,
-        76
+        1796396167,
+        75
       ],
       "peak48h": [
-        1796308577,
-        95
+        1796308886,
+        90
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796308346,
-          90
-        ],
-        [
-          1796308577,
-          95
-        ],
         [
           1796308886,
           90
@@ -2324,6 +2316,10 @@
         [
           1796481073,
           75
+        ],
+        [
+          1796481378,
+          74
         ]
       ],
       "hourlyPeak": [
@@ -5714,6 +5710,6 @@
       ]
     }
   },
-  "peak48h": 95,
-  "peak48hAt": "2026-12-03T14:36:17.000Z"
+  "peak48h": 90,
+  "peak48hAt": "2026-12-03T14:41:26.000Z"
 }
