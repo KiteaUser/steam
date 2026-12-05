@@ -3,16 +3,16 @@
   "appid": "437220",
   "steamAppid": 437220,
   "name": "The Culling",
-  "players": 10,
+  "players": 15,
   "allTimePeak": 12995,
-  "peak24h": 12,
-  "peak24hAt": "2026-12-04T21:56:04.000Z",
-  "updatedAt": "2026-12-05T20:05:59.422Z",
+  "peak24h": 15,
+  "peak24hAt": "2026-12-05T20:11:06.000Z",
+  "updatedAt": "2026-12-05T20:11:06.977Z",
   "img_url": "2025/01/mixcollage-31-jan-2025-10-13-am-5126.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-05T20:05:59.422Z",
-    "updatedAtTs": 1796501159,
+    "updatedAt": "2026-12-05T20:11:06.977Z",
+    "updatedAtTs": 1796501466,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796501159,
-        10
+        1796501466,
+        15
       ],
       "peak24h": [
-        1796421364,
-        12
+        1796501466,
+        15
       ],
       "peak48h": [
-        1796336472,
-        13
+        1796501466,
+        15
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796328373,
-          9
-        ],
         [
           1796328670,
           7
@@ -1096,6 +1092,10 @@
         [
           1796501159,
           10
+        ],
+        [
+          1796501466,
+          15
         ]
       ],
       "hourlyPeak": [
@@ -2961,7 +2961,7 @@
         ],
         [
           1796328000,
-          7
+          9
         ]
       ],
       "dailyPeak": [
@@ -3742,6 +3742,6 @@
       ]
     }
   },
-  "peak48h": 13,
-  "peak48hAt": "2026-12-03T22:21:12.000Z"
+  "peak48h": 15,
+  "peak48hAt": "2026-12-05T20:11:06.000Z"
 }
