@@ -3,16 +3,16 @@
   "appid": "9200",
   "steamAppid": 9200,
   "name": "RAGE",
-  "players": 60,
+  "players": 61,
   "allTimePeak": 18059,
   "peak24h": 91,
   "peak24hAt": "2026-12-05T17:51:17.000Z",
-  "updatedAt": "2026-12-05T22:41:01.595Z",
+  "updatedAt": "2026-12-05T22:46:08.765Z",
   "img_url": "2024/12/mixcollage-13-dec-2024-07-05-am-5906.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-05T22:41:01.595Z",
-    "updatedAtTs": 1796510461,
+    "updatedAt": "2026-12-05T22:46:08.765Z",
+    "updatedAtTs": 1796510768,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1796510461,
-        60
+        1796510768,
+        61
       ],
       "peak24h": [
         1796493077,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796337670,
-          52
-        ],
         [
           1796337979,
           56
@@ -2336,6 +2332,10 @@
         [
           1796510461,
           60
+        ],
+        [
+          1796510768,
+          61
         ]
       ],
       "hourlyPeak": [
