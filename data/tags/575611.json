@@ -3,16 +3,16 @@
   "appid": "2488620",
   "steamAppid": 2488620,
   "name": "F1 24",
-  "players": 213,
+  "players": 202,
   "allTimePeak": 13327,
   "peak24h": 360,
   "peak24hAt": "2026-12-04T16:01:44.000Z",
-  "updatedAt": "2026-12-05T09:16:18.933Z",
+  "updatedAt": "2026-12-05T09:23:19.111Z",
   "img_url": "2024/12/mixcollage-12-dec-2024-08-51-am-5472.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-05T09:16:18.933Z",
-    "updatedAtTs": 1796462178,
+    "updatedAt": "2026-12-05T09:23:19.111Z",
+    "updatedAtTs": 1796462599,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1796462178,
-        213
+        1796462599,
+        202
       ],
       "peak24h": [
         1796400104,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796289682,
-          127
-        ],
         [
           1796289959,
           127
@@ -2324,6 +2320,10 @@
         [
           1796462178,
           213
+        ],
+        [
+          1796462599,
+          202
         ]
       ],
       "hourlyPeak": [
