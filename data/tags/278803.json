@@ -3,16 +3,16 @@
   "appid": "400",
   "steamAppid": 400,
   "name": "Portal",
-  "players": 532,
+  "players": 519,
   "allTimePeak": 20672,
   "peak24h": 532,
   "peak24hAt": "2026-12-05T15:41:17.000Z",
-  "updatedAt": "2026-12-05T15:46:07.436Z",
+  "updatedAt": "2026-12-05T15:51:11.240Z",
   "img_url": "2024/12/mixcollage-13-dec-2024-07-12-am-9516-1.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-05T15:46:07.436Z",
-    "updatedAtTs": 1796485567,
+    "updatedAt": "2026-12-05T15:51:11.240Z",
+    "updatedAtTs": 1796485871,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1796485567,
-        532
+        1796485871,
+        519
       ],
       "peak24h": [
         1796485277,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796312786,
-          350
-        ],
         [
           1796313082,
           343
@@ -2340,6 +2336,10 @@
         [
           1796485567,
           532
+        ],
+        [
+          1796485871,
+          519
         ]
       ],
       "hourlyPeak": [
@@ -5029,7 +5029,7 @@
         ],
         [
           1796310000,
-          344
+          350
         ]
       ],
       "dailyPeak": [
