@@ -3,16 +3,16 @@
   "appid": "1938010",
   "steamAppid": 1938010,
   "name": "WILD HEARTS",
-  "players": 267,
+  "players": 265,
   "allTimePeak": 28511,
   "peak24h": 267,
   "peak24hAt": "2026-12-05T13:25:59.000Z",
-  "updatedAt": "2026-12-05T13:25:59.040Z",
+  "updatedAt": "2026-12-05T13:31:18.848Z",
   "img_url": "2024/12/mixcollage-10-dec-2024-10-31-am-8934.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-05T13:25:59.040Z",
-    "updatedAtTs": 1796477159,
+    "updatedAt": "2026-12-05T13:31:18.848Z",
+    "updatedAtTs": 1796477478,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796477159,
-        267
+        1796477478,
+        265
       ],
       "peak24h": [
         1796477159,
         267
       ],
       "peak48h": [
-        1796304371,
+        1796477159,
         267
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796304371,
-          267
-        ],
         [
           1796304688,
           265
@@ -2332,6 +2328,10 @@
         [
           1796477159,
           267
+        ],
+        [
+          1796477478,
+          265
         ]
       ],
       "hourlyPeak": [
@@ -5021,7 +5021,7 @@
         ],
         [
           1796302800,
-          264
+          267
         ]
       ],
       "dailyPeak": [
@@ -5467,5 +5467,5 @@
     }
   },
   "peak48h": 267,
-  "peak48hAt": "2026-12-03T13:26:11.000Z"
+  "peak48hAt": "2026-12-05T13:25:59.000Z"
 }
