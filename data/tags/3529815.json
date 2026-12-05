@@ -7,12 +7,12 @@
   "allTimePeak": 69232,
   "peak24h": 65445,
   "peak24hAt": "2026-12-04T21:01:37.000Z",
-  "updatedAt": "2026-12-05T16:16:07.900Z",
+  "updatedAt": "2026-12-05T16:21:08.170Z",
   "img_url": "2025/08/warhammer-40-000-dawn-of-war-iv-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-05T16:16:07.900Z",
-    "updatedAtTs": 1796487367,
+    "updatedAt": "2026-12-05T16:21:08.170Z",
+    "updatedAtTs": 1796487668,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,7 +23,7 @@
     },
     "summary": {
       "current": [
-        1796487367,
+        1796487668,
         64372
       ],
       "peak24h": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796314572,
-          33167
-        ],
         [
           1796314885,
           29308
@@ -2336,12 +2332,16 @@
         [
           1796487367,
           64372
+        ],
+        [
+          1796487668,
+          64372
         ]
       ],
       "hourlyPeak": [
         [
           1796313600,
-          25430
+          33167
         ]
       ],
       "dailyPeak": [],
