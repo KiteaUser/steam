@@ -3,16 +3,16 @@
   "appid": "1414850",
   "steamAppid": 1414850,
   "name": "Nickelodeon All-Star Brawl",
-  "players": 4,
+  "players": 11,
   "allTimePeak": 13314,
-  "peak24h": 10,
-  "peak24hAt": "2026-12-05T02:51:09.000Z",
-  "updatedAt": "2026-12-05T20:51:00.902Z",
+  "peak24h": 11,
+  "peak24hAt": "2026-12-05T20:55:57.000Z",
+  "updatedAt": "2026-12-05T20:55:57.162Z",
   "img_url": "2024/12/mixcollage-04-dec-2024-08-47-am-4177.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-05T20:51:00.902Z",
-    "updatedAtTs": 1796503860,
+    "updatedAt": "2026-12-05T20:55:57.162Z",
+    "updatedAtTs": 1796504157,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796503860,
-        4
+        1796504157,
+        11
       ],
       "peak24h": [
-        1796439069,
-        10
+        1796504157,
+        11
       ],
       "peak48h": [
-        1796381476,
-        10
+        1796504157,
+        11
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796331070,
-          7
-        ],
         [
           1796331362,
           8
@@ -2284,6 +2280,10 @@
         [
           1796503860,
           4
+        ],
+        [
+          1796504157,
+          11
         ]
       ],
       "hourlyPeak": [
@@ -5474,6 +5474,6 @@
       ]
     }
   },
-  "peak48h": 10,
-  "peak48hAt": "2026-12-04T10:51:16.000Z"
+  "peak48h": 11,
+  "peak48hAt": "2026-12-05T20:55:57.000Z"
 }
