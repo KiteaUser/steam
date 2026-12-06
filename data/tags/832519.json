@@ -3,16 +3,16 @@
   "appid": "2217000",
   "steamAppid": 2217000,
   "name": "Rivals of Aether II",
-  "players": 847,
+  "players": 833,
   "allTimePeak": 11765,
   "peak24h": 1057,
   "peak24hAt": "2026-12-05T04:41:02.000Z",
-  "updatedAt": "2026-12-06T02:16:01.395Z",
+  "updatedAt": "2026-12-06T02:21:14.398Z",
   "img_url": "2024/12/mixcollage-10-dec-2024-07-06-am-28.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-06T02:16:01.395Z",
-    "updatedAtTs": 1796523361,
+    "updatedAt": "2026-12-06T02:21:14.398Z",
+    "updatedAtTs": 1796523674,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796523361,
-        847
+        1796523674,
+        833
       ],
       "peak24h": [
         1796445662,
         1057
       ],
       "peak48h": [
-        1796350872,
-        1098
+        1796351157,
+        1092
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796350577,
-          1092
-        ],
-        [
-          1796350872,
-          1098
-        ],
         [
           1796351157,
           1092
@@ -2340,6 +2332,10 @@
         [
           1796523361,
           847
+        ],
+        [
+          1796523674,
+          833
         ]
       ],
       "hourlyPeak": [
@@ -5029,7 +5025,7 @@
         ],
         [
           1796349600,
-          1085
+          1098
         ]
       ],
       "dailyPeak": [
@@ -5394,6 +5390,6 @@
       ]
     }
   },
-  "peak48h": 1098,
-  "peak48hAt": "2026-12-04T02:21:12.000Z"
+  "peak48h": 1092,
+  "peak48hAt": "2026-12-04T02:25:57.000Z"
 }
