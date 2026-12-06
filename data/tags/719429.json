@@ -3,16 +3,16 @@
   "appid": "2622000",
   "steamAppid": 2622000,
   "name": "Astral Party",
-  "players": 5403,
+  "players": 5279,
   "allTimePeak": 34387,
-  "peak24h": 5685,
-  "peak24hAt": "2026-12-05T14:51:05.000Z",
-  "updatedAt": "2026-12-06T14:51:03.453Z",
+  "peak24h": 5641,
+  "peak24hAt": "2026-12-05T14:56:06.000Z",
+  "updatedAt": "2026-12-06T14:55:57.060Z",
   "img_url": "2024/11/mixcollage-20-nov-2024-04-20-am-6842.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-06T14:51:03.453Z",
-    "updatedAtTs": 1796568663,
+    "updatedAt": "2026-12-06T14:55:57.060Z",
+    "updatedAtTs": 1796568957,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,12 +23,12 @@
     },
     "summary": {
       "current": [
-        1796568663,
-        5403
+        1796568957,
+        5279
       ],
       "peak24h": [
-        1796482265,
-        5685
+        1796482566,
+        5641
       ],
       "peak48h": [
         1796481666,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796395880,
-          5682
-        ],
         [
           1796396167,
           5682
@@ -2336,6 +2332,10 @@
         [
           1796568663,
           5403
+        ],
+        [
+          1796568957,
+          5279
         ]
       ],
       "hourlyPeak": [
