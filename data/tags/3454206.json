@@ -3,16 +3,16 @@
   "appid": "2134320",
   "steamAppid": 2134320,
   "name": "ENA: Dream BBQ",
-  "players": 99,
+  "players": 92,
   "allTimePeak": 10988,
   "peak24h": 116,
-  "peak24hAt": "2026-12-05T21:41:07.000Z",
-  "updatedAt": "2026-12-06T21:41:01.277Z",
+  "peak24hAt": "2026-12-05T21:55:55.000Z",
+  "updatedAt": "2026-12-06T21:46:03.340Z",
   "img_url": "2025/03/ena-dream-bbq-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-06T21:41:01.277Z",
-    "updatedAtTs": 1796593261,
+    "updatedAt": "2026-12-06T21:46:03.340Z",
+    "updatedAtTs": 1796593563,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796593261,
-        99
+        1796593563,
+        92
       ],
       "peak24h": [
-        1796506867,
+        1796507755,
         116
       ],
       "peak48h": [
-        1796420462,
-        121
+        1796506576,
+        118
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796420462,
-          121
-        ],
         [
           1796420779,
           112
@@ -2344,6 +2340,10 @@
         [
           1796593261,
           99
+        ],
+        [
+          1796593563,
+          92
         ]
       ],
       "hourlyPeak": [
@@ -5033,7 +5033,7 @@
         ],
         [
           1796418000,
-          117
+          121
         ]
       ],
       "dailyPeak": [
@@ -5382,6 +5382,6 @@
       ]
     }
   },
-  "peak48h": 121,
-  "peak48hAt": "2026-12-04T21:41:02.000Z"
+  "peak48h": 118,
+  "peak48hAt": "2026-12-05T21:36:16.000Z"
 }
