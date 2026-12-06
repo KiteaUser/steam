@@ -3,16 +3,16 @@
   "appid": "1562430",
   "steamAppid": 1562430,
   "name": "DREDGE",
-  "players": 930,
+  "players": 920,
   "allTimePeak": 12686,
   "peak24h": 930,
   "peak24hAt": "2026-12-06T15:41:06.000Z",
-  "updatedAt": "2026-12-06T15:41:06.203Z",
+  "updatedAt": "2026-12-06T15:46:00.399Z",
   "img_url": "2024/12/mixcollage-11-dec-2024-01-23-am-8944.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-06T15:41:06.203Z",
-    "updatedAtTs": 1796571666,
+    "updatedAt": "2026-12-06T15:46:00.399Z",
+    "updatedAtTs": 1796571960,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1796571666,
-        930
+        1796571960,
+        920
       ],
       "peak24h": [
         1796571666,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796398874,
-          520
-        ],
         [
           1796399175,
           528
@@ -2340,6 +2336,10 @@
         [
           1796571666,
           930
+        ],
+        [
+          1796571960,
+          920
         ]
       ],
       "hourlyPeak": [
@@ -5029,7 +5029,7 @@
         ],
         [
           1796396400,
-          497
+          520
         ]
       ],
       "dailyPeak": [
