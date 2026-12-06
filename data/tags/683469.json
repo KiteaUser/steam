@@ -3,16 +3,16 @@
   "appid": "1283700",
   "steamAppid": 1283700,
   "name": "SUPERVIVE",
-  "players": 5,
+  "players": 6,
   "allTimePeak": 47913,
-  "peak24h": 16,
-  "peak24hAt": "2026-12-05T05:51:07.000Z",
-  "updatedAt": "2026-12-06T05:46:10.157Z",
+  "peak24h": 15,
+  "peak24hAt": "2026-12-05T05:56:56.000Z",
+  "updatedAt": "2026-12-06T05:51:29.418Z",
   "img_url": "2024/11/mixcollage-27-nov-2024-09-30-pm-1031-1.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-06T05:46:10.157Z",
-    "updatedAtTs": 1796535970,
+    "updatedAt": "2026-12-06T05:51:29.418Z",
+    "updatedAtTs": 1796536289,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,12 +23,12 @@
     },
     "summary": {
       "current": [
-        1796535970,
-        5
+        1796536289,
+        6
       ],
       "peak24h": [
-        1796449867,
-        16
+        1796450216,
+        15
       ],
       "peak48h": [
         1796447780,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796363186,
-          9
-        ],
-        [
-          1796363478,
-          9
-        ],
         [
           1796363773,
           9
@@ -2248,6 +2240,10 @@
         [
           1796535970,
           5
+        ],
+        [
+          1796536289,
+          6
         ]
       ],
       "hourlyPeak": [
