@@ -3,16 +3,16 @@
   "appid": "43110",
   "steamAppid": 43110,
   "name": "Metro 2033",
-  "players": 32,
+  "players": 30,
   "allTimePeak": 14743,
   "peak24h": 79,
   "peak24hAt": "2026-12-05T17:31:16.000Z",
-  "updatedAt": "2026-12-06T01:21:06.701Z",
+  "updatedAt": "2026-12-06T01:25:59.230Z",
   "img_url": "2024/12/mixcollage-07-dec-2024-11-47-pm-7454.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-06T01:21:06.701Z",
-    "updatedAtTs": 1796520066,
+    "updatedAt": "2026-12-06T01:25:59.230Z",
+    "updatedAtTs": 1796520359,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1796520066,
-        32
+        1796520359,
+        30
       ],
       "peak24h": [
         1796491876,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796347311,
-          20
-        ],
         [
           1796347608,
           20
@@ -2332,6 +2328,10 @@
         [
           1796520066,
           32
+        ],
+        [
+          1796520359,
+          30
         ]
       ],
       "hourlyPeak": [
