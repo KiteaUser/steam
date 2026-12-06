@@ -3,16 +3,16 @@
   "appid": "3167020",
   "steamAppid": 3167020,
   "name": "Escape from Duckov",
-  "players": 1624,
+  "players": 1522,
   "allTimePeak": 301322,
   "peak24h": 4901,
   "peak24hAt": "2026-12-06T13:26:13.000Z",
-  "updatedAt": "2026-12-06T18:26:01.535Z",
+  "updatedAt": "2026-12-06T18:31:23.308Z",
   "img_url": "2025/10/escape-from-duckov-tag-image.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-06T18:26:01.535Z",
-    "updatedAtTs": 1796581561,
+    "updatedAt": "2026-12-06T18:31:23.308Z",
+    "updatedAtTs": 1796581883,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1796581561,
-        1624
+        1796581883,
+        1522
       ],
       "peak24h": [
         1796563573,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796409074,
-          1646
-        ],
         [
           1796409373,
           1533
@@ -2336,6 +2332,10 @@
         [
           1796581561,
           1624
+        ],
+        [
+          1796581883,
+          1522
         ]
       ],
       "hourlyPeak": [
