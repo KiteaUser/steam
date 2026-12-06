@@ -3,16 +3,16 @@
   "appid": "1549970",
   "steamAppid": 1549970,
   "name": "Aliens: Fireteam Elite",
-  "players": 151,
+  "players": 162,
   "allTimePeak": 15568,
-  "peak24h": 155,
-  "peak24hAt": "2026-12-05T20:41:08.000Z",
-  "updatedAt": "2026-12-06T19:41:17.858Z",
+  "peak24h": 162,
+  "peak24hAt": "2026-12-06T19:46:11.000Z",
+  "updatedAt": "2026-12-06T19:46:11.869Z",
   "img_url": "2022/10/AliensFireteamTagPage.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-06T19:41:17.858Z",
-    "updatedAtTs": 1796586077,
+    "updatedAt": "2026-12-06T19:46:11.869Z",
+    "updatedAtTs": 1796586371,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796586077,
-        151
+        1796586371,
+        162
       ],
       "peak24h": [
-        1796503268,
-        155
+        1796586371,
+        162
       ],
       "peak48h": [
-        1796503268,
-        155
+        1796586371,
+        162
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796413278,
-          99
-        ],
         [
           1796413579,
           94
@@ -2332,6 +2328,10 @@
         [
           1796586077,
           151
+        ],
+        [
+          1796586371,
+          162
         ]
       ],
       "hourlyPeak": [
@@ -5021,7 +5021,7 @@
         ],
         [
           1796410800,
-          93
+          99
         ]
       ],
       "dailyPeak": [
@@ -5542,6 +5542,6 @@
       ]
     }
   },
-  "peak48h": 155,
-  "peak48hAt": "2026-12-05T20:41:08.000Z"
+  "peak48h": 162,
+  "peak48hAt": "2026-12-06T19:46:11.000Z"
 }
