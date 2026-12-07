@@ -7,12 +7,12 @@
   "allTimePeak": 10026,
   "peak24h": 176,
   "peak24hAt": "2026-12-07T03:16:12.000Z",
-  "updatedAt": "2026-12-07T20:26:15.516Z",
+  "updatedAt": "2026-12-07T20:31:23.992Z",
   "img_url": "2024/10/hundred-line-cover.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-07T20:26:15.516Z",
-    "updatedAtTs": 1796675175,
+    "updatedAt": "2026-12-07T20:31:23.992Z",
+    "updatedAtTs": 1796675483,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,7 +23,7 @@
     },
     "summary": {
       "current": [
-        1796675175,
+        1796675483,
         149
       ],
       "peak24h": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796502679,
-          170
-        ],
         [
           1796502961,
           161
@@ -2331,6 +2327,10 @@
         ],
         [
           1796675175,
+          149
+        ],
+        [
+          1796675483,
           149
         ]
       ],
@@ -5021,7 +5021,7 @@
         ],
         [
           1796500800,
-          161
+          170
         ]
       ],
       "dailyPeak": [
