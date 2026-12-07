@@ -7,12 +7,12 @@
   "allTimePeak": 33761,
   "peak24h": 2231,
   "peak24hAt": "2026-12-06T17:01:22.000Z",
-  "updatedAt": "2026-12-07T09:01:30.433Z",
+  "updatedAt": "2026-12-07T09:06:04.730Z",
   "img_url": "2025/04/roadcraft-tag-image.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-07T09:01:30.433Z",
-    "updatedAtTs": 1796634090,
+    "updatedAt": "2026-12-07T09:06:04.730Z",
+    "updatedAtTs": 1796634364,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,7 +23,7 @@
     },
     "summary": {
       "current": [
-        1796634090,
+        1796634364,
         743
       ],
       "peak24h": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796461344,
-          1063
-        ],
         [
           1796461566,
           1063
@@ -2343,6 +2339,10 @@
         ],
         [
           1796634090,
+          743
+        ],
+        [
+          1796634364,
           743
         ]
       ],
@@ -5030,6 +5030,10 @@
         [
           1796457600,
           1025
+        ],
+        [
+          1796461200,
+          1063
         ]
       ],
       "dailyPeak": [

@@ -7,12 +7,12 @@
   "allTimePeak": 27406,
   "peak24h": 1015,
   "peak24hAt": "2026-12-06T13:46:06.000Z",
-  "updatedAt": "2026-12-07T09:01:30.433Z",
+  "updatedAt": "2026-12-07T09:06:04.730Z",
   "img_url": "2025/03/torchlight-infinite-cover.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-07T09:01:30.433Z",
-    "updatedAtTs": 1796634090,
+    "updatedAt": "2026-12-07T09:06:04.730Z",
+    "updatedAtTs": 1796634364,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,7 +23,7 @@
     },
     "summary": {
       "current": [
-        1796634090,
+        1796634364,
         594
       ],
       "peak24h": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796461344,
-          801
-        ],
         [
           1796461566,
           808
@@ -2343,6 +2339,10 @@
         ],
         [
           1796634090,
+          594
+        ],
+        [
+          1796634364,
           594
         ]
       ],
@@ -5030,6 +5030,10 @@
         [
           1796457600,
           807
+        ],
+        [
+          1796461200,
+          801
         ]
       ],
       "dailyPeak": [
