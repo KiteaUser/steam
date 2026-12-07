@@ -3,16 +3,16 @@
   "appid": "774861",
   "steamAppid": 774861,
   "name": "Project Winter",
-  "players": 50,
+  "players": 39,
   "allTimePeak": 38794,
   "peak24h": 126,
   "peak24hAt": "2026-12-07T13:46:05.000Z",
-  "updatedAt": "2026-12-07T15:51:29.095Z",
+  "updatedAt": "2026-12-07T15:56:10.277Z",
   "img_url": "2025/02/mixcollage-05-feb-2025-07-14-am-101.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-07T15:51:29.095Z",
-    "updatedAtTs": 1796658689,
+    "updatedAt": "2026-12-07T15:56:10.277Z",
+    "updatedAtTs": 1796658970,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1796658689,
-        50
+        1796658970,
+        39
       ],
       "peak24h": [
         1796651165,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796486164,
-          108
-        ],
         [
           1796486490,
           108
@@ -2340,6 +2336,10 @@
         [
           1796658689,
           50
+        ],
+        [
+          1796658970,
+          39
         ]
       ],
       "hourlyPeak": [
