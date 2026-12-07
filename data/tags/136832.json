@@ -3,16 +3,16 @@
   "appid": "24200",
   "steamAppid": 24200,
   "name": "DC Universe Online",
-  "players": 556,
+  "players": 561,
   "allTimePeak": 17701,
   "peak24h": 670,
-  "peak24hAt": "2026-12-06T22:06:01.000Z",
-  "updatedAt": "2026-12-07T22:01:29.639Z",
+  "peak24hAt": "2026-12-06T22:11:13.000Z",
+  "updatedAt": "2026-12-07T22:06:05.169Z",
   "img_url": "2022/10/DCUniverseOnlineTagPage.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-07T22:01:29.639Z",
-    "updatedAtTs": 1796680889,
+    "updatedAt": "2026-12-07T22:06:05.169Z",
+    "updatedAtTs": 1796681165,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796680889,
-        556
+        1796681165,
+        561
       ],
       "peak24h": [
-        1796594761,
+        1796595073,
         670
       ],
       "peak48h": [
-        1796508362,
-        697
+        1796508672,
+        687
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796508362,
-          697
-        ],
         [
           1796508672,
           687
@@ -2332,6 +2328,10 @@
         [
           1796680889,
           556
+        ],
+        [
+          1796681165,
+          561
         ]
       ],
       "hourlyPeak": [
@@ -5021,7 +5021,7 @@
         ],
         [
           1796508000,
-          695
+          697
         ]
       ],
       "dailyPeak": [
@@ -5982,6 +5982,6 @@
       ]
     }
   },
-  "peak48h": 697,
-  "peak48hAt": "2026-12-05T22:06:02.000Z"
+  "peak48h": 687,
+  "peak48hAt": "2026-12-05T22:11:12.000Z"
 }
