@@ -3,16 +3,16 @@
   "appid": "977880",
   "steamAppid": 977880,
   "name": "Eastward",
-  "players": 31,
+  "players": 32,
   "allTimePeak": 13882,
   "peak24h": 46,
   "peak24hAt": "2026-12-06T13:51:03.000Z",
-  "updatedAt": "2026-12-07T12:51:23.214Z",
+  "updatedAt": "2026-12-07T12:56:14.746Z",
   "img_url": "2024/12/mixcollage-14-dec-2024-01-12-am-3765.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-07T12:51:23.214Z",
-    "updatedAtTs": 1796647883,
+    "updatedAt": "2026-12-07T12:56:14.746Z",
+    "updatedAtTs": 1796648174,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796647883,
-        31
+        1796648174,
+        32
       ],
       "peak24h": [
         1796565063,
         46
       ],
       "peak48h": [
-        1796475365,
+        1796475692,
         48
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796475365,
-          48
-        ],
         [
           1796475692,
           48
@@ -2340,6 +2336,10 @@
         [
           1796647883,
           31
+        ],
+        [
+          1796648174,
+          32
         ]
       ],
       "hourlyPeak": [
@@ -5551,5 +5551,5 @@
     }
   },
   "peak48h": 48,
-  "peak48hAt": "2026-12-05T12:56:05.000Z"
+  "peak48hAt": "2026-12-05T13:01:32.000Z"
 }
