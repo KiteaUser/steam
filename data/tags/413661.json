@@ -3,16 +3,16 @@
   "appid": "1888160",
   "steamAppid": 1888160,
   "name": "ARMORED CORE VI FIRES OF RUBICON",
-  "players": 891,
+  "players": 893,
   "allTimePeak": 156171,
   "peak24h": 1015,
   "peak24hAt": "2026-12-06T14:36:05.000Z",
-  "updatedAt": "2026-12-07T14:21:10.110Z",
+  "updatedAt": "2026-12-07T14:26:09.012Z",
   "img_url": "2024/12/mixcollage-06-dec-2024-02-31-pm-2761.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-07T14:21:10.110Z",
-    "updatedAtTs": 1796653270,
+    "updatedAt": "2026-12-07T14:26:09.012Z",
+    "updatedAtTs": 1796653569,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796653270,
-        891
+        1796653569,
+        893
       ],
       "peak24h": [
         1796567765,
         1015
       ],
       "peak48h": [
-        1796480760,
-        1095
+        1796481073,
+        1088
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796480479,
-          1088
-        ],
-        [
-          1796480760,
-          1095
-        ],
         [
           1796481073,
           1088
@@ -2344,6 +2336,10 @@
         [
           1796653270,
           891
+        ],
+        [
+          1796653569,
+          893
         ]
       ],
       "hourlyPeak": [
@@ -5033,7 +5029,7 @@
         ],
         [
           1796479200,
-          1088
+          1095
         ]
       ],
       "dailyPeak": [
@@ -5462,6 +5458,6 @@
       ]
     }
   },
-  "peak48h": 1095,
-  "peak48hAt": "2026-12-05T14:26:00.000Z"
+  "peak48h": 1088,
+  "peak48hAt": "2026-12-05T14:31:13.000Z"
 }
