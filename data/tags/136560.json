@@ -3,16 +3,16 @@
   "appid": "2357570",
   "steamAppid": 2357570,
   "name": "Overwatch",
-  "players": 48516,
+  "players": 48361,
   "allTimePeak": 165651,
-  "peak24h": 54307,
-  "peak24hAt": "2026-12-06T23:11:09.000Z",
-  "updatedAt": "2026-12-07T23:11:08.330Z",
+  "peak24h": 54042,
+  "peak24hAt": "2026-12-06T23:21:08.000Z",
+  "updatedAt": "2026-12-07T23:16:18.247Z",
   "img_url": "2026/02/overwatch-formerly-overwatch-2-s1-conquest-tag-page-cover-art-1.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-07T23:11:08.330Z",
-    "updatedAtTs": 1796685068,
+    "updatedAt": "2026-12-07T23:16:18.247Z",
+    "updatedAtTs": 1796685378,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,12 +23,12 @@
     },
     "summary": {
       "current": [
-        1796685068,
-        48516
+        1796685378,
+        48361
       ],
       "peak24h": [
-        1796598669,
-        54307
+        1796599268,
+        54042
       ],
       "peak48h": [
         1796591167,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796512273,
-          55713
-        ],
-        [
-          1796512571,
-          55194
-        ],
         [
           1796512869,
           55194
@@ -2336,6 +2328,10 @@
         [
           1796685068,
           48516
+        ],
+        [
+          1796685378,
+          48361
         ]
       ],
       "hourlyPeak": [
