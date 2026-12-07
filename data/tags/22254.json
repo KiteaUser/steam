@@ -3,16 +3,16 @@
   "appid": "1149460",
   "steamAppid": 1149460,
   "name": "Icarus",
-  "players": 3575,
+  "players": 3508,
   "allTimePeak": 52501,
-  "peak24h": 5249,
-  "peak24hAt": "2026-12-06T21:21:09.000Z",
-  "updatedAt": "2026-12-07T21:16:09.295Z",
+  "peak24h": 5065,
+  "peak24hAt": "2026-12-06T21:26:01.000Z",
+  "updatedAt": "2026-12-07T21:21:24.664Z",
   "img_url": "2024/11/mixcollage-20-nov-2024-11-12-am-1999.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-07T21:16:09.295Z",
-    "updatedAtTs": 1796678169,
+    "updatedAt": "2026-12-07T21:21:24.664Z",
+    "updatedAtTs": 1796678484,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,12 +23,12 @@
     },
     "summary": {
       "current": [
-        1796678169,
-        3575
+        1796678484,
+        3508
       ],
       "peak24h": [
-        1796592069,
-        5249
+        1796592361,
+        5065
       ],
       "peak48h": [
         1796583061,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796505378,
-          5179
-        ],
-        [
-          1796505662,
-          5179
-        ],
         [
           1796505960,
           5161
@@ -2336,6 +2328,10 @@
         [
           1796678169,
           3575
+        ],
+        [
+          1796678484,
+          3508
         ]
       ],
       "hourlyPeak": [
