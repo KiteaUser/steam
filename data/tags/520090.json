@@ -3,16 +3,16 @@
   "appid": "1118200",
   "steamAppid": 1118200,
   "name": "People Playground",
-  "players": 1890,
+  "players": 1901,
   "allTimePeak": 17015,
-  "peak24h": 2492,
-  "peak24hAt": "2026-12-06T20:51:15.000Z",
-  "updatedAt": "2026-12-07T20:51:14.947Z",
+  "peak24h": 2463,
+  "peak24hAt": "2026-12-06T21:01:19.000Z",
+  "updatedAt": "2026-12-07T20:56:23.543Z",
   "img_url": "2024/11/mixcollage-26-nov-2024-11-16-pm-3144.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-07T20:51:14.947Z",
-    "updatedAtTs": 1796676674,
+    "updatedAt": "2026-12-07T20:56:23.543Z",
+    "updatedAtTs": 1796676983,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796676674,
-        1890
+        1796676983,
+        1901
       ],
       "peak24h": [
-        1796590275,
-        2492
+        1796590879,
+        2463
       ],
       "peak48h": [
-        1796504157,
-        2991
+        1796504482,
+        2977
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796504157,
-          2991
-        ],
         [
           1796504482,
           2977
@@ -2332,6 +2328,10 @@
         [
           1796676674,
           1890
+        ],
+        [
+          1796676983,
+          1901
         ]
       ],
       "hourlyPeak": [
@@ -5646,6 +5646,6 @@
       ]
     }
   },
-  "peak48h": 2991,
-  "peak48hAt": "2026-12-05T20:55:57.000Z"
+  "peak48h": 2977,
+  "peak48hAt": "2026-12-05T21:01:22.000Z"
 }
