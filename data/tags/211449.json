@@ -3,16 +3,16 @@
   "appid": "599140",
   "steamAppid": 599140,
   "name": "Graveyard Keeper",
-  "players": 1055,
+  "players": 1034,
   "allTimePeak": 46305,
-  "peak24h": 1304,
-  "peak24hAt": "2026-12-06T22:26:07.000Z",
-  "updatedAt": "2026-12-07T22:26:01.502Z",
+  "peak24h": 1270,
+  "peak24hAt": "2026-12-06T22:36:02.000Z",
+  "updatedAt": "2026-12-07T22:31:20.634Z",
   "img_url": "2025/02/mixcollage-08-feb-2025-10-06-am-6940.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-07T22:26:01.502Z",
-    "updatedAtTs": 1796682361,
+    "updatedAt": "2026-12-07T22:31:20.634Z",
+    "updatedAtTs": 1796682680,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,12 +23,12 @@
     },
     "summary": {
       "current": [
-        1796682361,
-        1055
+        1796682680,
+        1034
       ],
       "peak24h": [
-        1796595967,
-        1304
+        1796596562,
+        1270
       ],
       "peak48h": [
         1796585759,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796509573,
-          1303
-        ],
-        [
-          1796509872,
-          1303
-        ],
         [
           1796510163,
           1288
@@ -2336,6 +2328,10 @@
         [
           1796682361,
           1055
+        ],
+        [
+          1796682680,
+          1034
         ]
       ],
       "hourlyPeak": [
