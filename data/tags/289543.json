@@ -3,16 +3,16 @@
   "appid": "480490",
   "steamAppid": 480490,
   "name": "Prey",
-  "players": 285,
+  "players": 279,
   "allTimePeak": 24594,
   "peak24h": 389,
   "peak24hAt": "2026-12-06T19:11:12.000Z",
-  "updatedAt": "2026-12-07T17:46:16.052Z",
+  "updatedAt": "2026-12-07T17:51:17.208Z",
   "img_url": "2024/12/mixcollage-04-dec-2024-07-25-pm-2701.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-07T17:46:16.052Z",
-    "updatedAtTs": 1796665576,
+    "updatedAt": "2026-12-07T17:51:17.208Z",
+    "updatedAtTs": 1796665877,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796665576,
-        285
+        1796665877,
+        279
       ],
       "peak24h": [
         1796584272,
         389
       ],
       "peak48h": [
-        1796493077,
+        1796493692,
         397
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796493077,
-          397
-        ],
         [
           1796493372,
           394
@@ -2344,6 +2340,10 @@
         [
           1796665576,
           285
+        ],
+        [
+          1796665877,
+          279
         ]
       ],
       "hourlyPeak": [
@@ -5763,5 +5763,5 @@
     }
   },
   "peak48h": 397,
-  "peak48hAt": "2026-12-05T17:51:17.000Z"
+  "peak48hAt": "2026-12-05T18:01:32.000Z"
 }
