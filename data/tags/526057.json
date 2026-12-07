@@ -3,16 +3,16 @@
   "appid": "717690",
   "steamAppid": 717690,
   "name": "OVERKILL's The Walking Dead",
-  "players": 1,
+  "players": 2,
   "allTimePeak": 14375,
   "peak24h": 4,
-  "peak24hAt": "2026-12-06T14:41:04.000Z",
-  "updatedAt": "2026-12-07T14:36:22.196Z",
+  "peak24hAt": "2026-12-06T14:46:18.000Z",
+  "updatedAt": "2026-12-07T14:41:07.833Z",
   "img_url": "2024/12/mixcollage-30-dec-2024-10-01-am-4916.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-07T14:36:22.196Z",
-    "updatedAtTs": 1796654182,
+    "updatedAt": "2026-12-07T14:41:07.833Z",
+    "updatedAtTs": 1796654467,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796654182,
-        1
+        1796654467,
+        2
       ],
       "peak24h": [
-        1796568064,
+        1796568378,
         4
       ],
       "peak48h": [
-        1796481666,
+        1796481967,
         7
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796481666,
-          7
-        ],
         [
           1796481967,
           7
@@ -1732,6 +1728,10 @@
         [
           1796654182,
           1
+        ],
+        [
+          1796654467,
+          2
         ]
       ],
       "hourlyPeak": [
@@ -4379,5 +4379,5 @@
     }
   },
   "peak48h": 7,
-  "peak48hAt": "2026-12-05T14:41:06.000Z"
+  "peak48hAt": "2026-12-05T14:46:07.000Z"
 }

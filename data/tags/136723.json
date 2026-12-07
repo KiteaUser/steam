@@ -3,16 +3,16 @@
   "appid": "699130",
   "steamAppid": 699130,
   "name": "World War Z",
-  "players": 3022,
+  "players": 3005,
   "allTimePeak": 8036,
   "peak24h": 3919,
-  "peak24hAt": "2026-12-06T14:41:04.000Z",
-  "updatedAt": "2026-12-07T14:36:22.196Z",
+  "peak24hAt": "2026-12-06T14:46:18.000Z",
+  "updatedAt": "2026-12-07T14:41:07.833Z",
   "img_url": "2025/10/world-war-z-game-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-07T14:36:22.196Z",
-    "updatedAtTs": 1796654182,
+    "updatedAt": "2026-12-07T14:41:07.833Z",
+    "updatedAtTs": 1796654467,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796654182,
-        3022
+        1796654467,
+        3005
       ],
       "peak24h": [
-        1796568064,
+        1796568378,
         3919
       ],
       "peak48h": [
-        1796481666,
+        1796481967,
         4367
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796481666,
-          4367
-        ],
         [
           1796481967,
           4367
@@ -2340,6 +2336,10 @@
         [
           1796654182,
           3022
+        ],
+        [
+          1796654467,
+          3005
         ]
       ],
       "hourlyPeak": [
@@ -5029,7 +5029,7 @@
         ],
         [
           1796479200,
-          4307
+          4367
         ]
       ],
       "dailyPeak": [
@@ -5551,5 +5551,5 @@
     }
   },
   "peak48h": 4367,
-  "peak48hAt": "2026-12-05T14:41:06.000Z"
+  "peak48hAt": "2026-12-05T14:46:07.000Z"
 }

@@ -3,16 +3,16 @@
   "appid": "1144200",
   "steamAppid": 1144200,
   "name": "Ready or Not",
-  "players": 15649,
+  "players": 15494,
   "allTimePeak": 55174,
-  "peak24h": 19425,
-  "peak24hAt": "2026-12-06T14:41:04.000Z",
-  "updatedAt": "2026-12-07T14:36:22.196Z",
+  "peak24h": 19178,
+  "peak24hAt": "2026-12-06T14:51:03.000Z",
+  "updatedAt": "2026-12-07T14:41:07.833Z",
   "img_url": "2025/09/ready-or-not-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-07T14:36:22.196Z",
-    "updatedAtTs": 1796654182,
+    "updatedAt": "2026-12-07T14:41:07.833Z",
+    "updatedAtTs": 1796654467,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796654182,
-        15649
+        1796654467,
+        15494
       ],
       "peak24h": [
-        1796568064,
-        19425
+        1796568663,
+        19178
       ],
       "peak48h": [
-        1796481666,
-        20735
+        1796481967,
+        20690
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796481666,
-          20735
-        ],
         [
           1796481967,
           20690
@@ -2340,6 +2336,10 @@
         [
           1796654182,
           15649
+        ],
+        [
+          1796654467,
+          15494
         ]
       ],
       "hourlyPeak": [
@@ -5538,6 +5538,6 @@
       ]
     }
   },
-  "peak48h": 20735,
-  "peak48hAt": "2026-12-05T14:41:06.000Z"
+  "peak48h": 20690,
+  "peak48hAt": "2026-12-05T14:46:07.000Z"
 }
