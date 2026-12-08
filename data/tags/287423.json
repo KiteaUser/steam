@@ -3,16 +3,16 @@
   "appid": "8500",
   "steamAppid": 8500,
   "name": "EVE Online",
-  "players": 4684,
+  "players": 4657,
   "allTimePeak": 10627,
   "peak24h": 4891,
   "peak24hAt": "2026-12-08T18:51:18.000Z",
-  "updatedAt": "2026-12-08T20:32:04.629Z",
+  "updatedAt": "2026-12-08T20:36:16.134Z",
   "img_url": "2024/12/mixcollage-04-dec-2024-07-28-am-8986.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T20:32:04.629Z",
-    "updatedAtTs": 1796761924,
+    "updatedAt": "2026-12-08T20:36:16.134Z",
+    "updatedAtTs": 1796762176,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796761924,
-        4684
+        1796762176,
+        4657
       ],
       "peak24h": [
         1796755878,
         4891
       ],
       "peak48h": [
-        1796589365,
-        4973
+        1796589669,
+        4968
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796589365,
-          4973
-        ],
         [
           1796589669,
           4968
@@ -2332,6 +2328,10 @@
         [
           1796761924,
           4684
+        ],
+        [
+          1796762176,
+          4657
         ]
       ],
       "hourlyPeak": [
@@ -5986,6 +5986,6 @@
       ]
     }
   },
-  "peak48h": 4973,
-  "peak48hAt": "2026-12-06T20:36:05.000Z"
+  "peak48h": 4968,
+  "peak48hAt": "2026-12-06T20:41:09.000Z"
 }
