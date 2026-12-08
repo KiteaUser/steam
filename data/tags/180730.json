@@ -3,16 +3,16 @@
   "appid": "1144200",
   "steamAppid": 1144200,
   "name": "Ready or Not",
-  "players": 11612,
+  "players": 11331,
   "allTimePeak": 55174,
   "peak24h": 14746,
   "peak24hAt": "2026-12-08T14:31:25.000Z",
-  "updatedAt": "2026-12-08T15:41:18.344Z",
+  "updatedAt": "2026-12-08T15:46:15.627Z",
   "img_url": "2025/09/ready-or-not-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T15:41:18.344Z",
-    "updatedAtTs": 1796744478,
+    "updatedAt": "2026-12-08T15:46:15.627Z",
+    "updatedAtTs": 1796744775,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796744478,
-        11612
+        1796744775,
+        11331
       ],
       "peak24h": [
         1796740285,
         14746
       ],
       "peak48h": [
-        1796571960,
-        16880
+        1796572267,
+        16264
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796571960,
-          16880
-        ],
         [
           1796572267,
           16264
@@ -2332,6 +2328,10 @@
         [
           1796744478,
           11612
+        ],
+        [
+          1796744775,
+          11331
         ]
       ],
       "hourlyPeak": [
@@ -5534,6 +5534,6 @@
       ]
     }
   },
-  "peak48h": 16880,
-  "peak48hAt": "2026-12-06T15:46:00.000Z"
+  "peak48h": 16264,
+  "peak48hAt": "2026-12-06T15:51:07.000Z"
 }
