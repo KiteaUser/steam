@@ -3,16 +3,16 @@
   "appid": "3489700",
   "steamAppid": 3489700,
   "name": "Stellar Blade",
-  "players": 4098,
+  "players": 4095,
   "allTimePeak": 192078,
   "peak24h": 4123,
   "peak24hAt": "2026-12-08T14:26:15.000Z",
-  "updatedAt": "2026-12-08T14:36:05.922Z",
+  "updatedAt": "2026-12-08T14:41:17.042Z",
   "img_url": "2024/12/mixcollage-25-dec-2024-06-17-am-4130.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T14:36:05.922Z",
-    "updatedAtTs": 1796740565,
+    "updatedAt": "2026-12-08T14:41:17.042Z",
+    "updatedAtTs": 1796740877,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796740565,
-        4098
+        1796740877,
+        4095
       ],
       "peak24h": [
         1796739975,
         4123
       ],
       "peak48h": [
-        1796568064,
-        4918
+        1796568378,
+        4835
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796568064,
-          4918
-        ],
         [
           1796568378,
           4835
@@ -2320,6 +2316,10 @@
         [
           1796740565,
           4098
+        ],
+        [
+          1796740877,
+          4095
         ]
       ],
       "hourlyPeak": [
@@ -5354,6 +5354,6 @@
       ]
     }
   },
-  "peak48h": 4918,
-  "peak48hAt": "2026-12-06T14:41:04.000Z"
+  "peak48h": 4835,
+  "peak48hAt": "2026-12-06T14:46:18.000Z"
 }
