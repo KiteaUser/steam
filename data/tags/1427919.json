@@ -3,16 +3,16 @@
   "appid": "2408820",
   "steamAppid": 2408820,
   "name": "Luma Island",
-  "players": 505,
+  "players": 484,
   "allTimePeak": 35098,
   "peak24h": 544,
   "peak24hAt": "2026-12-08T14:26:15.000Z",
-  "updatedAt": "2026-12-08T15:26:04.651Z",
+  "updatedAt": "2026-12-08T15:31:24.655Z",
   "img_url": "2024/11/luma-island-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T15:26:04.651Z",
-    "updatedAtTs": 1796743564,
+    "updatedAt": "2026-12-08T15:31:24.655Z",
+    "updatedAtTs": 1796743884,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796743564,
-        505
+        1796743884,
+        484
       ],
       "peak24h": [
         1796739975,
         544
       ],
       "peak48h": [
-        1796570770,
-        640
+        1796571369,
+        630
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796570770,
-          640
-        ],
-        [
-          1796571082,
-          640
-        ],
         [
           1796571369,
           630
@@ -2336,6 +2328,10 @@
         [
           1796743564,
           505
+        ],
+        [
+          1796743884,
+          484
         ]
       ],
       "hourlyPeak": [
@@ -5398,6 +5394,6 @@
       ]
     }
   },
-  "peak48h": 640,
-  "peak48hAt": "2026-12-06T15:26:10.000Z"
+  "peak48h": 630,
+  "peak48hAt": "2026-12-06T15:36:09.000Z"
 }

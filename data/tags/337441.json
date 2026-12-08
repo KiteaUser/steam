@@ -3,16 +3,16 @@
   "appid": "312520",
   "steamAppid": 312520,
   "name": "Rain World",
-  "players": 1197,
+  "players": 1175,
   "allTimePeak": 10884,
   "peak24h": 1285,
   "peak24hAt": "2026-12-08T14:26:15.000Z",
-  "updatedAt": "2026-12-08T15:26:04.651Z",
+  "updatedAt": "2026-12-08T15:31:24.655Z",
   "img_url": "2024/12/mixcollage-06-dec-2024-09-00-pm-5720.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T15:26:04.651Z",
-    "updatedAtTs": 1796743564,
+    "updatedAt": "2026-12-08T15:31:24.655Z",
+    "updatedAtTs": 1796743884,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796743564,
-        1197
+        1796743884,
+        1175
       ],
       "peak24h": [
         1796739975,
         1285
       ],
       "peak48h": [
-        1796570770,
-        1528
+        1796571369,
+        1516
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796570770,
-          1528
-        ],
-        [
-          1796571082,
-          1514
-        ],
         [
           1796571369,
           1516
@@ -2324,6 +2316,10 @@
         [
           1796743564,
           1197
+        ],
+        [
+          1796743884,
+          1175
         ]
       ],
       "hourlyPeak": [
@@ -5850,6 +5846,6 @@
       ]
     }
   },
-  "peak48h": 1528,
-  "peak48hAt": "2026-12-06T15:26:10.000Z"
+  "peak48h": 1516,
+  "peak48hAt": "2026-12-06T15:36:09.000Z"
 }
