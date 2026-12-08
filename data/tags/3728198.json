@@ -3,16 +3,16 @@
   "appid": "4001890",
   "steamAppid": 4001890,
   "name": "How to Fish",
-  "players": 5739,
+  "players": 5595,
   "allTimePeak": 373887,
   "peak24h": 6553,
   "peak24hAt": "2026-12-07T14:31:43.000Z",
-  "updatedAt": "2026-12-08T14:01:26.696Z",
+  "updatedAt": "2026-12-08T14:06:10.395Z",
   "img_url": "2026/08/how-to-fish-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T14:01:26.696Z",
-    "updatedAtTs": 1796738486,
+    "updatedAt": "2026-12-08T14:06:10.395Z",
+    "updatedAtTs": 1796738770,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796738486,
-        5739
+        1796738770,
+        5595
       ],
       "peak24h": [
         1796653903,
         6553
       ],
       "peak48h": [
-        1796565970,
+        1796566272,
         8389
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796565970,
-          8389
-        ],
         [
           1796566272,
           8389
@@ -2332,6 +2328,10 @@
         [
           1796738486,
           5739
+        ],
+        [
+          1796738770,
+          5595
         ]
       ],
       "hourlyPeak": [
@@ -5021,7 +5021,7 @@
         ],
         [
           1796565600,
-          8334
+          8389
         ]
       ],
       "dailyPeak": [
@@ -5311,5 +5311,5 @@
     }
   },
   "peak48h": 8389,
-  "peak48hAt": "2026-12-06T14:06:10.000Z"
+  "peak48hAt": "2026-12-06T14:11:12.000Z"
 }
