@@ -3,16 +3,16 @@
   "appid": "362960",
   "steamAppid": 362960,
   "name": "Tyranny",
-  "players": 64,
+  "players": 58,
   "allTimePeak": 15792,
   "peak24h": 67,
   "peak24hAt": "2026-12-08T21:01:29.000Z",
-  "updatedAt": "2026-12-08T21:21:17.794Z",
+  "updatedAt": "2026-12-08T21:26:07.613Z",
   "img_url": "2024/12/mixcollage-13-dec-2024-12-21-am-8907.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T21:21:17.794Z",
-    "updatedAtTs": 1796764877,
+    "updatedAt": "2026-12-08T21:26:07.613Z",
+    "updatedAtTs": 1796765167,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796764877,
-        64
+        1796765167,
+        58
       ],
       "peak24h": [
         1796763689,
         67
       ],
       "peak48h": [
-        1796592361,
-        95
+        1796594487,
+        86
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796592361,
-          95
-        ],
         [
           1796592684,
           84
@@ -2332,6 +2328,10 @@
         [
           1796764877,
           64
+        ],
+        [
+          1796765167,
+          58
         ]
       ],
       "hourlyPeak": [
@@ -5810,6 +5810,6 @@
       ]
     }
   },
-  "peak48h": 95,
-  "peak48hAt": "2026-12-06T21:26:01.000Z"
+  "peak48h": 86,
+  "peak48hAt": "2026-12-06T22:01:27.000Z"
 }

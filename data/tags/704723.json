@@ -3,16 +3,16 @@
   "appid": "1857090",
   "steamAppid": 1857090,
   "name": "Norland",
-  "players": 264,
+  "players": 259,
   "allTimePeak": 11866,
   "peak24h": 325,
   "peak24hAt": "2026-12-08T19:16:12.000Z",
-  "updatedAt": "2026-12-08T21:21:17.794Z",
+  "updatedAt": "2026-12-08T21:26:07.613Z",
   "img_url": "sharedimages/2024/07/norland-cover.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T21:21:17.794Z",
-    "updatedAtTs": 1796764877,
+    "updatedAt": "2026-12-08T21:26:07.613Z",
+    "updatedAtTs": 1796765167,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796764877,
-        264
+        1796765167,
+        259
       ],
       "peak24h": [
         1796757372,
         325
       ],
       "peak48h": [
-        1796592361,
+        1796593261,
         331
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796592361,
-          331
-        ],
         [
           1796592684,
           324
@@ -2332,6 +2328,10 @@
         [
           1796764877,
           264
+        ],
+        [
+          1796765167,
+          259
         ]
       ],
       "hourlyPeak": [
@@ -5411,5 +5411,5 @@
     }
   },
   "peak48h": 331,
-  "peak48hAt": "2026-12-06T21:26:01.000Z"
+  "peak48hAt": "2026-12-06T21:41:01.000Z"
 }
