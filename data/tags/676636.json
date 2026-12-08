@@ -3,16 +3,16 @@
   "appid": "2073620",
   "steamAppid": 2073620,
   "name": "Arena Breakout: Infinite",
-  "players": 24195,
+  "players": 24060,
   "allTimePeak": 66007,
   "peak24h": 24454,
   "peak24hAt": "2026-12-08T18:21:18.000Z",
-  "updatedAt": "2026-12-08T19:11:13.037Z",
+  "updatedAt": "2026-12-08T19:16:12.079Z",
   "img_url": "2024/11/mixcollage-20-nov-2024-02-10-am-3342.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T19:11:13.037Z",
-    "updatedAtTs": 1796757073,
+    "updatedAt": "2026-12-08T19:16:12.079Z",
+    "updatedAtTs": 1796757372,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796757073,
-        24195
+        1796757372,
+        24060
       ],
       "peak24h": [
         1796754078,
         24454
       ],
       "peak48h": [
-        1796584572,
-        27778
+        1796584869,
+        27633
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796584572,
-          27778
-        ],
         [
           1796584869,
           27633
@@ -2332,6 +2328,10 @@
         [
           1796757073,
           24195
+        ],
+        [
+          1796757372,
+          24060
         ]
       ],
       "hourlyPeak": [
@@ -5354,6 +5354,6 @@
       ]
     }
   },
-  "peak48h": 27778,
-  "peak48hAt": "2026-12-06T19:16:12.000Z"
+  "peak48h": 27633,
+  "peak48hAt": "2026-12-06T19:21:09.000Z"
 }
