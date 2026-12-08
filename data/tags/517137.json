@@ -3,16 +3,16 @@
   "appid": "1938090",
   "steamAppid": 1938090,
   "name": "Call of Duty",
-  "players": 70395,
+  "players": 70001,
   "allTimePeak": 491670,
   "peak24h": 86794,
   "peak24hAt": "2026-12-08T14:16:15.000Z",
-  "updatedAt": "2026-12-08T20:51:08.401Z",
+  "updatedAt": "2026-12-08T20:56:00.701Z",
   "img_url": "2024/11/mixcollage-20-nov-2024-12-05-pm-3234.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T20:51:08.401Z",
-    "updatedAtTs": 1796763068,
+    "updatedAt": "2026-12-08T20:56:00.701Z",
+    "updatedAtTs": 1796763360,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796763068,
-        70395
+        1796763360,
+        70001
       ],
       "peak24h": [
         1796739375,
         86794
       ],
       "peak48h": [
-        1796590275,
-        98738
+        1796590879,
+        98410
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796590275,
-          98738
-        ],
         [
           1796590569,
           97921
@@ -2332,6 +2328,10 @@
         [
           1796763068,
           70395
+        ],
+        [
+          1796763360,
+          70001
         ]
       ],
       "hourlyPeak": [
@@ -5494,6 +5494,6 @@
       ]
     }
   },
-  "peak48h": 98738,
-  "peak48hAt": "2026-12-06T20:51:15.000Z"
+  "peak48h": 98410,
+  "peak48hAt": "2026-12-06T21:01:19.000Z"
 }
