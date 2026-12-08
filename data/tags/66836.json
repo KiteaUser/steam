@@ -3,16 +3,16 @@
   "appid": "703080",
   "steamAppid": 703080,
   "name": "Planet Zoo",
-  "players": 1666,
+  "players": 1690,
   "allTimePeak": 38630,
   "peak24h": 1822,
   "peak24hAt": "2026-12-07T19:34:16.000Z",
-  "updatedAt": "2026-12-08T18:36:01.204Z",
+  "updatedAt": "2026-12-08T18:41:05.542Z",
   "img_url": "2024/12/mixcollage-04-dec-2024-02-17-pm-458.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T18:36:01.204Z",
-    "updatedAtTs": 1796754961,
+    "updatedAt": "2026-12-08T18:41:05.542Z",
+    "updatedAtTs": 1796755265,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796754961,
-        1666
+        1796755265,
+        1690
       ],
       "peak24h": [
         1796672056,
         1822
       ],
       "peak48h": [
-        1796582167,
+        1796582470,
         2254
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796582167,
-          2254
-        ],
         [
           1796582470,
           2254
@@ -2336,6 +2332,10 @@
         [
           1796754961,
           1666
+        ],
+        [
+          1796755265,
+          1690
         ]
       ],
       "hourlyPeak": [
@@ -5025,7 +5025,7 @@
         ],
         [
           1796580000,
-          2236
+          2254
         ]
       ],
       "dailyPeak": [
@@ -5639,5 +5639,5 @@
     }
   },
   "peak48h": 2254,
-  "peak48hAt": "2026-12-06T18:36:07.000Z"
+  "peak48hAt": "2026-12-06T18:41:10.000Z"
 }
