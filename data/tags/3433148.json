@@ -3,16 +3,16 @@
   "appid": "3117820",
   "steamAppid": 3117820,
   "name": "Sultan's Game",
-  "players": 1449,
+  "players": 1456,
   "allTimePeak": 46106,
   "peak24h": 1475,
   "peak24hAt": "2026-12-07T14:31:43.000Z",
-  "updatedAt": "2026-12-08T14:26:15.712Z",
+  "updatedAt": "2026-12-08T14:31:25.020Z",
   "img_url": "2025/03/sultan-s-game-tag-image.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T14:26:15.712Z",
-    "updatedAtTs": 1796739975,
+    "updatedAt": "2026-12-08T14:31:25.020Z",
+    "updatedAtTs": 1796740285,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796739975,
-        1449
+        1796740285,
+        1456
       ],
       "peak24h": [
         1796653903,
         1475
       ],
       "peak48h": [
-        1796567479,
-        1515
+        1796567765,
+        1511
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796567479,
-          1515
-        ],
         [
           1796567765,
           1511
@@ -2324,6 +2320,10 @@
         [
           1796739975,
           1449
+        ],
+        [
+          1796740285,
+          1456
         ]
       ],
       "hourlyPeak": [
@@ -5370,6 +5370,6 @@
       ]
     }
   },
-  "peak48h": 1515,
-  "peak48hAt": "2026-12-06T14:31:19.000Z"
+  "peak48h": 1511,
+  "peak48hAt": "2026-12-06T14:36:05.000Z"
 }

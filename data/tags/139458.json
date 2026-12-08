@@ -3,16 +3,16 @@
   "appid": "924970",
   "steamAppid": 924970,
   "name": "Back 4 Blood",
-  "players": 2069,
+  "players": 2049,
   "allTimePeak": 65987,
   "peak24h": 2281,
   "peak24hAt": "2026-12-07T14:36:22.000Z",
-  "updatedAt": "2026-12-08T14:26:15.712Z",
+  "updatedAt": "2026-12-08T14:31:25.020Z",
   "img_url": "2024/12/mixcollage-05-dec-2024-07-42-pm-5724.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T14:26:15.712Z",
-    "updatedAtTs": 1796739975,
+    "updatedAt": "2026-12-08T14:31:25.020Z",
+    "updatedAtTs": 1796740285,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796739975,
-        2069
+        1796740285,
+        2049
       ],
       "peak24h": [
         1796654182,
         2281
       ],
       "peak48h": [
-        1796567479,
-        2593
+        1796567765,
+        2587
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796567479,
-          2593
-        ],
         [
           1796567765,
           2587
@@ -2332,6 +2328,10 @@
         [
           1796739975,
           2069
+        ],
+        [
+          1796740285,
+          2049
         ]
       ],
       "hourlyPeak": [
@@ -5021,7 +5021,7 @@
         ],
         [
           1796565600,
-          2587
+          2593
         ]
       ],
       "dailyPeak": [
@@ -5542,6 +5542,6 @@
       ]
     }
   },
-  "peak48h": 2593,
-  "peak48hAt": "2026-12-06T14:31:19.000Z"
+  "peak48h": 2587,
+  "peak48hAt": "2026-12-06T14:36:05.000Z"
 }
