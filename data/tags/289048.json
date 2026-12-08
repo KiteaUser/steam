@@ -3,16 +3,16 @@
   "appid": "1222680",
   "steamAppid": 1222680,
   "name": "Need for Speed Heat",
-  "players": 3705,
+  "players": 3643,
   "allTimePeak": 86196,
   "peak24h": 4263,
   "peak24hAt": "2026-12-08T15:26:04.000Z",
-  "updatedAt": "2026-12-08T19:41:09.360Z",
+  "updatedAt": "2026-12-08T19:46:06.802Z",
   "img_url": "2024/12/mixcollage-14-dec-2024-01-21-am-2789.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T19:41:09.360Z",
-    "updatedAtTs": 1796758869,
+    "updatedAt": "2026-12-08T19:46:06.802Z",
+    "updatedAtTs": 1796759166,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796758869,
-        3705
+        1796759166,
+        3643
       ],
       "peak24h": [
         1796743564,
         4263
       ],
       "peak48h": [
-        1796586077,
-        5191
+        1796586959,
+        5102
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796586077,
-          5191
-        ],
         [
           1796586371,
           5080
@@ -2328,6 +2324,10 @@
         [
           1796758869,
           3705
+        ],
+        [
+          1796759166,
+          3643
         ]
       ],
       "hourlyPeak": [
@@ -5602,6 +5602,6 @@
       ]
     }
   },
-  "peak48h": 5191,
-  "peak48hAt": "2026-12-06T19:41:17.000Z"
+  "peak48h": 5102,
+  "peak48hAt": "2026-12-06T19:55:59.000Z"
 }
