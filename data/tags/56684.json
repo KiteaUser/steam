@@ -3,16 +3,16 @@
   "appid": "42910",
   "steamAppid": 42910,
   "name": "Magicka",
-  "players": 3,
+  "players": 4,
   "allTimePeak": 11727,
   "peak24h": 33,
   "peak24hAt": "2026-12-07T15:31:27.000Z",
-  "updatedAt": "2026-12-08T11:11:03.457Z",
+  "updatedAt": "2026-12-08T11:16:11.638Z",
   "img_url": "2024/12/mixcollage-12-dec-2024-12-00-pm-8966.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T11:11:03.457Z",
-    "updatedAtTs": 1796728263,
+    "updatedAt": "2026-12-08T11:16:11.638Z",
+    "updatedAtTs": 1796728571,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1796728263,
-        3
+        1796728571,
+        4
       ],
       "peak24h": [
         1796657487,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796555475,
-          31
-        ],
-        [
-          1796555767,
-          25
-        ],
         [
           1796556067,
           25
@@ -2336,6 +2328,10 @@
         [
           1796728263,
           3
+        ],
+        [
+          1796728571,
+          4
         ]
       ],
       "hourlyPeak": [
@@ -5025,7 +5021,7 @@
         ],
         [
           1796554800,
-          25
+          31
         ]
       ],
       "dailyPeak": [
