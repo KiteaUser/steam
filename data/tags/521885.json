@@ -3,16 +3,16 @@
   "appid": "1084160",
   "steamAppid": 1084160,
   "name": "Jagged Alliance 3",
-  "players": 516,
+  "players": 513,
   "allTimePeak": 25366,
   "peak24h": 587,
   "peak24hAt": "2026-12-07T20:36:12.000Z",
-  "updatedAt": "2026-12-08T16:41:19.425Z",
+  "updatedAt": "2026-12-08T16:46:20.934Z",
   "img_url": "2024/11/mixcollage-28-nov-2024-04-45-pm-2338.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T16:41:19.425Z",
-    "updatedAtTs": 1796748079,
+    "updatedAt": "2026-12-08T16:46:20.934Z",
+    "updatedAtTs": 1796748380,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796748079,
-        516
+        1796748380,
+        513
       ],
       "peak24h": [
         1796675772,
         587
       ],
       "peak48h": [
-        1796575576,
+        1796575860,
         752
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796575576,
-          752
-        ],
         [
           1796575860,
           752
@@ -2328,6 +2324,10 @@
         [
           1796748079,
           516
+        ],
+        [
+          1796748380,
+          513
         ]
       ],
       "hourlyPeak": [
@@ -5017,7 +5017,7 @@
         ],
         [
           1796572800,
-          743
+          752
         ]
       ],
       "dailyPeak": [
@@ -5455,5 +5455,5 @@
     }
   },
   "peak48h": 752,
-  "peak48hAt": "2026-12-06T16:46:16.000Z"
+  "peak48hAt": "2026-12-06T16:51:00.000Z"
 }
