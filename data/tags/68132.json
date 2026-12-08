@@ -5,14 +5,14 @@
   "name": "Unfortunate Spacemen",
   "players": 2,
   "allTimePeak": 11823,
-  "peak24h": 22,
-  "peak24hAt": "2026-12-07T02:16:10.000Z",
-  "updatedAt": "2026-12-08T02:16:09.828Z",
+  "peak24h": 20,
+  "peak24hAt": "2026-12-07T02:26:04.000Z",
+  "updatedAt": "2026-12-08T02:21:20.324Z",
   "img_url": "2025/02/unfortunate-spacemen-tag-cover.png",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T02:16:09.828Z",
-    "updatedAtTs": 1796696169,
+    "updatedAt": "2026-12-08T02:21:20.324Z",
+    "updatedAtTs": 1796696480,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,12 +23,12 @@
     },
     "summary": {
       "current": [
-        1796696169,
+        1796696480,
         2
       ],
       "peak24h": [
-        1796609770,
-        22
+        1796610364,
+        20
       ],
       "peak48h": [
         1796543467,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796523674,
-          11
-        ],
         [
           1796523969,
           14
@@ -2155,6 +2151,10 @@
         ],
         [
           1796696169,
+          2
+        ],
+        [
+          1796696480,
           2
         ]
       ],
