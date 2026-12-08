@@ -3,16 +3,16 @@
   "appid": "3764200",
   "steamAppid": 3764200,
   "name": "Resident Evil Requiem",
-  "players": 5123,
+  "players": 4970,
   "allTimePeak": 344214,
   "peak24h": 5680,
   "peak24hAt": "2026-12-08T14:21:12.000Z",
-  "updatedAt": "2026-12-08T15:51:22.670Z",
+  "updatedAt": "2026-12-08T15:56:08.183Z",
   "img_url": "2025/06/resident-evil-requiem-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T15:51:22.670Z",
-    "updatedAtTs": 1796745082,
+    "updatedAt": "2026-12-08T15:56:08.183Z",
+    "updatedAtTs": 1796745368,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796745082,
-        5123
+        1796745368,
+        4970
       ],
       "peak24h": [
         1796739672,
         5680
       ],
       "peak48h": [
-        1796572561,
+        1796572887,
         6240
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796572561,
-          6240
-        ],
         [
           1796572887,
           6240
@@ -2332,6 +2328,10 @@
         [
           1796745082,
           5123
+        ],
+        [
+          1796745368,
+          4970
         ]
       ],
       "hourlyPeak": [
@@ -5335,5 +5335,5 @@
     }
   },
   "peak48h": 6240,
-  "peak48hAt": "2026-12-06T15:56:01.000Z"
+  "peak48hAt": "2026-12-06T16:01:27.000Z"
 }

@@ -3,16 +3,16 @@
   "appid": "239140",
   "steamAppid": 239140,
   "name": "Dying Light",
-  "players": 4175,
+  "players": 4051,
   "allTimePeak": 45876,
   "peak24h": 5031,
   "peak24hAt": "2026-12-08T14:26:15.000Z",
-  "updatedAt": "2026-12-08T15:51:22.670Z",
+  "updatedAt": "2026-12-08T15:56:08.183Z",
   "img_url": "2024/11/mixcollage-25-nov-2024-12-22-pm-8173.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T15:51:22.670Z",
-    "updatedAtTs": 1796745082,
+    "updatedAt": "2026-12-08T15:56:08.183Z",
+    "updatedAtTs": 1796745368,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796745082,
-        4175
+        1796745368,
+        4051
       ],
       "peak24h": [
         1796739975,
         5031
       ],
       "peak48h": [
-        1796572561,
-        5406
+        1796572887,
+        5331
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796572561,
-          5406
-        ],
         [
           1796572887,
           5331
@@ -2320,6 +2316,10 @@
         [
           1796745082,
           4175
+        ],
+        [
+          1796745368,
+          4051
         ]
       ],
       "hourlyPeak": [
@@ -5854,6 +5854,6 @@
       ]
     }
   },
-  "peak48h": 5406,
-  "peak48hAt": "2026-12-06T15:56:01.000Z"
+  "peak48h": 5331,
+  "peak48hAt": "2026-12-06T16:01:27.000Z"
 }
