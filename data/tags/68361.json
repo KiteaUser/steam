@@ -3,16 +3,16 @@
   "appid": "108600",
   "steamAppid": 108600,
   "name": "Project Zomboid",
-  "players": 37507,
+  "players": 37230,
   "allTimePeak": 124995,
   "peak24h": 39157,
   "peak24hAt": "2026-12-08T14:56:08.000Z",
-  "updatedAt": "2026-12-08T16:11:08.664Z",
+  "updatedAt": "2026-12-08T16:16:16.759Z",
   "img_url": "2023/09/project-zomboid.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T16:11:08.664Z",
-    "updatedAtTs": 1796746268,
+    "updatedAt": "2026-12-08T16:16:16.759Z",
+    "updatedAtTs": 1796746576,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796746268,
-        37507
+        1796746576,
+        37230
       ],
       "peak24h": [
         1796741768,
         39157
       ],
       "peak48h": [
-        1796573470,
-        43837
+        1796583681,
+        43806
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796573470,
-          43837
-        ],
-        [
-          1796573768,
-          43560
-        ],
         [
           1796574071,
           43347
@@ -2328,6 +2320,10 @@
         [
           1796746268,
           37507
+        ],
+        [
+          1796746576,
+          37230
         ]
       ],
       "hourlyPeak": [
@@ -5918,6 +5914,6 @@
       ]
     }
   },
-  "peak48h": 43837,
-  "peak48hAt": "2026-12-06T16:11:10.000Z"
+  "peak48h": 43806,
+  "peak48hAt": "2026-12-06T19:01:21.000Z"
 }
