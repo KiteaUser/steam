@@ -7,12 +7,12 @@
   "allTimePeak": 42864,
   "peak24h": 1275,
   "peak24hAt": "2026-12-07T20:11:15.000Z",
-  "updatedAt": "2026-12-08T20:01:51.169Z",
+  "updatedAt": "2026-12-08T20:06:09.895Z",
   "img_url": "2025/01/starrupture-cover.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T20:01:51.169Z",
-    "updatedAtTs": 1796760111,
+    "updatedAt": "2026-12-08T20:06:09.895Z",
+    "updatedAtTs": 1796760369,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,7 +23,7 @@
     },
     "summary": {
       "current": [
-        1796760111,
+        1796760369,
         1233
       ],
       "peak24h": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796587555,
-          1744
-        ],
         [
           1796587864,
           1732
@@ -2319,6 +2315,10 @@
         ],
         [
           1796760111,
+          1233
+        ],
+        [
+          1796760369,
           1233
         ]
       ],
@@ -5009,7 +5009,7 @@
         ],
         [
           1796587200,
-          1742
+          1744
         ]
       ],
       "dailyPeak": [

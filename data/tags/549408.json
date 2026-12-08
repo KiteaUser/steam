@@ -3,16 +3,16 @@
   "appid": "2680010",
   "steamAppid": 2680010,
   "name": "The First Berserker: Khazan",
-  "players": 575,
+  "players": 565,
   "allTimePeak": 32929,
   "peak24h": 691,
   "peak24hAt": "2026-12-08T14:11:16.000Z",
-  "updatedAt": "2026-12-08T20:01:51.169Z",
+  "updatedAt": "2026-12-08T20:06:09.895Z",
   "img_url": "2024/12/mixcollage-15-dec-2024-12-34-pm-4790.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T20:01:51.169Z",
-    "updatedAtTs": 1796760111,
+    "updatedAt": "2026-12-08T20:06:09.895Z",
+    "updatedAtTs": 1796760369,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796760111,
-        575
+        1796760369,
+        565
       ],
       "peak24h": [
         1796739076,
         691
       ],
       "peak48h": [
-        1796587555,
-        786
+        1796587864,
+        762
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796587555,
-          786
-        ],
         [
           1796587864,
           762
@@ -2320,6 +2316,10 @@
         [
           1796760111,
           575
+        ],
+        [
+          1796760369,
+          565
         ]
       ],
       "hourlyPeak": [
@@ -5009,7 +5009,7 @@
         ],
         [
           1796587200,
-          771
+          786
         ]
       ],
       "dailyPeak": [
@@ -5366,6 +5366,6 @@
       ]
     }
   },
-  "peak48h": 786,
-  "peak48hAt": "2026-12-06T20:05:55.000Z"
+  "peak48h": 762,
+  "peak48hAt": "2026-12-06T20:11:04.000Z"
 }
