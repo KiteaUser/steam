@@ -3,16 +3,16 @@
   "appid": "928600",
   "steamAppid": 928600,
   "name": "F1 2019",
-  "players": 63,
+  "players": 65,
   "allTimePeak": 12736,
   "peak24h": 69,
   "peak24hAt": "2026-12-08T18:21:18.000Z",
-  "updatedAt": "2026-12-08T18:51:18.996Z",
+  "updatedAt": "2026-12-08T18:56:24.727Z",
   "img_url": "2024/12/mixcollage-22-dec-2024-11-22-am-3388.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T18:51:18.996Z",
-    "updatedAtTs": 1796755878,
+    "updatedAt": "2026-12-08T18:56:24.727Z",
+    "updatedAtTs": 1796756184,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796755878,
-        63
+        1796756184,
+        65
       ],
       "peak24h": [
         1796754078,
         69
       ],
       "peak48h": [
-        1796583378,
-        75
+        1796583681,
+        70
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796583378,
-          75
-        ],
         [
           1796583681,
           70
@@ -2332,6 +2328,10 @@
         [
           1796755878,
           63
+        ],
+        [
+          1796756184,
+          65
         ]
       ],
       "hourlyPeak": [
@@ -5021,7 +5021,7 @@
         ],
         [
           1796580000,
-          74
+          75
         ]
       ],
       "dailyPeak": [
@@ -5654,6 +5654,6 @@
       ]
     }
   },
-  "peak48h": 75,
-  "peak48hAt": "2026-12-06T18:56:18.000Z"
+  "peak48h": 70,
+  "peak48hAt": "2026-12-06T19:01:21.000Z"
 }
