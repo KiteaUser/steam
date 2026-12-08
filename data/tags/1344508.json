@@ -3,16 +3,16 @@
   "appid": "744900",
   "steamAppid": 744900,
   "name": "Dead Frontier 2",
-  "players": 1141,
+  "players": 1134,
   "allTimePeak": 10101,
   "peak24h": 1147,
   "peak24hAt": "2026-12-08T13:06:17.000Z",
-  "updatedAt": "2026-12-08T13:21:13.851Z",
+  "updatedAt": "2026-12-08T13:26:54.621Z",
   "img_url": "2025/02/mixcollage-07-feb-2025-09-59-am-8017.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T13:21:13.851Z",
-    "updatedAtTs": 1796736073,
+    "updatedAt": "2026-12-08T13:26:54.621Z",
+    "updatedAtTs": 1796736414,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796736073,
-        1141
+        1796736414,
+        1134
       ],
       "peak24h": [
         1796735177,
         1147
       ],
       "peak48h": [
-        1796563573,
-        1253
+        1796563881,
+        1242
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796563573,
-          1253
-        ],
         [
           1796563881,
           1242
@@ -2332,6 +2328,10 @@
         [
           1796736073,
           1141
+        ],
+        [
+          1796736414,
+          1134
         ]
       ],
       "hourlyPeak": [
@@ -5021,7 +5021,7 @@
         ],
         [
           1796562000,
-          1223
+          1253
         ]
       ],
       "dailyPeak": [
@@ -5698,6 +5698,6 @@
       ]
     }
   },
-  "peak48h": 1253,
-  "peak48hAt": "2026-12-06T13:26:13.000Z"
+  "peak48h": 1242,
+  "peak48hAt": "2026-12-06T13:31:21.000Z"
 }
