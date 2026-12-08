@@ -3,16 +3,16 @@
   "appid": "485510",
   "steamAppid": 485510,
   "name": "Nioh",
-  "players": 433,
+  "players": 421,
   "allTimePeak": 10649,
-  "peak24h": 447,
-  "peak24hAt": "2026-12-07T15:06:09.000Z",
-  "updatedAt": "2026-12-08T15:01:35.300Z",
+  "peak24h": 445,
+  "peak24hAt": "2026-12-08T14:11:16.000Z",
+  "updatedAt": "2026-12-08T15:06:20.548Z",
   "img_url": "2024/11/mixcollage-25-nov-2024-05-08-pm-8263.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T15:01:35.300Z",
-    "updatedAtTs": 1796742095,
+    "updatedAt": "2026-12-08T15:06:20.548Z",
+    "updatedAtTs": 1796742380,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796742095,
-        433
+        1796742380,
+        421
       ],
       "peak24h": [
-        1796655969,
-        447
+        1796739076,
+        445
       ],
       "peak48h": [
-        1796569555,
+        1796569873,
         502
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796569555,
-          502
-        ],
         [
           1796569873,
           502
@@ -2320,6 +2316,10 @@
         [
           1796742095,
           433
+        ],
+        [
+          1796742380,
+          421
         ]
       ],
       "hourlyPeak": [
@@ -5723,5 +5723,5 @@
     }
   },
   "peak48h": 502,
-  "peak48hAt": "2026-12-06T15:05:55.000Z"
+  "peak48hAt": "2026-12-06T15:11:13.000Z"
 }
