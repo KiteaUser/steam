@@ -3,16 +3,16 @@
   "appid": "2129530",
   "steamAppid": 2129530,
   "name": "REANIMAL",
-  "players": 354,
+  "players": 358,
   "allTimePeak": 24309,
   "peak24h": 388,
   "peak24hAt": "2026-12-08T15:21:08.000Z",
-  "updatedAt": "2026-12-08T20:41:02.870Z",
+  "updatedAt": "2026-12-08T20:46:02.024Z",
   "img_url": "2024/10/reanimal-tag-cover.png",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T20:41:02.870Z",
-    "updatedAtTs": 1796762462,
+    "updatedAt": "2026-12-08T20:46:02.024Z",
+    "updatedAtTs": 1796762762,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796762462,
-        354
+        1796762762,
+        358
       ],
       "peak24h": [
         1796743268,
         388
       ],
       "peak48h": [
-        1796589669,
+        1796590275,
         506
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796589669,
-          506
-        ],
         [
           1796589964,
           496
@@ -2336,6 +2332,10 @@
         [
           1796762462,
           354
+        ],
+        [
+          1796762762,
+          358
         ]
       ],
       "hourlyPeak": [
@@ -5339,5 +5339,5 @@
     }
   },
   "peak48h": 506,
-  "peak48hAt": "2026-12-06T20:41:09.000Z"
+  "peak48hAt": "2026-12-06T20:51:15.000Z"
 }

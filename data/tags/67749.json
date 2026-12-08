@@ -3,16 +3,16 @@
   "appid": "882100",
   "steamAppid": 882100,
   "name": "XCOM: Chimera Squad",
-  "players": 57,
+  "players": 60,
   "allTimePeak": 35955,
   "peak24h": 66,
   "peak24hAt": "2026-12-07T20:56:23.000Z",
-  "updatedAt": "2026-12-08T20:41:02.870Z",
+  "updatedAt": "2026-12-08T20:46:02.024Z",
   "img_url": "2024/12/mixcollage-09-dec-2024-11-32-pm-9687.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T20:41:02.870Z",
-    "updatedAtTs": 1796762462,
+    "updatedAt": "2026-12-08T20:46:02.024Z",
+    "updatedAtTs": 1796762762,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796762462,
-        57
+        1796762762,
+        60
       ],
       "peak24h": [
         1796676983,
         66
       ],
       "peak48h": [
-        1796589669,
+        1796590569,
         82
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796589669,
-          82
-        ],
         [
           1796589964,
           77
@@ -2328,6 +2324,10 @@
         [
           1796762462,
           57
+        ],
+        [
+          1796762762,
+          60
         ]
       ],
       "hourlyPeak": [
@@ -5017,7 +5017,7 @@
         ],
         [
           1796587200,
-          77
+          82
         ]
       ],
       "dailyPeak": [
@@ -5611,5 +5611,5 @@
     }
   },
   "peak48h": 82,
-  "peak48hAt": "2026-12-06T20:41:09.000Z"
+  "peak48hAt": "2026-12-06T20:56:09.000Z"
 }
