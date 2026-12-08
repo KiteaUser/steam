@@ -3,16 +3,16 @@
   "appid": "211820",
   "steamAppid": 211820,
   "name": "Starbound",
-  "players": 592,
+  "players": 579,
   "allTimePeak": 88709,
   "peak24h": 677,
   "peak24hAt": "2026-12-08T19:31:29.000Z",
-  "updatedAt": "2026-12-08T22:41:17.112Z",
+  "updatedAt": "2026-12-08T22:46:17.482Z",
   "img_url": "2024/12/mixcollage-12-dec-2024-12-26-am-5378.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T22:41:17.112Z",
-    "updatedAtTs": 1796769677,
+    "updatedAt": "2026-12-08T22:46:17.482Z",
+    "updatedAtTs": 1796769977,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796769677,
-        592
+        1796769977,
+        579
       ],
       "peak24h": [
         1796758289,
         677
       ],
       "peak48h": [
-        1796597162,
-        730
+        1796597474,
+        724
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796597162,
-          730
-        ],
         [
           1796597474,
           724
@@ -2328,6 +2324,10 @@
         [
           1796769677,
           592
+        ],
+        [
+          1796769977,
+          579
         ]
       ],
       "hourlyPeak": [
@@ -5914,6 +5914,6 @@
       ]
     }
   },
-  "peak48h": 730,
-  "peak48hAt": "2026-12-06T22:46:02.000Z"
+  "peak48h": 724,
+  "peak48hAt": "2026-12-06T22:51:14.000Z"
 }
