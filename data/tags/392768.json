@@ -3,16 +3,16 @@
   "appid": "1458140",
   "steamAppid": 1458140,
   "name": "Pacific Drive",
-  "players": 247,
+  "players": 241,
   "allTimePeak": 18507,
   "peak24h": 285,
   "peak24hAt": "2026-12-08T20:56:00.000Z",
-  "updatedAt": "2026-12-08T22:11:07.189Z",
+  "updatedAt": "2026-12-08T22:16:13.875Z",
   "img_url": "2024/12/mixcollage-09-dec-2024-12-01-pm-7735.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T22:11:07.189Z",
-    "updatedAtTs": 1796767867,
+    "updatedAt": "2026-12-08T22:16:13.875Z",
+    "updatedAtTs": 1796768173,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796767867,
-        247
+        1796768173,
+        241
       ],
       "peak24h": [
         1796763360,
         285
       ],
       "peak48h": [
-        1796595073,
-        365
+        1796595374,
+        361
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796595073,
-          365
-        ],
         [
           1796595374,
           361
@@ -2336,6 +2332,10 @@
         [
           1796767867,
           247
+        ],
+        [
+          1796768173,
+          241
         ]
       ],
       "hourlyPeak": [
@@ -5434,6 +5434,6 @@
       ]
     }
   },
-  "peak48h": 365,
-  "peak48hAt": "2026-12-06T22:11:13.000Z"
+  "peak48h": 361,
+  "peak48hAt": "2026-12-06T22:16:14.000Z"
 }

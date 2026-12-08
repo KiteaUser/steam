@@ -3,16 +3,16 @@
   "appid": "794260",
   "steamAppid": 794260,
   "name": "Outward",
-  "players": 348,
+  "players": 335,
   "allTimePeak": 11296,
   "peak24h": 372,
   "peak24hAt": "2026-12-08T21:46:10.000Z",
-  "updatedAt": "2026-12-08T22:11:07.189Z",
+  "updatedAt": "2026-12-08T22:16:13.875Z",
   "img_url": "2024/12/mixcollage-14-dec-2024-08-17-pm-5506.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T22:11:07.189Z",
-    "updatedAtTs": 1796767867,
+    "updatedAt": "2026-12-08T22:16:13.875Z",
+    "updatedAtTs": 1796768173,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796767867,
-        348
+        1796768173,
+        335
       ],
       "peak24h": [
         1796766370,
         372
       ],
       "peak48h": [
-        1796595073,
+        1796595374,
         436
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796595073,
-          436
-        ],
         [
           1796595374,
           436
@@ -2336,6 +2332,10 @@
         [
           1796767867,
           348
+        ],
+        [
+          1796768173,
+          335
         ]
       ],
       "hourlyPeak": [
@@ -5671,5 +5671,5 @@
     }
   },
   "peak48h": 436,
-  "peak48hAt": "2026-12-06T22:11:13.000Z"
+  "peak48hAt": "2026-12-06T22:16:14.000Z"
 }

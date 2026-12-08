@@ -3,16 +3,16 @@
   "appid": "244850",
   "steamAppid": 244850,
   "name": "Space Engineers",
-  "players": 3778,
+  "players": 3646,
   "allTimePeak": 23888,
   "peak24h": 4158,
   "peak24hAt": "2026-12-08T20:11:07.000Z",
-  "updatedAt": "2026-12-08T22:11:07.189Z",
+  "updatedAt": "2026-12-08T22:16:13.875Z",
   "img_url": "2024/12/mixcollage-13-dec-2024-10-06-am-9872.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T22:11:07.189Z",
-    "updatedAtTs": 1796767867,
+    "updatedAt": "2026-12-08T22:16:13.875Z",
+    "updatedAtTs": 1796768173,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796767867,
-        3778
+        1796768173,
+        3646
       ],
       "peak24h": [
         1796760667,
         4158
       ],
       "peak48h": [
-        1796595073,
-        5022
+        1796595374,
+        4900
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796595073,
-          5022
-        ],
         [
           1796595374,
           4900
@@ -2332,6 +2328,10 @@
         [
           1796767867,
           3778
+        ],
+        [
+          1796768173,
+          3646
         ]
       ],
       "hourlyPeak": [
@@ -5926,6 +5926,6 @@
       ]
     }
   },
-  "peak48h": 5022,
-  "peak48hAt": "2026-12-06T22:11:13.000Z"
+  "peak48h": 4900,
+  "peak48hAt": "2026-12-06T22:16:14.000Z"
 }

@@ -3,16 +3,16 @@
   "appid": "281990",
   "steamAppid": 281990,
   "name": "Stellaris",
-  "players": 10197,
+  "players": 10036,
   "allTimePeak": 68602,
   "peak24h": 12747,
   "peak24hAt": "2026-12-08T14:46:25.000Z",
-  "updatedAt": "2026-12-08T22:11:07.189Z",
+  "updatedAt": "2026-12-08T22:16:13.875Z",
   "img_url": "2024/12/mixcollage-04-dec-2024-06-49-pm-9059.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T22:11:07.189Z",
-    "updatedAtTs": 1796767867,
+    "updatedAt": "2026-12-08T22:16:13.875Z",
+    "updatedAtTs": 1796768173,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796767867,
-        10197
+        1796768173,
+        10036
       ],
       "peak24h": [
         1796741185,
         12747
       ],
       "peak48h": [
-        1796595073,
+        1796595374,
         13626
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796595073,
-          13626
-        ],
         [
           1796595374,
           13626
@@ -2336,6 +2332,10 @@
         [
           1796767867,
           10197
+        ],
+        [
+          1796768173,
+          10036
         ]
       ],
       "hourlyPeak": [
@@ -5843,5 +5843,5 @@
     }
   },
   "peak48h": 13626,
-  "peak48hAt": "2026-12-06T22:11:13.000Z"
+  "peak48hAt": "2026-12-06T22:16:14.000Z"
 }

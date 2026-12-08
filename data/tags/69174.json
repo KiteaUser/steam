@@ -7,12 +7,12 @@
   "allTimePeak": 28684,
   "peak24h": 266,
   "peak24hAt": "2026-12-08T19:21:26.000Z",
-  "updatedAt": "2026-12-08T22:11:07.189Z",
+  "updatedAt": "2026-12-08T22:16:13.875Z",
   "img_url": "2025/02/nier-replicant-tag-cover.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T22:11:07.189Z",
-    "updatedAtTs": 1796767867,
+    "updatedAt": "2026-12-08T22:16:13.875Z",
+    "updatedAtTs": 1796768173,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,7 +23,7 @@
     },
     "summary": {
       "current": [
-        1796767867,
+        1796768173,
         234
       ],
       "peak24h": [
@@ -31,8 +31,8 @@
         266
       ],
       "peak48h": [
-        1796595073,
-        312
+        1796595374,
+        309
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796595073,
-          312
-        ],
         [
           1796595374,
           309
@@ -2335,6 +2331,10 @@
         ],
         [
           1796767867,
+          234
+        ],
+        [
+          1796768173,
           234
         ]
       ],
@@ -5570,6 +5570,6 @@
       ]
     }
   },
-  "peak48h": 312,
-  "peak48hAt": "2026-12-06T22:11:13.000Z"
+  "peak48h": 309,
+  "peak48hAt": "2026-12-06T22:16:14.000Z"
 }
