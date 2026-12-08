@@ -3,16 +3,16 @@
   "appid": "1566690",
   "steamAppid": 1566690,
   "name": "Outpost: Infinity Siege",
-  "players": 67,
+  "players": 69,
   "allTimePeak": 17128,
   "peak24h": 76,
   "peak24hAt": "2026-12-08T14:56:08.000Z",
-  "updatedAt": "2026-12-08T15:16:02.625Z",
+  "updatedAt": "2026-12-08T15:21:08.071Z",
   "img_url": "2024/12/mixcollage-12-dec-2024-11-30-pm-4504.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T15:16:02.625Z",
-    "updatedAtTs": 1796742962,
+    "updatedAt": "2026-12-08T15:21:08.071Z",
+    "updatedAtTs": 1796743268,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796742962,
-        67
+        1796743268,
+        69
       ],
       "peak24h": [
         1796741768,
         76
       ],
       "peak48h": [
-        1796570168,
+        1796741768,
         76
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796570168,
-          76
-        ],
         [
           1796570478,
           74
@@ -2336,6 +2332,10 @@
         [
           1796742962,
           67
+        ],
+        [
+          1796743268,
+          69
         ]
       ],
       "hourlyPeak": [
@@ -5431,5 +5431,5 @@
     }
   },
   "peak48h": 76,
-  "peak48hAt": "2026-12-06T15:16:08.000Z"
+  "peak48hAt": "2026-12-08T14:56:08.000Z"
 }
