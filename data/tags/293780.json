@@ -3,16 +3,16 @@
   "appid": "386360",
   "steamAppid": 386360,
   "name": "SMITE",
-  "players": 1030,
+  "players": 1013,
   "allTimePeak": 31169,
   "peak24h": 1234,
   "peak24hAt": "2026-12-08T02:36:01.000Z",
-  "updatedAt": "2026-12-08T21:31:26.808Z",
+  "updatedAt": "2026-12-08T21:36:04.050Z",
   "img_url": "2024/12/mixcollage-11-dec-2024-08-21-am-5517.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T21:31:26.808Z",
-    "updatedAtTs": 1796765486,
+    "updatedAt": "2026-12-08T21:36:04.050Z",
+    "updatedAtTs": 1796765764,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796765486,
-        1030
+        1796765764,
+        1013
       ],
       "peak24h": [
         1796697361,
         1234
       ],
       "peak48h": [
-        1796592956,
+        1796593563,
         1362
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796592956,
-          1362
-        ],
         [
           1796593261,
           1346
@@ -2332,6 +2328,10 @@
         [
           1796765486,
           1030
+        ],
+        [
+          1796765764,
+          1013
         ]
       ],
       "hourlyPeak": [
@@ -5835,5 +5835,5 @@
     }
   },
   "peak48h": 1362,
-  "peak48hAt": "2026-12-06T21:35:56.000Z"
+  "peak48hAt": "2026-12-06T21:46:03.000Z"
 }
