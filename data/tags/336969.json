@@ -3,16 +3,16 @@
   "appid": "219990",
   "steamAppid": 219990,
   "name": "Grim Dawn",
-  "players": 3031,
+  "players": 2982,
   "allTimePeak": 61458,
   "peak24h": 3690,
   "peak24hAt": "2026-12-08T13:46:05.000Z",
-  "updatedAt": "2026-12-08T16:51:21.850Z",
+  "updatedAt": "2026-12-08T16:56:16.446Z",
   "img_url": "2024/11/mixcollage-20-nov-2024-12-37-pm-5484.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T16:51:21.850Z",
-    "updatedAtTs": 1796748681,
+    "updatedAt": "2026-12-08T16:56:16.446Z",
+    "updatedAtTs": 1796748976,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796748681,
-        3031
+        1796748976,
+        2982
       ],
       "peak24h": [
         1796737565,
         3690
       ],
       "peak48h": [
-        1796576163,
+        1796576482,
         3963
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796576163,
-          3963
-        ],
         [
           1796576482,
           3963
@@ -2332,6 +2328,10 @@
         [
           1796748681,
           3031
+        ],
+        [
+          1796748976,
+          2982
         ]
       ],
       "hourlyPeak": [
@@ -5923,5 +5923,5 @@
     }
   },
   "peak48h": 3963,
-  "peak48hAt": "2026-12-06T16:56:03.000Z"
+  "peak48hAt": "2026-12-06T17:01:22.000Z"
 }

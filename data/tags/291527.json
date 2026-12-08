@@ -3,16 +3,16 @@
   "appid": "504230",
   "steamAppid": 504230,
   "name": "Celeste",
-  "players": 2129,
+  "players": 2123,
   "allTimePeak": 7782,
   "peak24h": 2450,
   "peak24hAt": "2026-12-08T15:01:35.000Z",
-  "updatedAt": "2026-12-08T16:51:21.850Z",
+  "updatedAt": "2026-12-08T16:56:16.446Z",
   "img_url": "2024/11/mixcollage-27-nov-2024-02-06-am-9878.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T16:51:21.850Z",
-    "updatedAtTs": 1796748681,
+    "updatedAt": "2026-12-08T16:56:16.446Z",
+    "updatedAtTs": 1796748976,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796748681,
-        2129
+        1796748976,
+        2123
       ],
       "peak24h": [
         1796742095,
         2450
       ],
       "peak48h": [
-        1796576163,
-        2783
+        1796576482,
+        2757
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796576163,
-          2783
-        ],
         [
           1796576482,
           2757
@@ -2332,6 +2328,10 @@
         [
           1796748681,
           2129
+        ],
+        [
+          1796748976,
+          2123
         ]
       ],
       "hourlyPeak": [
@@ -5758,6 +5758,6 @@
       ]
     }
   },
-  "peak48h": 2783,
-  "peak48hAt": "2026-12-06T16:56:03.000Z"
+  "peak48h": 2757,
+  "peak48hAt": "2026-12-06T17:01:22.000Z"
 }

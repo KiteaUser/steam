@@ -3,16 +3,16 @@
   "appid": "386180",
   "steamAppid": 386180,
   "name": "Crossout",
-  "players": 1680,
+  "players": 1674,
   "allTimePeak": 12170,
   "peak24h": 1844,
   "peak24hAt": "2026-12-07T18:36:07.000Z",
-  "updatedAt": "2026-12-08T16:51:21.850Z",
+  "updatedAt": "2026-12-08T16:56:16.446Z",
   "img_url": "2025/02/mixcollage-07-feb-2025-07-47-am-8645.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T16:51:21.850Z",
-    "updatedAtTs": 1796748681,
+    "updatedAt": "2026-12-08T16:56:16.446Z",
+    "updatedAtTs": 1796748976,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796748681,
-        1680
+        1796748976,
+        1674
       ],
       "peak24h": [
         1796668567,
         1844
       ],
       "peak48h": [
-        1796576163,
+        1796576482,
         1980
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796576163,
-          1980
-        ],
         [
           1796576482,
           1980
@@ -2332,6 +2328,10 @@
         [
           1796748681,
           1680
+        ],
+        [
+          1796748976,
+          1674
         ]
       ],
       "hourlyPeak": [
@@ -5791,5 +5791,5 @@
     }
   },
   "peak48h": 1980,
-  "peak48hAt": "2026-12-06T16:56:03.000Z"
+  "peak48hAt": "2026-12-06T17:01:22.000Z"
 }
