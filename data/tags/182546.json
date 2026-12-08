@@ -3,16 +3,16 @@
   "appid": "1238840",
   "steamAppid": 1238840,
   "name": "Battlefield 1",
-  "players": 6160,
+  "players": 6249,
   "allTimePeak": 53714,
   "peak24h": 9868,
   "peak24hAt": "2026-12-08T14:11:16.000Z",
-  "updatedAt": "2026-12-08T15:36:04.921Z",
+  "updatedAt": "2026-12-08T15:41:18.344Z",
   "img_url": "2024/12/mixcollage-05-dec-2024-07-28-pm-9832.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T15:36:04.921Z",
-    "updatedAtTs": 1796744164,
+    "updatedAt": "2026-12-08T15:41:18.344Z",
+    "updatedAtTs": 1796744478,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796744164,
-        6160
+        1796744478,
+        6249
       ],
       "peak24h": [
         1796739076,
         9868
       ],
       "peak48h": [
-        1796571666,
-        10087
+        1796739076,
+        9868
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796571369,
-          9887
-        ],
-        [
-          1796571666,
-          10087
-        ],
         [
           1796571960,
           9552
@@ -2336,6 +2328,10 @@
         [
           1796744164,
           6160
+        ],
+        [
+          1796744478,
+          6249
         ]
       ],
       "hourlyPeak": [
@@ -5610,6 +5606,6 @@
       ]
     }
   },
-  "peak48h": 10087,
-  "peak48hAt": "2026-12-06T15:41:06.000Z"
+  "peak48h": 9868,
+  "peak48hAt": "2026-12-08T14:11:16.000Z"
 }

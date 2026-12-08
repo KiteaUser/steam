@@ -3,16 +3,16 @@
   "appid": "899770",
   "steamAppid": 899770,
   "name": "Last Epoch",
-  "players": 1147,
+  "players": 1133,
   "allTimePeak": 264708,
   "peak24h": 1270,
   "peak24hAt": "2026-12-08T14:21:12.000Z",
-  "updatedAt": "2026-12-08T15:36:04.921Z",
+  "updatedAt": "2026-12-08T15:41:18.344Z",
   "img_url": "2025/09/last-epoch-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T15:36:04.921Z",
-    "updatedAtTs": 1796744164,
+    "updatedAt": "2026-12-08T15:41:18.344Z",
+    "updatedAtTs": 1796744478,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796744164,
-        1147
+        1796744478,
+        1133
       ],
       "peak24h": [
         1796739672,
         1270
       ],
       "peak48h": [
-        1796571369,
-        1650
+        1796571960,
+        1640
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796571369,
-          1650
-        ],
-        [
-          1796571666,
-          1640
-        ],
         [
           1796571960,
           1640
@@ -2328,6 +2320,10 @@
         [
           1796744164,
           1147
+        ],
+        [
+          1796744478,
+          1133
         ]
       ],
       "hourlyPeak": [
@@ -5654,6 +5650,6 @@
       ]
     }
   },
-  "peak48h": 1650,
-  "peak48hAt": "2026-12-06T15:36:09.000Z"
+  "peak48h": 1640,
+  "peak48hAt": "2026-12-06T15:46:00.000Z"
 }
