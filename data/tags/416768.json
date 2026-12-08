@@ -3,16 +3,16 @@
   "appid": "1868140",
   "steamAppid": 1868140,
   "name": "DAVE THE DIVER",
-  "players": 5183,
+  "players": 5083,
   "allTimePeak": 98480,
   "peak24h": 5354,
   "peak24hAt": "2026-12-08T14:21:12.000Z",
-  "updatedAt": "2026-12-08T14:51:13.552Z",
+  "updatedAt": "2026-12-08T14:56:08.232Z",
   "img_url": "2024/12/mixcollage-08-dec-2024-11-29-pm-3201.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T14:51:13.552Z",
-    "updatedAtTs": 1796741473,
+    "updatedAt": "2026-12-08T14:56:08.232Z",
+    "updatedAtTs": 1796741768,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796741473,
-        5183
+        1796741768,
+        5083
       ],
       "peak24h": [
         1796739672,
         5354
       ],
       "peak48h": [
-        1796568957,
-        5878
+        1796569295,
+        5612
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796568957,
-          5878
-        ],
         [
           1796569295,
           5612
@@ -2328,6 +2324,10 @@
         [
           1796741473,
           5183
+        ],
+        [
+          1796741768,
+          5083
         ]
       ],
       "hourlyPeak": [
@@ -5490,6 +5490,6 @@
       ]
     }
   },
-  "peak48h": 5878,
-  "peak48hAt": "2026-12-06T14:55:57.000Z"
+  "peak48h": 5612,
+  "peak48hAt": "2026-12-06T15:01:35.000Z"
 }

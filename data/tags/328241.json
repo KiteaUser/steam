@@ -3,16 +3,16 @@
   "appid": "2325290",
   "steamAppid": 2325290,
   "name": "Sky: Children of the Light",
-  "players": 4475,
+  "players": 4255,
   "allTimePeak": 8844,
   "peak24h": 4654,
-  "peak24hAt": "2026-12-07T14:51:20.000Z",
-  "updatedAt": "2026-12-08T14:51:13.552Z",
+  "peak24hAt": "2026-12-07T14:56:20.000Z",
+  "updatedAt": "2026-12-08T14:56:08.232Z",
   "img_url": "2024/12/mixcollage-06-dec-2024-12-53-am-8412.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T14:51:13.552Z",
-    "updatedAtTs": 1796741473,
+    "updatedAt": "2026-12-08T14:56:08.232Z",
+    "updatedAtTs": 1796741768,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796741473,
-        4475
+        1796741768,
+        4255
       ],
       "peak24h": [
-        1796655080,
+        1796655380,
         4654
       ],
       "peak48h": [
-        1796568957,
-        5114
+        1796569295,
+        5037
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796568957,
-          5114
-        ],
         [
           1796569295,
           5037
@@ -2328,6 +2324,10 @@
         [
           1796741473,
           4475
+        ],
+        [
+          1796741768,
+          4255
         ]
       ],
       "hourlyPeak": [
@@ -5418,6 +5418,6 @@
       ]
     }
   },
-  "peak48h": 5114,
-  "peak48hAt": "2026-12-06T14:55:57.000Z"
+  "peak48h": 5037,
+  "peak48hAt": "2026-12-06T15:01:35.000Z"
 }
