@@ -3,16 +3,16 @@
   "appid": "1625450",
   "steamAppid": 1625450,
   "name": "Muck",
-  "players": 436,
+  "players": 427,
   "allTimePeak": 16715,
   "peak24h": 683,
   "peak24hAt": "2026-12-07T18:41:11.000Z",
-  "updatedAt": "2026-12-08T00:16:14.462Z",
+  "updatedAt": "2026-12-08T00:21:29.079Z",
   "img_url": "2024/11/mixcollage-30-nov-2024-01-23-am-6114.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T00:16:14.462Z",
-    "updatedAtTs": 1796688974,
+    "updatedAt": "2026-12-08T00:21:29.079Z",
+    "updatedAtTs": 1796689289,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796688974,
-        436
+        1796689289,
+        427
       ],
       "peak24h": [
         1796668871,
         683
       ],
       "peak48h": [
-        1796516465,
-        1003
+        1796579472,
+        932
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796516465,
-          1003
-        ],
         [
           1796516776,
           613
@@ -2332,6 +2328,10 @@
         [
           1796688974,
           436
+        ],
+        [
+          1796689289,
+          427
         ]
       ],
       "hourlyPeak": [
@@ -5021,7 +5021,7 @@
         ],
         [
           1796515200,
-          694
+          1003
         ]
       ],
       "dailyPeak": [
@@ -5558,6 +5558,6 @@
       ]
     }
   },
-  "peak48h": 1003,
-  "peak48hAt": "2026-12-06T00:21:05.000Z"
+  "peak48h": 932,
+  "peak48hAt": "2026-12-06T17:51:12.000Z"
 }
