@@ -3,16 +3,16 @@
   "appid": "2634950",
   "steamAppid": 2634950,
   "name": "Tokyo Xtreme Racer",
-  "players": 60,
+  "players": 59,
   "allTimePeak": 15824,
   "peak24h": 126,
   "peak24hAt": "2026-12-07T13:41:12.000Z",
-  "updatedAt": "2026-12-08T07:41:07.742Z",
+  "updatedAt": "2026-12-08T07:46:09.942Z",
   "img_url": "2025/01/mixcollage-17-jan-2025-11-50-pm-5443.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T07:41:07.742Z",
-    "updatedAtTs": 1796715667,
+    "updatedAt": "2026-12-08T07:46:09.942Z",
+    "updatedAtTs": 1796715969,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796715667,
-        60
+        1796715969,
+        59
       ],
       "peak24h": [
         1796650872,
         126
       ],
       "peak48h": [
-        1796543162,
-        156
+        1796543467,
+        149
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796543162,
-          156
-        ],
         [
           1796543467,
           149
@@ -2332,6 +2328,10 @@
         [
           1796715667,
           60
+        ],
+        [
+          1796715969,
+          59
         ]
       ],
       "hourlyPeak": [
@@ -5386,6 +5386,6 @@
       ]
     }
   },
-  "peak48h": 156,
-  "peak48hAt": "2026-12-06T07:46:02.000Z"
+  "peak48h": 149,
+  "peak48hAt": "2026-12-06T07:51:07.000Z"
 }
