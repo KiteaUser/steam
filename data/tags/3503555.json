@@ -3,16 +3,16 @@
   "appid": "480",
   "steamAppid": 480,
   "name": "Spacewar",
-  "players": 45313,
+  "players": 45280,
   "allTimePeak": 138416,
   "peak24h": 47354,
   "peak24hAt": "2026-12-08T14:46:25.000Z",
-  "updatedAt": "2026-12-08T17:06:16.854Z",
+  "updatedAt": "2026-12-08T17:11:15.370Z",
   "img_url": "2025/06/spacewar-video-game-cover-art-tag.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T17:06:16.854Z",
-    "updatedAtTs": 1796749576,
+    "updatedAt": "2026-12-08T17:11:15.370Z",
+    "updatedAtTs": 1796749875,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796749576,
-        45313
+        1796749875,
+        45280
       ],
       "peak24h": [
         1796741185,
         47354
       ],
       "peak48h": [
-        1796577067,
-        55326
+        1796577961,
+        55063
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796577067,
-          55326
-        ],
         [
           1796577368,
           54953
@@ -2324,6 +2320,10 @@
         [
           1796749576,
           45313
+        ],
+        [
+          1796749875,
+          45280
         ]
       ],
       "hourlyPeak": [
@@ -5978,6 +5978,6 @@
       ]
     }
   },
-  "peak48h": 55326,
-  "peak48hAt": "2026-12-06T17:11:07.000Z"
+  "peak48h": 55063,
+  "peak48hAt": "2026-12-06T17:26:01.000Z"
 }
