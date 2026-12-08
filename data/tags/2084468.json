@@ -3,16 +3,16 @@
   "appid": "207610",
   "steamAppid": 207610,
   "name": "The Walking Dead",
-  "players": 250,
+  "players": 256,
   "allTimePeak": 12114,
-  "peak24h": 254,
-  "peak24hAt": "2026-12-08T16:36:27.000Z",
-  "updatedAt": "2026-12-08T17:21:46.015Z",
+  "peak24h": 256,
+  "peak24hAt": "2026-12-08T17:26:08.000Z",
+  "updatedAt": "2026-12-08T17:26:08.628Z",
   "img_url": "2024/12/the-walking-dead-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T17:21:46.015Z",
-    "updatedAtTs": 1796750506,
+    "updatedAt": "2026-12-08T17:26:08.628Z",
+    "updatedAtTs": 1796750768,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796750506,
-        250
+        1796750768,
+        256
       ],
       "peak24h": [
-        1796747787,
-        254
+        1796750768,
+        256
       ],
       "peak48h": [
-        1796747787,
-        254
+        1796750768,
+        256
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796577961,
-          188
-        ],
         [
           1796578280,
           188
@@ -2332,6 +2328,10 @@
         [
           1796750506,
           250
+        ],
+        [
+          1796750768,
+          256
         ]
       ],
       "hourlyPeak": [
@@ -5021,7 +5021,7 @@
         ],
         [
           1796576400,
-          176
+          188
         ]
       ],
       "dailyPeak": [
@@ -5986,6 +5986,6 @@
       ]
     }
   },
-  "peak48h": 254,
-  "peak48hAt": "2026-12-08T16:36:27.000Z"
+  "peak48h": 256,
+  "peak48hAt": "2026-12-08T17:26:08.000Z"
 }
