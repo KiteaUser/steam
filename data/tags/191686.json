@@ -3,16 +3,16 @@
   "appid": "1029780",
   "steamAppid": 1029780,
   "name": "Going Medieval",
-  "players": 1452,
+  "players": 1430,
   "allTimePeak": 14676,
-  "peak24h": 1508,
-  "peak24hAt": "2026-12-07T20:26:15.000Z",
-  "updatedAt": "2026-12-08T20:26:03.976Z",
+  "peak24h": 1496,
+  "peak24hAt": "2026-12-07T20:36:12.000Z",
+  "updatedAt": "2026-12-08T20:32:04.629Z",
   "img_url": "2024/12/mixcollage-12-dec-2024-12-21-am-4888.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T20:26:03.976Z",
-    "updatedAtTs": 1796761563,
+    "updatedAt": "2026-12-08T20:32:04.629Z",
+    "updatedAtTs": 1796761924,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796761563,
-        1452
+        1796761924,
+        1430
       ],
       "peak24h": [
-        1796675175,
-        1508
+        1796675772,
+        1496
       ],
       "peak48h": [
-        1796589075,
-        1766
+        1796589365,
+        1737
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796589075,
-          1766
-        ],
         [
           1796589365,
           1737
@@ -2328,6 +2324,10 @@
         [
           1796761563,
           1452
+        ],
+        [
+          1796761924,
+          1430
         ]
       ],
       "hourlyPeak": [
@@ -5554,6 +5554,6 @@
       ]
     }
   },
-  "peak48h": 1766,
-  "peak48hAt": "2026-12-06T20:31:15.000Z"
+  "peak48h": 1737,
+  "peak48hAt": "2026-12-06T20:36:05.000Z"
 }

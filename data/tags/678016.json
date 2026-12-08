@@ -3,16 +3,16 @@
   "appid": "3274580",
   "steamAppid": 3274580,
   "name": "Anno 117: Pax Romana",
-  "players": 2325,
+  "players": 2308,
   "allTimePeak": 50484,
-  "peak24h": 2661,
-  "peak24hAt": "2026-12-07T20:26:15.000Z",
-  "updatedAt": "2026-12-08T20:26:03.976Z",
+  "peak24h": 2658,
+  "peak24hAt": "2026-12-07T20:36:12.000Z",
+  "updatedAt": "2026-12-08T20:32:04.629Z",
   "img_url": "2025/02/mixcollage-11-feb-2025-10-32-am-1213.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T20:26:03.976Z",
-    "updatedAtTs": 1796761563,
+    "updatedAt": "2026-12-08T20:32:04.629Z",
+    "updatedAtTs": 1796761924,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796761563,
-        2325
+        1796761924,
+        2308
       ],
       "peak24h": [
-        1796675175,
-        2661
+        1796675772,
+        2658
       ],
       "peak48h": [
-        1796589075,
+        1796589365,
         3084
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796589075,
-          3084
-        ],
         [
           1796589365,
           3084
@@ -2332,6 +2328,10 @@
         [
           1796761563,
           2325
+        ],
+        [
+          1796761924,
+          2308
         ]
       ],
       "hourlyPeak": [
@@ -5347,5 +5347,5 @@
     }
   },
   "peak48h": 3084,
-  "peak48hAt": "2026-12-06T20:31:15.000Z"
+  "peak48hAt": "2026-12-06T20:36:05.000Z"
 }
