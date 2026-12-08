@@ -3,16 +3,16 @@
   "appid": "446800",
   "steamAppid": 446800,
   "name": "Transport Fever",
-  "players": 90,
+  "players": 85,
   "allTimePeak": 12615,
   "peak24h": 103,
   "peak24hAt": "2026-12-08T15:51:22.000Z",
-  "updatedAt": "2026-12-08T21:16:09.914Z",
+  "updatedAt": "2026-12-08T21:21:17.794Z",
   "img_url": "2025/04/mixcollage-08-apr-2025-08-48-am-119.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T21:16:09.914Z",
-    "updatedAtTs": 1796764569,
+    "updatedAt": "2026-12-08T21:21:17.794Z",
+    "updatedAtTs": 1796764877,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796764569,
-        90
+        1796764877,
+        85
       ],
       "peak24h": [
         1796745082,
         103
       ],
       "peak48h": [
-        1796592069,
+        1796592361,
         125
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796592069,
-          125
-        ],
         [
           1796592361,
           125
@@ -2332,6 +2328,10 @@
         [
           1796764569,
           90
+        ],
+        [
+          1796764877,
+          85
         ]
       ],
       "hourlyPeak": [
@@ -5807,5 +5807,5 @@
     }
   },
   "peak48h": 125,
-  "peak48hAt": "2026-12-06T21:21:09.000Z"
+  "peak48hAt": "2026-12-06T21:26:01.000Z"
 }
