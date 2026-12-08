@@ -3,16 +3,16 @@
   "appid": "751780",
   "steamAppid": 751780,
   "name": "Forager",
-  "players": 320,
+  "players": 313,
   "allTimePeak": 13438,
   "peak24h": 380,
   "peak24hAt": "2026-12-07T21:41:15.000Z",
-  "updatedAt": "2026-12-08T21:11:09.755Z",
+  "updatedAt": "2026-12-08T21:16:09.914Z",
   "img_url": "2024/12/mixcollage-13-dec-2024-06-44-pm-9848.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T21:11:09.755Z",
-    "updatedAtTs": 1796764269,
+    "updatedAt": "2026-12-08T21:16:09.914Z",
+    "updatedAtTs": 1796764569,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796764269,
-        320
+        1796764569,
+        313
       ],
       "peak24h": [
         1796679675,
         380
       ],
       "peak48h": [
-        1796591470,
-        487
+        1796592684,
+        483
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796591470,
-          487
-        ],
-        [
-          1796591768,
-          487
-        ],
         [
           1796592069,
           471
@@ -2332,6 +2324,10 @@
         [
           1796764269,
           320
+        ],
+        [
+          1796764569,
+          313
         ]
       ],
       "hourlyPeak": [
@@ -5666,6 +5662,6 @@
       ]
     }
   },
-  "peak48h": 487,
-  "peak48hAt": "2026-12-06T21:11:10.000Z"
+  "peak48h": 483,
+  "peak48hAt": "2026-12-06T21:31:24.000Z"
 }
