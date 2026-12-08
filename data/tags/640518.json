@@ -3,16 +3,16 @@
   "appid": "2591280",
   "steamAppid": 2591280,
   "name": "F1 Manager 2024",
-  "players": 966,
+  "players": 958,
   "allTimePeak": 12066,
   "peak24h": 986,
   "peak24hAt": "2026-12-07T19:56:04.000Z",
-  "updatedAt": "2026-12-08T18:11:12.040Z",
+  "updatedAt": "2026-12-08T18:16:23.653Z",
   "img_url": "2024/12/mixcollage-12-dec-2024-09-51-am-3767-1.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T18:11:12.040Z",
-    "updatedAtTs": 1796753472,
+    "updatedAt": "2026-12-08T18:16:23.653Z",
+    "updatedAtTs": 1796753783,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796753472,
-        966
+        1796753783,
+        958
       ],
       "peak24h": [
         1796673364,
         986
       ],
       "peak48h": [
-        1796580959,
-        1091
+        1796581266,
+        1063
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796580959,
-          1091
-        ],
         [
           1796581266,
           1063
@@ -2332,6 +2328,10 @@
         [
           1796753472,
           966
+        ],
+        [
+          1796753783,
+          958
         ]
       ],
       "hourlyPeak": [
@@ -5021,7 +5021,7 @@
         ],
         [
           1796580000,
-          1082
+          1091
         ]
       ],
       "dailyPeak": [
@@ -5410,6 +5410,6 @@
       ]
     }
   },
-  "peak48h": 1091,
-  "peak48hAt": "2026-12-06T18:15:59.000Z"
+  "peak48h": 1063,
+  "peak48hAt": "2026-12-06T18:21:06.000Z"
 }
