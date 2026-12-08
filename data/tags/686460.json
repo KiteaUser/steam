@@ -3,16 +3,16 @@
   "appid": "2567870",
   "steamAppid": 2567870,
   "name": "Chained Together",
-  "players": 3864,
+  "players": 3530,
   "allTimePeak": 94480,
   "peak24h": 7766,
   "peak24hAt": "2026-12-08T14:36:05.000Z",
-  "updatedAt": "2026-12-08T15:56:08.183Z",
+  "updatedAt": "2026-12-08T16:01:40.328Z",
   "img_url": "2024/12/mixcollage-03-dec-2024-11-53-am-7469.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T15:56:08.183Z",
-    "updatedAtTs": 1796745368,
+    "updatedAt": "2026-12-08T16:01:40.328Z",
+    "updatedAtTs": 1796745700,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1796745368,
-        3864
+        1796745700,
+        3530
       ],
       "peak24h": [
         1796740565,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796572887,
-          4347
-        ],
         [
           1796573181,
           4157
@@ -2316,13 +2312,13 @@
         [
           1796745368,
           3864
+        ],
+        [
+          1796745700,
+          3530
         ]
       ],
       "hourlyPeak": [
-        [
-          1794153600,
-          3112
-        ],
         [
           1794157200,
           1965
@@ -5006,6 +5002,10 @@
         [
           1796569200,
           7239
+        ],
+        [
+          1796572800,
+          4347
         ]
       ],
       "dailyPeak": [
