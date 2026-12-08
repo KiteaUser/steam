@@ -3,16 +3,16 @@
   "appid": "243470",
   "steamAppid": 243470,
   "name": "WatchDogs",
-  "players": 552,
+  "players": 549,
   "allTimePeak": 47887,
   "peak24h": 738,
   "peak24hAt": "2026-12-08T14:36:05.000Z",
-  "updatedAt": "2026-12-08T22:01:45.328Z",
+  "updatedAt": "2026-12-08T22:06:07.946Z",
   "img_url": "2024/12/mixcollage-16-dec-2024-12-31-pm-7077.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-08T22:01:45.328Z",
-    "updatedAtTs": 1796767305,
+    "updatedAt": "2026-12-08T22:06:07.946Z",
+    "updatedAtTs": 1796767567,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796767305,
-        552
+        1796767567,
+        549
       ],
       "peak24h": [
         1796740565,
         738
       ],
       "peak48h": [
-        1796594761,
-        744
+        1796740565,
+        738
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796594761,
-          744
-        ],
         [
           1796595073,
           726
@@ -2328,6 +2324,10 @@
         [
           1796767305,
           552
+        ],
+        [
+          1796767567,
+          549
         ]
       ],
       "hourlyPeak": [
@@ -5017,7 +5017,7 @@
         ],
         [
           1796594400,
-          741
+          744
         ]
       ],
       "dailyPeak": [
@@ -5898,6 +5898,6 @@
       ]
     }
   },
-  "peak48h": 744,
-  "peak48hAt": "2026-12-06T22:06:01.000Z"
+  "peak48h": 738,
+  "peak48hAt": "2026-12-08T14:36:05.000Z"
 }
