@@ -3,16 +3,16 @@
   "appid": "1307550",
   "steamAppid": 1307550,
   "name": "Craftopia",
-  "players": 68,
+  "players": 60,
   "allTimePeak": 27246,
   "peak24h": 69,
   "peak24hAt": "2026-12-08T15:36:04.000Z",
-  "updatedAt": "2026-12-09T15:01:47.965Z",
+  "updatedAt": "2026-12-09T15:06:18.285Z",
   "img_url": "2025/03/craftopia-cover.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-09T15:01:47.965Z",
-    "updatedAtTs": 1796828507,
+    "updatedAt": "2026-12-09T15:06:18.285Z",
+    "updatedAtTs": 1796828778,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796828507,
-        68
+        1796828778,
+        60
       ],
       "peak24h": [
         1796744164,
         69
       ],
       "peak48h": [
-        1796655969,
-        82
+        1796656273,
+        77
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796655969,
-          82
-        ],
         [
           1796656273,
           77
@@ -2320,6 +2316,10 @@
         [
           1796828507,
           68
+        ],
+        [
+          1796828778,
+          60
         ]
       ],
       "hourlyPeak": [
@@ -5009,7 +5009,7 @@
         ],
         [
           1796655600,
-          79
+          82
         ]
       ],
       "dailyPeak": [
@@ -5586,6 +5586,6 @@
       ]
     }
   },
-  "peak48h": 82,
-  "peak48hAt": "2026-12-07T15:06:09.000Z"
+  "peak48h": 77,
+  "peak48hAt": "2026-12-07T15:11:13.000Z"
 }
