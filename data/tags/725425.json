@@ -3,16 +3,16 @@
   "appid": "2255370",
   "steamAppid": 2255370,
   "name": "Directive 8020",
-  "players": 3,
+  "players": 5,
   "allTimePeak": 3021,
   "peak24h": 18,
   "peak24hAt": "2026-12-08T18:46:18.000Z",
-  "updatedAt": "2026-12-09T10:46:28.359Z",
+  "updatedAt": "2026-12-09T10:51:13.849Z",
   "img_url": "2025/02/directive-8020-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-09T10:46:28.359Z",
-    "updatedAtTs": 1796813188,
+    "updatedAt": "2026-12-09T10:51:13.849Z",
+    "updatedAtTs": 1796813473,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1796813188,
-        3
+        1796813473,
+        5
       ],
       "peak24h": [
         1796755578,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796640669,
-          9
-        ],
         [
           1796640971,
           9
@@ -2320,6 +2316,10 @@
         [
           1796813188,
           3
+        ],
+        [
+          1796813473,
+          5
         ]
       ],
       "hourlyPeak": [
@@ -5009,7 +5009,7 @@
         ],
         [
           1796637600,
-          6
+          9
         ]
       ],
       "dailyPeak": [
