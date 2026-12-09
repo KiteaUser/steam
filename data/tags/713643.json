@@ -3,16 +3,16 @@
   "appid": "2456740",
   "steamAppid": 2456740,
   "name": "inZOI",
-  "players": 4055,
+  "players": 4051,
   "allTimePeak": 87377,
   "peak24h": 4519,
   "peak24hAt": "2026-12-08T19:21:26.000Z",
-  "updatedAt": "2026-12-09T19:11:25.752Z",
+  "updatedAt": "2026-12-09T19:16:26.037Z",
   "img_url": "2024/11/inzoi-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-09T19:11:25.752Z",
-    "updatedAtTs": 1796843485,
+    "updatedAt": "2026-12-09T19:16:26.037Z",
+    "updatedAtTs": 1796843786,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796843485,
-        4055
+        1796843786,
+        4051
       ],
       "peak24h": [
         1796757686,
         4519
       ],
       "peak48h": [
-        1796670686,
-        4909
+        1796672160,
+        4875
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796670686,
-          4909
-        ],
         [
           1796672056,
           4849
@@ -2328,6 +2324,10 @@
         [
           1796843485,
           4055
+        ],
+        [
+          1796843786,
+          4051
         ]
       ],
       "hourlyPeak": [
@@ -5378,6 +5378,6 @@
       ]
     }
   },
-  "peak48h": 4909,
-  "peak48hAt": "2026-12-07T19:11:26.000Z"
+  "peak48h": 4875,
+  "peak48hAt": "2026-12-07T19:36:00.000Z"
 }
