@@ -3,16 +3,16 @@
   "appid": "1757300",
   "steamAppid": 1757300,
   "name": "Jump Space",
-  "players": 262,
+  "players": 254,
   "allTimePeak": 22365,
   "peak24h": 363,
   "peak24hAt": "2026-12-08T20:16:22.000Z",
-  "updatedAt": "2026-12-09T04:11:26.751Z",
+  "updatedAt": "2026-12-09T04:16:04.834Z",
   "img_url": "2025/08/jump-space-tag-image.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-09T04:11:26.751Z",
-    "updatedAtTs": 1796789486,
+    "updatedAt": "2026-12-09T04:16:04.834Z",
+    "updatedAtTs": 1796789764,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796789486,
-        262
+        1796789764,
+        254
       ],
       "peak24h": [
         1796760982,
         363
       ],
       "peak48h": [
-        1796616963,
-        389
+        1796617271,
+        383
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796616963,
-          389
-        ],
         [
           1796617271,
           383
@@ -2328,6 +2324,10 @@
         [
           1796789486,
           262
+        ],
+        [
+          1796789764,
+          254
         ]
       ],
       "hourlyPeak": [
@@ -5354,6 +5354,6 @@
       ]
     }
   },
-  "peak48h": 389,
-  "peak48hAt": "2026-12-07T04:16:03.000Z"
+  "peak48h": 383,
+  "peak48hAt": "2026-12-07T04:21:11.000Z"
 }
