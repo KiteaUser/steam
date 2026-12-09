@@ -3,16 +3,16 @@
   "appid": "286160",
   "steamAppid": 286160,
   "name": "Tabletop Simulator",
-  "players": 7491,
+  "players": 7429,
   "allTimePeak": 37198,
   "peak24h": 7618,
-  "peak24hAt": "2026-12-08T03:11:10.000Z",
-  "updatedAt": "2026-12-09T03:06:19.774Z",
+  "peak24hAt": "2026-12-08T03:16:20.000Z",
+  "updatedAt": "2026-12-09T03:11:35.365Z",
   "img_url": "2024/11/mixcollage-22-nov-2024-12-22-am-9153.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-09T03:06:19.774Z",
-    "updatedAtTs": 1796785579,
+    "updatedAt": "2026-12-09T03:11:35.365Z",
+    "updatedAtTs": 1796785895,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796785579,
-        7491
+        1796785895,
+        7429
       ],
       "peak24h": [
-        1796699470,
+        1796699780,
         7618
       ],
       "peak48h": [
-        1796613071,
-        8550
+        1796613372,
+        8357
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796613071,
-          8550
-        ],
         [
           1796613372,
           8357
@@ -2312,6 +2308,10 @@
         [
           1796785579,
           7491
+        ],
+        [
+          1796785895,
+          7429
         ]
       ],
       "hourlyPeak": [
@@ -5886,6 +5886,6 @@
       ]
     }
   },
-  "peak48h": 8550,
-  "peak48hAt": "2026-12-07T03:11:11.000Z"
+  "peak48h": 8357,
+  "peak48hAt": "2026-12-07T03:16:12.000Z"
 }
