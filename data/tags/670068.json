@@ -7,12 +7,12 @@
   "allTimePeak": 138627,
   "peak24h": 2,
   "peak24hAt": "2026-12-08T21:51:10.000Z",
-  "updatedAt": "2026-12-09T06:36:24.016Z",
+  "updatedAt": "2026-12-09T06:41:23.274Z",
   "img_url": "2025/03/fortified-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-09T06:36:24.016Z",
-    "updatedAtTs": 1796798184,
+    "updatedAt": "2026-12-09T06:41:23.274Z",
+    "updatedAtTs": 1796798483,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,7 +23,7 @@
     },
     "summary": {
       "current": [
-        1796798184,
+        1796798483,
         1
       ],
       "peak24h": [
@@ -31,7 +31,7 @@
         2
       ],
       "peak48h": [
-        1796625675,
+        1796625969,
         4
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796625675,
-          4
-        ],
         [
           1796625969,
           4
@@ -635,6 +631,10 @@
         ],
         [
           1796798184,
+          1
+        ],
+        [
+          1796798483,
           1
         ]
       ],
@@ -3531,5 +3531,5 @@
     }
   },
   "peak48h": 4,
-  "peak48hAt": "2026-12-07T06:41:15.000Z"
+  "peak48hAt": "2026-12-07T06:46:09.000Z"
 }
