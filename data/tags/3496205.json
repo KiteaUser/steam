@@ -3,16 +3,16 @@
   "appid": "3768760",
   "steamAppid": 3768760,
   "name": "007 First Light",
-  "players": 3459,
+  "players": 3426,
   "allTimePeak": 71073,
-  "peak24h": 3958,
-  "peak24hAt": "2026-12-08T21:11:09.000Z",
-  "updatedAt": "2026-12-09T21:06:07.901Z",
+  "peak24h": 3923,
+  "peak24hAt": "2026-12-08T21:16:09.000Z",
+  "updatedAt": "2026-12-09T21:11:10.059Z",
   "img_url": "2025/06/007-first-light-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-09T21:06:07.901Z",
-    "updatedAtTs": 1796850367,
+    "updatedAt": "2026-12-09T21:11:10.059Z",
+    "updatedAtTs": 1796850670,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796850367,
-        3459
+        1796850670,
+        3426
       ],
       "peak24h": [
-        1796764269,
-        3958
+        1796764569,
+        3923
       ],
       "peak48h": [
-        1796677577,
-        4775
+        1796678484,
+        4738
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796677577,
-          4775
-        ],
-        [
-          1796677867,
-          4775
-        ],
         [
           1796678169,
           4667
@@ -2340,6 +2332,10 @@
         [
           1796850367,
           3459
+        ],
+        [
+          1796850670,
+          3426
         ]
       ],
       "hourlyPeak": [
@@ -5330,6 +5326,6 @@
       ]
     }
   },
-  "peak48h": 4775,
-  "peak48hAt": "2026-12-07T21:06:17.000Z"
+  "peak48h": 4738,
+  "peak48hAt": "2026-12-07T21:21:24.000Z"
 }

@@ -3,16 +3,16 @@
   "appid": "212680",
   "steamAppid": 212680,
   "name": "FTL: Faster Than Light",
-  "players": 973,
+  "players": 958,
   "allTimePeak": 19301,
-  "peak24h": 980,
-  "peak24hAt": "2026-12-08T21:11:09.000Z",
-  "updatedAt": "2026-12-09T21:06:07.901Z",
+  "peak24h": 973,
+  "peak24hAt": "2026-12-09T20:56:11.000Z",
+  "updatedAt": "2026-12-09T21:11:10.059Z",
   "img_url": "2024/12/mixcollage-03-dec-2024-01-35-pm-6481.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-09T21:06:07.901Z",
-    "updatedAtTs": 1796850367,
+    "updatedAt": "2026-12-09T21:11:10.059Z",
+    "updatedAtTs": 1796850670,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796850367,
-        973
+        1796850670,
+        958
       ],
       "peak24h": [
-        1796764269,
-        980
+        1796849771,
+        973
       ],
       "peak48h": [
-        1796677577,
-        1033
+        1796759772,
+        998
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796677577,
-          1033
-        ],
-        [
-          1796677867,
-          1033
-        ],
         [
           1796678169,
           981
@@ -2340,6 +2332,10 @@
         [
           1796850367,
           973
+        ],
+        [
+          1796850670,
+          958
         ]
       ],
       "hourlyPeak": [
@@ -5990,6 +5986,6 @@
       ]
     }
   },
-  "peak48h": 1033,
-  "peak48hAt": "2026-12-07T21:06:17.000Z"
+  "peak48h": 998,
+  "peak48hAt": "2026-12-08T19:56:12.000Z"
 }
