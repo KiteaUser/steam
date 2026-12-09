@@ -3,16 +3,16 @@
   "appid": "477160",
   "steamAppid": 477160,
   "name": "Human Fall Flat",
-  "players": 2194,
+  "players": 2089,
   "allTimePeak": 127517,
-  "peak24h": 2220,
-  "peak24hAt": "2026-12-08T14:56:08.000Z",
-  "updatedAt": "2026-12-09T14:51:14.865Z",
+  "peak24h": 2210,
+  "peak24hAt": "2026-12-09T14:38:17.000Z",
+  "updatedAt": "2026-12-09T14:56:18.612Z",
   "img_url": "2024/12/mixcollage-14-dec-2024-12-17-pm-9180.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-09T14:51:14.865Z",
-    "updatedAtTs": 1796827874,
+    "updatedAt": "2026-12-09T14:56:18.612Z",
+    "updatedAtTs": 1796828178,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796827874,
-        2194
+        1796828178,
+        2089
       ],
       "peak24h": [
-        1796741768,
-        2220
+        1796827097,
+        2210
       ],
       "peak48h": [
-        1796655080,
-        2221
+        1796741185,
+        2220
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796655080,
-          2221
-        ],
         [
           1796655380,
           2173
@@ -2316,6 +2312,10 @@
         [
           1796827874,
           2194
+        ],
+        [
+          1796828178,
+          2089
         ]
       ],
       "hourlyPeak": [
@@ -5786,6 +5786,6 @@
       ]
     }
   },
-  "peak48h": 2221,
-  "peak48hAt": "2026-12-07T14:51:20.000Z"
+  "peak48h": 2220,
+  "peak48hAt": "2026-12-08T14:46:25.000Z"
 }
