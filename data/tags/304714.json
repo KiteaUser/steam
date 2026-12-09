@@ -3,16 +3,16 @@
   "appid": "969990",
   "steamAppid": 969990,
   "name": "SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated",
-  "players": 41,
+  "players": 46,
   "allTimePeak": 15419,
   "peak24h": 55,
   "peak24hAt": "2026-12-08T18:41:05.000Z",
-  "updatedAt": "2026-12-09T00:15:59.846Z",
+  "updatedAt": "2026-12-09T00:21:23.552Z",
   "img_url": "2024/11/mixcollage-20-nov-2024-01-48-am-5197.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-09T00:15:59.846Z",
-    "updatedAtTs": 1796775359,
+    "updatedAt": "2026-12-09T00:21:23.552Z",
+    "updatedAtTs": 1796775683,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796775359,
-        41
+        1796775683,
+        46
       ],
       "peak24h": [
         1796755265,
         55
       ],
       "peak48h": [
-        1796602564,
+        1796755265,
         55
       ],
       "allTimePeak": [
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796602564,
-          55
-        ],
-        [
-          1796602878,
-          50
-        ],
         [
           1796603162,
           50
@@ -2324,6 +2316,10 @@
         [
           1796775359,
           41
+        ],
+        [
+          1796775683,
+          46
         ]
       ],
       "hourlyPeak": [
@@ -5603,5 +5599,5 @@
     }
   },
   "peak48h": 55,
-  "peak48hAt": "2026-12-07T00:16:04.000Z"
+  "peak48hAt": "2026-12-08T18:41:05.000Z"
 }

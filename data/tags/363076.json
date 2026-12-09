@@ -3,16 +3,16 @@
   "appid": "1583230",
   "steamAppid": 1583230,
   "name": "High On Life",
-  "players": 175,
+  "players": 173,
   "allTimePeak": 11608,
   "peak24h": 230,
   "peak24hAt": "2026-12-08T20:32:04.000Z",
-  "updatedAt": "2026-12-09T00:15:59.846Z",
+  "updatedAt": "2026-12-09T00:21:23.552Z",
   "img_url": "2024/12/mixcollage-11-dec-2024-04-05-pm-551.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-09T00:15:59.846Z",
-    "updatedAtTs": 1796775359,
+    "updatedAt": "2026-12-09T00:21:23.552Z",
+    "updatedAtTs": 1796775683,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796775359,
-        175
+        1796775683,
+        173
       ],
       "peak24h": [
         1796761924,
         230
       ],
       "peak48h": [
-        1796602564,
+        1796603162,
         298
       ],
       "allTimePeak": [
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796602564,
-          298
-        ],
-        [
-          1796602878,
-          290
-        ],
         [
           1796603162,
           298
@@ -2316,6 +2308,10 @@
         [
           1796775359,
           175
+        ],
+        [
+          1796775683,
+          173
         ]
       ],
       "hourlyPeak": [
@@ -5475,5 +5471,5 @@
     }
   },
   "peak48h": 298,
-  "peak48hAt": "2026-12-07T00:16:04.000Z"
+  "peak48hAt": "2026-12-07T00:26:02.000Z"
 }
