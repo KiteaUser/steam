@@ -6,13 +6,13 @@
   "players": 60,
   "allTimePeak": 43841,
   "peak24h": 86,
-  "peak24hAt": "2026-12-08T20:21:01.000Z",
-  "updatedAt": "2026-12-09T20:16:59.209Z",
+  "peak24hAt": "2026-12-08T20:26:03.000Z",
+  "updatedAt": "2026-12-09T20:21:12.364Z",
   "img_url": "2025/10/fellowship-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-09T20:16:59.209Z",
-    "updatedAtTs": 1796847419,
+    "updatedAt": "2026-12-09T20:21:12.364Z",
+    "updatedAtTs": 1796847672,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796847419,
+        1796847672,
         60
       ],
       "peak24h": [
-        1796761261,
+        1796761563,
         86
       ],
       "peak48h": [
-        1796674863,
-        101
+        1796675175,
+        95
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796674863,
-          101
-        ],
         [
           1796675175,
           95
@@ -2331,6 +2327,10 @@
         ],
         [
           1796847419,
+          60
+        ],
+        [
+          1796847672,
           60
         ]
       ],
@@ -5354,6 +5354,6 @@
       ]
     }
   },
-  "peak48h": 101,
-  "peak48hAt": "2026-12-07T20:21:03.000Z"
+  "peak48h": 95,
+  "peak48hAt": "2026-12-07T20:26:15.000Z"
 }
