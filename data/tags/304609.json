@@ -3,16 +3,16 @@
   "appid": "1062520",
   "steamAppid": 1062520,
   "name": "Dinkum",
-  "players": 937,
+  "players": 893,
   "allTimePeak": 13412,
   "peak24h": 967,
   "peak24hAt": "2026-12-08T14:11:16.000Z",
-  "updatedAt": "2026-12-09T13:26:23.975Z",
+  "updatedAt": "2026-12-09T13:31:30.184Z",
   "img_url": "2025/07/dinkum-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-09T13:26:23.975Z",
-    "updatedAtTs": 1796822783,
+    "updatedAt": "2026-12-09T13:31:30.184Z",
+    "updatedAtTs": 1796823090,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796822783,
-        937
+        1796823090,
+        893
       ],
       "peak24h": [
         1796739076,
         967
       ],
       "peak48h": [
-        1796650285,
-        969
+        1796739076,
+        967
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796650285,
-          969
-        ],
         [
           1796650562,
           957
@@ -2312,6 +2308,10 @@
         [
           1796822783,
           937
+        ],
+        [
+          1796823090,
+          893
         ]
       ],
       "hourlyPeak": [
@@ -5490,6 +5490,6 @@
       ]
     }
   },
-  "peak48h": 969,
-  "peak48hAt": "2026-12-07T13:31:25.000Z"
+  "peak48h": 967,
+  "peak48hAt": "2026-12-08T14:11:16.000Z"
 }
