@@ -5,14 +5,14 @@
   "name": "Braveland",
   "players": 1,
   "allTimePeak": 218169,
-  "peak24h": 42,
-  "peak24hAt": "2026-12-08T22:16:13.000Z",
-  "updatedAt": "2026-12-09T22:16:12.070Z",
+  "peak24h": 10,
+  "peak24hAt": "2026-12-08T22:21:19.000Z",
+  "updatedAt": "2026-12-09T22:21:13.885Z",
   "img_url": "2024/12/mixcollage-29-dec-2024-11-10-am-2749.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-09T22:16:12.070Z",
-    "updatedAtTs": 1796854572,
+    "updatedAt": "2026-12-09T22:21:13.885Z",
+    "updatedAtTs": 1796854873,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,12 +23,12 @@
     },
     "summary": {
       "current": [
-        1796854572,
+        1796854873,
         1
       ],
       "peak24h": [
-        1796768173,
-        42
+        1796768479,
+        10
       ],
       "peak48h": [
         1796766078,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796681773,
-          3
-        ],
-        [
-          1796682067,
-          3
-        ],
         [
           1796682361,
           2
@@ -2243,6 +2235,10 @@
         ],
         [
           1796854572,
+          1
+        ],
+        [
+          1796854873,
           1
         ]
       ],
