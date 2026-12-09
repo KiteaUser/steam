@@ -3,16 +3,16 @@
   "appid": "1755910",
   "steamAppid": 1755910,
   "name": "Capcom Arcade 2nd Stadium",
-  "players": 16,
+  "players": 18,
   "allTimePeak": 463928,
   "peak24h": 28,
   "peak24hAt": "2026-12-08T15:51:22.000Z",
-  "updatedAt": "2026-12-09T00:01:27.787Z",
+  "updatedAt": "2026-12-09T00:06:21.774Z",
   "img_url": "2025/09/capcom-arcade-2nd-stadium-tag-page-cover-art_upscayl_2x_ultramix_balanced.png",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-09T00:01:27.787Z",
-    "updatedAtTs": 1796774487,
+    "updatedAt": "2026-12-09T00:06:21.774Z",
+    "updatedAtTs": 1796774781,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796774487,
-        16
+        1796774781,
+        18
       ],
       "peak24h": [
         1796745082,
         28
       ],
       "peak48h": [
-        1796601969,
+        1796745082,
         28
       ],
       "allTimePeak": [
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796601702,
-          26
-        ],
-        [
-          1796601969,
-          28
-        ],
         [
           1796602274,
           26
@@ -2328,6 +2320,10 @@
         [
           1796774487,
           16
+        ],
+        [
+          1796774781,
+          18
         ]
       ],
       "hourlyPeak": [
@@ -5014,6 +5010,10 @@
         [
           1796598000,
           23
+        ],
+        [
+          1796601600,
+          28
         ]
       ],
       "dailyPeak": [
@@ -5503,5 +5503,5 @@
     }
   },
   "peak48h": 28,
-  "peak48hAt": "2026-12-07T00:06:09.000Z"
+  "peak48hAt": "2026-12-08T15:51:22.000Z"
 }
