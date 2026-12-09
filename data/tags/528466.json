@@ -3,16 +3,16 @@
   "appid": "1337520",
   "steamAppid": 1337520,
   "name": "Risk of Rain Returns",
-  "players": 150,
+  "players": 151,
   "allTimePeak": 45141,
   "peak24h": 175,
   "peak24hAt": "2026-12-09T01:11:17.000Z",
-  "updatedAt": "2026-12-09T02:25:59.123Z",
+  "updatedAt": "2026-12-09T02:31:34.316Z",
   "img_url": "2024/12/mixcollage-05-dec-2024-03-04-am-9126.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-09T02:25:59.123Z",
-    "updatedAtTs": 1796783159,
+    "updatedAt": "2026-12-09T02:31:34.316Z",
+    "updatedAtTs": 1796783494,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796783159,
-        150
+        1796783494,
+        151
       ],
       "peak24h": [
         1796778677,
         175
       ],
       "peak48h": [
-        1796610683,
+        1796610965,
         189
       ],
       "allTimePeak": [
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796610364,
-          187
-        ],
-        [
-          1796610683,
-          189
-        ],
         [
           1796610965,
           189
@@ -2320,6 +2312,10 @@
         [
           1796783159,
           150
+        ],
+        [
+          1796783494,
+          151
         ]
       ],
       "hourlyPeak": [
@@ -5009,7 +5005,7 @@
         ],
         [
           1796608800,
-          182
+          189
         ]
       ],
       "dailyPeak": [
@@ -5435,5 +5431,5 @@
     }
   },
   "peak48h": 189,
-  "peak48hAt": "2026-12-07T02:31:23.000Z"
+  "peak48hAt": "2026-12-07T02:36:05.000Z"
 }
