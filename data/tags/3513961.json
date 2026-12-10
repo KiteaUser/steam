@@ -3,16 +3,16 @@
   "appid": "247730",
   "steamAppid": 247730,
   "name": "Nether",
-  "players": 1,
+  "players": 2,
   "allTimePeak": 10930,
-  "peak24h": 1,
-  "peak24hAt": "2026-12-09T01:01:37.000Z",
-  "updatedAt": "2026-12-10T00:26:03.836Z",
+  "peak24h": 2,
+  "peak24hAt": "2026-12-10T00:31:23.000Z",
+  "updatedAt": "2026-12-10T00:31:23.857Z",
   "img_url": "2025/07/nether.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-10T00:26:03.836Z",
-    "updatedAtTs": 1796862363,
+    "updatedAt": "2026-12-10T00:31:23.857Z",
+    "updatedAtTs": 1796862683,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796862363,
-        1
+        1796862683,
+        2
       ],
       "peak24h": [
-        1796778097,
-        1
+        1796862683,
+        2
       ],
       "peak48h": [
-        1796732472,
-        1
+        1796862683,
+        2
       ],
       "allTimePeak": [
         null,
@@ -300,6 +300,10 @@
         [
           1796862363,
           1
+        ],
+        [
+          1796862683,
+          2
         ]
       ],
       "hourlyPeak": [
@@ -2446,6 +2450,6 @@
       ]
     }
   },
-  "peak48h": 1,
-  "peak48hAt": "2026-12-08T12:21:12.000Z"
+  "peak48h": 2,
+  "peak48hAt": "2026-12-10T00:31:23.000Z"
 }

@@ -3,16 +3,16 @@
   "appid": "383870",
   "steamAppid": 383870,
   "name": "Firewatch",
-  "players": 42,
+  "players": 45,
   "allTimePeak": 17568,
   "peak24h": 79,
   "peak24hAt": "2026-12-09T19:26:59.000Z",
-  "updatedAt": "2026-12-10T00:26:03.836Z",
+  "updatedAt": "2026-12-10T00:31:23.857Z",
   "img_url": "2024/12/mixcollage-12-dec-2024-04-03-pm-1054.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-10T00:26:03.836Z",
-    "updatedAtTs": 1796862363,
+    "updatedAt": "2026-12-10T00:31:23.857Z",
+    "updatedAtTs": 1796862683,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1796862363,
-        42
+        1796862683,
+        45
       ],
       "peak24h": [
         1796844419,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796689570,
-          53
-        ],
         [
           1796689923,
           58
@@ -2340,6 +2336,10 @@
         [
           1796862363,
           42
+        ],
+        [
+          1796862683,
+          45
         ]
       ],
       "hourlyPeak": [

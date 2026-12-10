@@ -3,16 +3,16 @@
   "appid": "50300",
   "steamAppid": 50300,
   "name": "Spec Ops: The Line",
-  "players": 24,
+  "players": 20,
   "allTimePeak": 13995,
   "peak24h": 37,
   "peak24hAt": "2026-12-09T15:51:23.000Z",
-  "updatedAt": "2026-12-10T00:26:03.836Z",
+  "updatedAt": "2026-12-10T00:31:23.857Z",
   "img_url": "2024/12/mixcollage-13-dec-2024-10-06-am-6425.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-10T00:26:03.836Z",
-    "updatedAtTs": 1796862363,
+    "updatedAt": "2026-12-10T00:31:23.857Z",
+    "updatedAtTs": 1796862683,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1796862363,
-        24
+        1796862683,
+        20
       ],
       "peak24h": [
         1796831483,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796689570,
-          21
-        ],
         [
           1796689923,
           21
@@ -2336,6 +2332,10 @@
         [
           1796862363,
           24
+        ],
+        [
+          1796862683,
+          20
         ]
       ],
       "hourlyPeak": [
