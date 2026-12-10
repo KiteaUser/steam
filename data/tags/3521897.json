@@ -3,16 +3,16 @@
   "appid": "2753900",
   "steamAppid": 2753900,
   "name": "The King is Watching",
-  "players": 1750,
+  "players": 1768,
   "allTimePeak": 17988,
-  "peak24h": 1764,
-  "peak24hAt": "2026-12-10T13:51:16.000Z",
-  "updatedAt": "2026-12-10T14:26:09.200Z",
+  "peak24h": 1768,
+  "peak24hAt": "2026-12-10T14:31:29.000Z",
+  "updatedAt": "2026-12-10T14:31:29.445Z",
   "img_url": "2025/07/the-king-is-watching-tag-imae.jpeg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-10T14:26:09.200Z",
-    "updatedAtTs": 1796912769,
+    "updatedAt": "2026-12-10T14:31:29.445Z",
+    "updatedAtTs": 1796913089,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796912769,
-        1750
+        1796913089,
+        1768
       ],
       "peak24h": [
-        1796910676,
-        1764
+        1796913089,
+        1768
       ],
       "peak48h": [
-        1796910676,
-        1764
+        1796913089,
+        1768
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796739975,
-          406
-        ],
-        [
-          1796740285,
-          408
-        ],
         [
           1796740565,
           408
@@ -2340,6 +2332,10 @@
         [
           1796912769,
           1750
+        ],
+        [
+          1796913089,
+          1768
         ]
       ],
       "hourlyPeak": [
@@ -5378,6 +5374,6 @@
       ]
     }
   },
-  "peak48h": 1764,
-  "peak48hAt": "2026-12-10T13:51:16.000Z"
+  "peak48h": 1768,
+  "peak48hAt": "2026-12-10T14:31:29.000Z"
 }
