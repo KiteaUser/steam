@@ -3,16 +3,16 @@
   "appid": "7510",
   "steamAppid": 7510,
   "name": "X-Blades",
-  "players": 56,
+  "players": 50,
   "allTimePeak": 10294,
   "peak24h": 88,
   "peak24hAt": "2026-12-10T05:46:13.000Z",
-  "updatedAt": "2026-12-10T20:36:12.923Z",
+  "updatedAt": "2026-12-10T20:41:13.321Z",
   "img_url": "2024/12/mixcollage-31-dec-2024-10-09-am-3889.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-10T20:36:12.923Z",
-    "updatedAtTs": 1796934972,
+    "updatedAt": "2026-12-10T20:41:13.321Z",
+    "updatedAtTs": 1796935273,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1796934972,
-        56
+        1796935273,
+        50
       ],
       "peak24h": [
         1796881573,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796762176,
-          50
-        ],
-        [
-          1796762462,
-          50
-        ],
         [
           1796762762,
           95
@@ -1904,6 +1896,10 @@
         [
           1796934972,
           56
+        ],
+        [
+          1796935273,
+          50
         ]
       ],
       "hourlyPeak": [
@@ -4233,7 +4229,7 @@
         ],
         [
           1796760000,
-          1
+          50
         ]
       ],
       "dailyPeak": [
