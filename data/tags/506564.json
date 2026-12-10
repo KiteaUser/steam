@@ -3,16 +3,16 @@
   "appid": "2273430",
   "steamAppid": 2273430,
   "name": "BlazBlue Entropy Effect",
-  "players": 1315,
+  "players": 1280,
   "allTimePeak": 11918,
-  "peak24h": 1455,
-  "peak24hAt": "2026-12-09T14:46:23.000Z",
-  "updatedAt": "2026-12-10T14:46:19.130Z",
+  "peak24h": 1393,
+  "peak24hAt": "2026-12-10T14:05:59.000Z",
+  "updatedAt": "2026-12-10T14:51:18.883Z",
   "img_url": "2024/11/mixcollage-20-nov-2024-10-39-pm-6504.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-10T14:46:19.130Z",
-    "updatedAtTs": 1796913979,
+    "updatedAt": "2026-12-10T14:51:18.883Z",
+    "updatedAtTs": 1796914278,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796913979,
-        1315
+        1796914278,
+        1280
       ],
       "peak24h": [
-        1796827583,
-        1455
+        1796911559,
+        1393
       ],
       "peak48h": [
-        1796741185,
+        1796741768,
         1545
       ],
       "allTimePeak": [
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796741185,
-          1545
-        ],
-        [
-          1796741473,
-          1545
-        ],
         [
           1796741768,
           1545
@@ -2344,6 +2336,10 @@
         [
           1796913979,
           1315
+        ],
+        [
+          1796914278,
+          1280
         ]
       ],
       "hourlyPeak": [
@@ -5475,5 +5471,5 @@
     }
   },
   "peak48h": 1545,
-  "peak48hAt": "2026-12-08T14:46:25.000Z"
+  "peak48hAt": "2026-12-08T14:56:08.000Z"
 }
