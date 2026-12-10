@@ -3,16 +3,16 @@
   "appid": "258970",
   "steamAppid": 258970,
   "name": "Gauntlet",
-  "players": 25,
+  "players": 22,
   "allTimePeak": 12730,
   "peak24h": 55,
   "peak24hAt": "2026-12-10T02:16:03.000Z",
-  "updatedAt": "2026-12-10T06:31:09.248Z",
+  "updatedAt": "2026-12-10T06:36:00.889Z",
   "img_url": "2024/11/mixcollage-25-nov-2024-12-53-pm-235.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-10T06:31:09.248Z",
-    "updatedAtTs": 1796884269,
+    "updatedAt": "2026-12-10T06:36:00.889Z",
+    "updatedAtTs": 1796884560,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1796884269,
-        25
+        1796884560,
+        22
       ],
       "peak24h": [
         1796868963,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796711483,
-          45
-        ],
         [
           1796711763,
           41
@@ -2340,6 +2336,10 @@
         [
           1796884269,
           25
+        ],
+        [
+          1796884560,
+          22
         ]
       ],
       "hourlyPeak": [
