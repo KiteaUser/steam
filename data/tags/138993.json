@@ -3,16 +3,16 @@
   "appid": "775500",
   "steamAppid": 775500,
   "name": "SCARLET NEXUS",
-  "players": 37,
+  "players": 39,
   "allTimePeak": 14516,
   "peak24h": 51,
   "peak24hAt": "2026-12-10T14:41:14.000Z",
-  "updatedAt": "2026-12-10T15:36:01.966Z",
+  "updatedAt": "2026-12-10T15:41:23.245Z",
   "img_url": "2024/12/mixcollage-04-dec-2024-07-47-am-2055.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-10T15:36:01.966Z",
-    "updatedAtTs": 1796916961,
+    "updatedAt": "2026-12-10T15:41:23.245Z",
+    "updatedAtTs": 1796917283,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796916961,
-        37
+        1796917283,
+        39
       ],
       "peak24h": [
         1796913674,
         51
       ],
       "peak48h": [
-        1796744164,
+        1796744775,
         58
       ],
       "allTimePeak": [
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796744164,
-          58
-        ],
-        [
-          1796744478,
-          58
-        ],
         [
           1796744775,
           58
@@ -2344,6 +2336,10 @@
         [
           1796916961,
           37
+        ],
+        [
+          1796917283,
+          39
         ]
       ],
       "hourlyPeak": [
@@ -5033,7 +5029,7 @@
         ],
         [
           1796742000,
-          56
+          58
         ]
       ],
       "dailyPeak": [
@@ -5579,5 +5575,5 @@
     }
   },
   "peak48h": 58,
-  "peak48hAt": "2026-12-08T15:36:04.000Z"
+  "peak48hAt": "2026-12-08T15:46:15.000Z"
 }
