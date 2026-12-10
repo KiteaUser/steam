@@ -3,16 +3,16 @@
   "appid": "2253100",
   "steamAppid": 2253100,
   "name": "Everwind",
-  "players": 153,
+  "players": 163,
   "allTimePeak": 11022,
-  "peak24h": 153,
-  "peak24hAt": "2026-12-10T16:46:12.000Z",
-  "updatedAt": "2026-12-10T16:46:12.275Z",
+  "peak24h": 163,
+  "peak24hAt": "2026-12-10T16:51:08.000Z",
+  "updatedAt": "2026-12-10T16:51:08.151Z",
   "img_url": "2026/03/everwind-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-10T16:46:12.275Z",
-    "updatedAtTs": 1796921172,
+    "updatedAt": "2026-12-10T16:51:08.151Z",
+    "updatedAtTs": 1796921468,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796921172,
-        153
+        1796921468,
+        163
       ],
       "peak24h": [
-        1796921172,
-        153
+        1796921468,
+        163
       ],
       "peak48h": [
-        1796756485,
-        160
+        1796921468,
+        163
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796748380,
-          122
-        ],
         [
           1796748681,
           120
@@ -2340,6 +2336,10 @@
         [
           1796921172,
           153
+        ],
+        [
+          1796921468,
+          163
         ]
       ],
       "hourlyPeak": [
@@ -5029,7 +5029,7 @@
         ],
         [
           1796745600,
-          117
+          122
         ]
       ],
       "dailyPeak": [
@@ -5346,6 +5346,6 @@
       ]
     }
   },
-  "peak48h": 160,
-  "peak48hAt": "2026-12-08T19:01:25.000Z"
+  "peak48h": 163,
+  "peak48hAt": "2026-12-10T16:51:08.000Z"
 }
