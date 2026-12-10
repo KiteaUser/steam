@@ -3,16 +3,16 @@
   "appid": "1430190",
   "steamAppid": 1430190,
   "name": "Killing Floor 3",
-  "players": 891,
+  "players": 885,
   "allTimePeak": 30112,
   "peak24h": 904,
   "peak24hAt": "2026-12-10T19:46:10.000Z",
-  "updatedAt": "2026-12-10T20:05:58.355Z",
+  "updatedAt": "2026-12-10T20:11:08.974Z",
   "img_url": "2024/12/mixcollage-03-dec-2024-09-02-pm-8775.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-10T20:05:58.355Z",
-    "updatedAtTs": 1796933158,
+    "updatedAt": "2026-12-10T20:11:08.974Z",
+    "updatedAtTs": 1796933468,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796933158,
-        891
+        1796933468,
+        885
       ],
       "peak24h": [
         1796931970,
         904
       ],
       "peak48h": [
-        1796760369,
+        1796931970,
         904
       ],
       "allTimePeak": [
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796760369,
-          904
-        ],
-        [
-          1796760667,
-          904
-        ],
         [
           1796760982,
           895
@@ -2340,6 +2332,10 @@
         [
           1796933158,
           891
+        ],
+        [
+          1796933468,
+          885
         ]
       ],
       "hourlyPeak": [
@@ -5029,7 +5025,7 @@
         ],
         [
           1796760000,
-          895
+          904
         ]
       ],
       "dailyPeak": [
@@ -5379,5 +5375,5 @@
     }
   },
   "peak48h": 904,
-  "peak48hAt": "2026-12-08T20:06:09.000Z"
+  "peak48hAt": "2026-12-10T19:46:10.000Z"
 }
