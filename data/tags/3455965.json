@@ -3,16 +3,16 @@
   "appid": "593600",
   "steamAppid": 593600,
   "name": "PixARK",
-  "players": 365,
+  "players": 361,
   "allTimePeak": 14144,
   "peak24h": 407,
-  "peak24hAt": "2026-12-09T14:21:13.000Z",
-  "updatedAt": "2026-12-10T14:16:20.810Z",
+  "peak24hAt": "2026-12-09T14:31:50.000Z",
+  "updatedAt": "2026-12-10T14:21:21.943Z",
   "img_url": "2025/08/pixark-tag-page-cover-art_upscayl_2x_ultramix_balanced.png",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-10T14:16:20.810Z",
-    "updatedAtTs": 1796912180,
+    "updatedAt": "2026-12-10T14:21:21.943Z",
+    "updatedAtTs": 1796912481,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796912180,
-        365
+        1796912481,
+        361
       ],
       "peak24h": [
-        1796826073,
+        1796826710,
         407
       ],
       "peak48h": [
-        1796739672,
-        501
+        1796741768,
+        480
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796739672,
-          501
-        ],
         [
           1796739975,
           477
@@ -2336,6 +2332,10 @@
         [
           1796912180,
           365
+        ],
+        [
+          1796912481,
+          361
         ]
       ],
       "hourlyPeak": [
@@ -5734,6 +5734,6 @@
       ]
     }
   },
-  "peak48h": 501,
-  "peak48hAt": "2026-12-08T14:21:12.000Z"
+  "peak48h": 480,
+  "peak48hAt": "2026-12-08T14:56:08.000Z"
 }
