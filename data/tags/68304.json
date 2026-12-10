@@ -7,12 +7,12 @@
   "allTimePeak": 68322,
   "peak24h": 10650,
   "peak24hAt": "2026-12-09T14:21:13.000Z",
-  "updatedAt": "2026-12-10T00:21:08.335Z",
+  "updatedAt": "2026-12-10T00:26:03.836Z",
   "img_url": "2025/02/scum-tag-page.png",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-10T00:21:08.335Z",
-    "updatedAtTs": 1796862068,
+    "updatedAt": "2026-12-10T00:26:03.836Z",
+    "updatedAtTs": 1796862363,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,7 +23,7 @@
     },
     "summary": {
       "current": [
-        1796862068,
+        1796862363,
         3640
       ],
       "peak24h": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796689289,
-          3819
-        ],
         [
           1796689570,
           3819
@@ -2335,6 +2331,10 @@
         ],
         [
           1796862068,
+          3640
+        ],
+        [
+          1796862363,
           3640
         ]
       ],
@@ -5025,7 +5025,7 @@
         ],
         [
           1796688000,
-          3791
+          3819
         ]
       ],
       "dailyPeak": [
