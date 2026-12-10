@@ -3,16 +3,16 @@
   "appid": "2174380",
   "steamAppid": 2174380,
   "name": "Call of the Elder Gods",
-  "players": 5,
+  "players": 4,
   "allTimePeak": 220,
   "peak24h": 10,
   "peak24hAt": "2026-12-09T20:26:10.000Z",
-  "updatedAt": "2026-12-10T20:21:14.104Z",
+  "updatedAt": "2026-12-10T20:26:06.836Z",
   "img_url": "2026/04/call-of-the-elder-gods-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-10T20:21:14.104Z",
-    "updatedAtTs": 1796934074,
+    "updatedAt": "2026-12-10T20:26:06.836Z",
+    "updatedAtTs": 1796934366,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796934074,
-        5
+        1796934366,
+        4
       ],
       "peak24h": [
         1796847970,
         10
       ],
       "peak48h": [
-        1796761563,
+        1796839599,
         11
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796761563,
-          11
-        ],
         [
           1796761924,
           7
@@ -2288,6 +2284,10 @@
         [
           1796934074,
           5
+        ],
+        [
+          1796934366,
+          4
         ]
       ],
       "hourlyPeak": [
@@ -5283,5 +5283,5 @@
     }
   },
   "peak48h": 11,
-  "peak48hAt": "2026-12-08T20:26:03.000Z"
+  "peak48hAt": "2026-12-09T18:06:39.000Z"
 }
