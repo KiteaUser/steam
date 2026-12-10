@@ -3,16 +3,16 @@
   "appid": "686060",
   "steamAppid": 686060,
   "name": "Mewgenics",
-  "players": 5165,
+  "players": 5031,
   "allTimePeak": 115428,
   "peak24h": 5376,
   "peak24hAt": "2026-12-09T16:22:29.000Z",
-  "updatedAt": "2026-12-10T16:11:10.906Z",
+  "updatedAt": "2026-12-10T16:16:16.904Z",
   "img_url": "2025/07/mewgenics-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-10T16:11:10.906Z",
-    "updatedAtTs": 1796919070,
+    "updatedAt": "2026-12-10T16:16:16.904Z",
+    "updatedAtTs": 1796919376,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796919070,
-        5165
+        1796919376,
+        5031
       ],
       "peak24h": [
         1796833349,
         5376
       ],
       "peak48h": [
-        1796746576,
-        5628
+        1796759772,
+        5584
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796746576,
-          5628
-        ],
         [
           1796746879,
           5576
@@ -2328,6 +2324,10 @@
         [
           1796919070,
           5165
+        ],
+        [
+          1796919376,
+          5031
         ]
       ],
       "hourlyPeak": [
@@ -5338,6 +5338,6 @@
       ]
     }
   },
-  "peak48h": 5628,
-  "peak48hAt": "2026-12-08T16:16:16.000Z"
+  "peak48h": 5584,
+  "peak48hAt": "2026-12-08T19:56:12.000Z"
 }
