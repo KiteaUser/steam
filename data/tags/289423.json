@@ -3,16 +3,16 @@
   "appid": "234710",
   "steamAppid": 234710,
   "name": "Poker Night 2",
-  "players": 14,
+  "players": 15,
   "allTimePeak": 11260,
   "peak24h": 15,
   "peak24hAt": "2026-12-09T22:01:29.000Z",
-  "updatedAt": "2026-12-10T03:31:28.667Z",
+  "updatedAt": "2026-12-10T03:35:57.003Z",
   "img_url": "2025/06/poker-night-2-tag-page-cover-art_upscayl_2x_ultramix_balanced.png",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-10T03:31:28.667Z",
-    "updatedAtTs": 1796873488,
+    "updatedAt": "2026-12-10T03:35:57.003Z",
+    "updatedAtTs": 1796873757,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796873488,
-        14
+        1796873757,
+        15
       ],
       "peak24h": [
         1796853689,
         15
       ],
       "peak48h": [
-        1796700692,
+        1796701569,
         19
       ],
       "allTimePeak": [
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796700692,
-          19
-        ],
-        [
-          1796700957,
-          18
-        ],
         [
           1796701271,
           18
@@ -2336,6 +2328,10 @@
         [
           1796873488,
           14
+        ],
+        [
+          1796873757,
+          15
         ]
       ],
       "hourlyPeak": [
@@ -5967,5 +5963,5 @@
     }
   },
   "peak48h": 19,
-  "peak48hAt": "2026-12-08T03:31:32.000Z"
+  "peak48hAt": "2026-12-08T03:46:09.000Z"
 }
