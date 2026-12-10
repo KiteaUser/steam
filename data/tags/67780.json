@@ -3,16 +3,16 @@
   "appid": "1465360",
   "steamAppid": 1465360,
   "name": "SnowRunner",
-  "players": 5275,
+  "players": 5254,
   "allTimePeak": 12027,
   "peak24h": 5406,
   "peak24hAt": "2026-12-09T19:48:26.000Z",
-  "updatedAt": "2026-12-10T19:31:25.695Z",
+  "updatedAt": "2026-12-10T19:36:04.066Z",
   "img_url": "2024/12/mixcollage-11-dec-2024-11-49-am-9312.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-10T19:31:25.695Z",
-    "updatedAtTs": 1796931085,
+    "updatedAt": "2026-12-10T19:36:04.066Z",
+    "updatedAtTs": 1796931364,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796931085,
-        5275
+        1796931364,
+        5254
       ],
       "peak24h": [
         1796845706,
         5406
       ],
       "peak48h": [
-        1796758289,
+        1796758869,
         5797
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796758289,
-          5797
-        ],
         [
           1796758569,
           5763
@@ -2344,6 +2340,10 @@
         [
           1796931085,
           5275
+        ],
+        [
+          1796931364,
+          5254
         ]
       ],
       "hourlyPeak": [
@@ -5033,7 +5033,7 @@
         ],
         [
           1796756400,
-          5755
+          5797
         ]
       ],
       "dailyPeak": [
@@ -5583,5 +5583,5 @@
     }
   },
   "peak48h": 5797,
-  "peak48hAt": "2026-12-08T19:31:29.000Z"
+  "peak48hAt": "2026-12-08T19:41:09.000Z"
 }
