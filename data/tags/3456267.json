@@ -3,16 +3,16 @@
   "appid": "370910",
   "steamAppid": 370910,
   "name": "Kathy Rain",
-  "players": 10,
+  "players": 30,
   "allTimePeak": 348015,
-  "peak24h": 10,
-  "peak24hAt": "2026-12-10T22:36:07.000Z",
-  "updatedAt": "2026-12-10T22:51:04.431Z",
+  "peak24h": 30,
+  "peak24hAt": "2026-12-10T22:56:07.000Z",
+  "updatedAt": "2026-12-10T22:56:07.137Z",
   "img_url": "2025/08/kathy-rain-tag-page-cover-art_upscayl_2x_ultramix_balanced.png",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-10T22:51:04.431Z",
-    "updatedAtTs": 1796943064,
+    "updatedAt": "2026-12-10T22:56:07.137Z",
+    "updatedAtTs": 1796943367,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1796943064,
-        10
+        1796943367,
+        30
       ],
       "peak24h": [
-        1796942167,
-        10
+        1796943367,
+        30
       ],
       "peak48h": [
-        1796942167,
-        10
+        1796943367,
+        30
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796770289,
-          2
-        ],
-        [
-          1796770566,
-          2
-        ],
         [
           1796770894,
           2
@@ -2184,6 +2176,10 @@
         [
           1796943064,
           10
+        ],
+        [
+          1796943367,
+          30
         ]
       ],
       "hourlyPeak": [
@@ -5646,6 +5642,6 @@
       ]
     }
   },
-  "peak48h": 10,
-  "peak48hAt": "2026-12-10T22:36:07.000Z"
+  "peak48h": 30,
+  "peak48hAt": "2026-12-10T22:56:07.000Z"
 }
