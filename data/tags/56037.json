@@ -3,16 +3,16 @@
   "appid": "22350",
   "steamAppid": 22350,
   "name": "BRINK",
-  "players": 1,
+  "players": 2,
   "allTimePeak": 16824,
   "peak24h": 11,
   "peak24hAt": "2026-12-11T04:26:15.000Z",
-  "updatedAt": "2026-12-11T13:26:18.580Z",
+  "updatedAt": "2026-12-11T13:31:20.650Z",
   "img_url": "2024/12/mixcollage-14-dec-2024-02-31-am-8916.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-11T13:26:18.580Z",
-    "updatedAtTs": 1796995578,
+    "updatedAt": "2026-12-11T13:31:20.650Z",
+    "updatedAtTs": 1796995880,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1796995578,
-        1
+        1796995880,
+        2
       ],
       "peak24h": [
         1796963175,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796822783,
-          5
-        ],
         [
           1796823090,
           4
@@ -2340,6 +2336,10 @@
         [
           1796995578,
           1
+        ],
+        [
+          1796995880,
+          2
         ]
       ],
       "hourlyPeak": [
@@ -5029,7 +5029,7 @@
         ],
         [
           1796821200,
-          4
+          5
         ]
       ],
       "dailyPeak": [
