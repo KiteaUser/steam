@@ -3,16 +3,16 @@
   "appid": "3393110",
   "steamAppid": 3393110,
   "name": "AION 2",
-  "players": 78665,
+  "players": 78109,
   "allTimePeak": 397905,
   "peak24h": 85661,
   "peak24hAt": "2026-12-11T16:11:23.000Z",
-  "updatedAt": "2026-12-11T20:31:18.606Z",
+  "updatedAt": "2026-12-11T20:36:16.103Z",
   "img_url": "2026/05/aion-2-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-11T20:31:18.606Z",
-    "updatedAtTs": 1797021078,
+    "updatedAt": "2026-12-11T20:36:16.103Z",
+    "updatedAtTs": 1797021376,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797021078,
-        78665
+        1797021376,
+        78109
       ],
       "peak24h": [
         1797005483,
         85661
       ],
       "peak48h": [
-        1796848332,
-        85881
+        1797005483,
+        85661
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796848332,
-          85881
-        ],
-        [
-          1796848573,
-          85613
-        ],
         [
           1796848870,
           85613
@@ -2348,6 +2340,10 @@
         [
           1797021078,
           78665
+        ],
+        [
+          1797021376,
+          78109
         ]
       ],
       "hourlyPeak": [
@@ -5173,6 +5169,6 @@
       "monthlyPeak": []
     }
   },
-  "peak48h": 85881,
-  "peak48hAt": "2026-12-09T20:32:12.000Z"
+  "peak48h": 85661,
+  "peak48hAt": "2026-12-11T16:11:23.000Z"
 }
