@@ -3,16 +3,16 @@
   "appid": "12210",
   "steamAppid": 12210,
   "name": "Grand Theft Auto 4",
-  "players": 6615,
+  "players": 6702,
   "allTimePeak": 14456,
   "peak24h": 6769,
   "peak24hAt": "2026-12-10T19:36:04.000Z",
-  "updatedAt": "2026-12-11T19:01:35.217Z",
+  "updatedAt": "2026-12-11T19:06:03.587Z",
   "img_url": "2023/12/gta4-cover-1.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-11T19:01:35.217Z",
-    "updatedAtTs": 1797015695,
+    "updatedAt": "2026-12-11T19:06:03.587Z",
+    "updatedAtTs": 1797015963,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797015695,
-        6615
+        1797015963,
+        6702
       ],
       "peak24h": [
         1796931364,
         6769
       ],
       "peak48h": [
-        1796842899,
+        1796843171,
         6976
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796842899,
-          6976
-        ],
         [
           1796843171,
           6976
@@ -2348,6 +2344,10 @@
         [
           1797015695,
           6615
+        ],
+        [
+          1797015963,
+          6702
         ]
       ],
       "hourlyPeak": [
@@ -5034,6 +5034,10 @@
         [
           1796839200,
           6890
+        ],
+        [
+          1796842800,
+          6976
         ]
       ],
       "dailyPeak": [
@@ -6011,5 +6015,5 @@
     }
   },
   "peak48h": 6976,
-  "peak48hAt": "2026-12-09T19:01:39.000Z"
+  "peak48hAt": "2026-12-09T19:06:11.000Z"
 }
