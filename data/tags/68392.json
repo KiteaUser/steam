@@ -3,16 +3,16 @@
   "appid": "677620",
   "steamAppid": 677620,
   "name": "Splitgate",
-  "players": 12,
+  "players": 16,
   "allTimePeak": 67724,
   "peak24h": 30,
   "peak24hAt": "2026-12-10T17:21:16.000Z",
-  "updatedAt": "2026-12-11T15:16:24.836Z",
+  "updatedAt": "2026-12-11T15:21:16.233Z",
   "img_url": "2024/12/mixcollage-09-dec-2024-11-08-am-7611.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-11T15:16:24.836Z",
-    "updatedAtTs": 1797002184,
+    "updatedAt": "2026-12-11T15:21:16.233Z",
+    "updatedAtTs": 1797002476,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797002184,
-        12
+        1797002476,
+        16
       ],
       "peak24h": [
         1796923276,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796829393,
-          10
-        ],
-        [
-          1796829676,
-          11
-        ],
         [
           1796829968,
           11
@@ -2348,6 +2340,10 @@
         [
           1797002184,
           12
+        ],
+        [
+          1797002476,
+          16
         ]
       ],
       "hourlyPeak": [
