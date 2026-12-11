@@ -3,16 +3,16 @@
   "appid": "2124490",
   "steamAppid": 2124490,
   "name": "SILENT HILL 2",
-  "players": 2127,
+  "players": 2082,
   "allTimePeak": 23676,
-  "peak24h": 2214,
-  "peak24hAt": "2026-12-10T14:51:18.000Z",
-  "updatedAt": "2026-12-11T14:51:06.825Z",
+  "peak24h": 2168,
+  "peak24hAt": "2026-12-10T14:56:45.000Z",
+  "updatedAt": "2026-12-11T14:56:13.112Z",
   "img_url": "2025/03/mixcollage-03-mar-2025-10-58-am-5672.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-11T14:51:06.825Z",
-    "updatedAtTs": 1797000666,
+    "updatedAt": "2026-12-11T14:56:13.112Z",
+    "updatedAtTs": 1797000973,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797000666,
-        2127
+        1797000973,
+        2082
       ],
       "peak24h": [
-        1796914278,
-        2214
+        1796914605,
+        2168
       ],
       "peak48h": [
-        1796827874,
-        2386
+        1796828178,
+        2339
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796827874,
-          2386
-        ],
         [
           1796828178,
           2339
@@ -2348,6 +2344,10 @@
         [
           1797000666,
           2127
+        ],
+        [
+          1797000973,
+          2082
         ]
       ],
       "hourlyPeak": [
@@ -5426,6 +5426,6 @@
       ]
     }
   },
-  "peak48h": 2386,
-  "peak48hAt": "2026-12-09T14:51:14.000Z"
+  "peak48h": 2339,
+  "peak48hAt": "2026-12-09T14:56:18.000Z"
 }
