@@ -3,16 +3,16 @@
   "appid": "1294660",
   "steamAppid": 1294660,
   "name": "Divine Knockout DKO",
-  "players": 1,
+  "players": 2,
   "allTimePeak": 12491,
-  "peak24h": 1,
-  "peak24hAt": "2026-12-11T00:56:06.000Z",
-  "updatedAt": "2026-12-11T23:21:10.201Z",
+  "peak24h": 2,
+  "peak24hAt": "2026-12-11T23:26:06.000Z",
+  "updatedAt": "2026-12-11T23:26:06.978Z",
   "img_url": "2024/12/mixcollage-05-dec-2024-12-46-am-9676.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-11T23:21:10.201Z",
-    "updatedAtTs": 1797031270,
+    "updatedAt": "2026-12-11T23:26:06.978Z",
+    "updatedAtTs": 1797031566,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797031270,
-        1
+        1797031566,
+        2
       ],
       "peak24h": [
-        1796950566,
-        1
+        1797031566,
+        2
       ],
       "peak48h": [
-        1796858471,
-        1
+        1797031566,
+        2
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796858471,
-          1
-        ],
         [
           1796864175,
           1
@@ -124,6 +120,10 @@
         [
           1797014768,
           1
+        ],
+        [
+          1797031566,
+          2
         ]
       ],
       "hourlyPeak": [
@@ -1010,6 +1010,10 @@
         [
           1796824800,
           1
+        ],
+        [
+          1796857200,
+          1
         ]
       ],
       "dailyPeak": [
@@ -1486,6 +1490,6 @@
       ]
     }
   },
-  "peak48h": 1,
-  "peak48hAt": "2026-12-09T23:21:11.000Z"
+  "peak48h": 2,
+  "peak48hAt": "2026-12-11T23:26:06.000Z"
 }
