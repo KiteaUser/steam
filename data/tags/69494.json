@@ -3,16 +3,16 @@
   "appid": "1617400",
   "steamAppid": 1617400,
   "name": "The Bazaar",
-  "players": 6141,
+  "players": 6135,
   "allTimePeak": 17136,
   "peak24h": 6401,
   "peak24hAt": "2026-12-10T14:31:29.000Z",
-  "updatedAt": "2026-12-11T14:21:18.271Z",
+  "updatedAt": "2026-12-11T14:26:25.806Z",
   "img_url": "2025/01/mixcollage-24-jan-2025-02-44-pm-9851.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-11T14:21:18.271Z",
-    "updatedAtTs": 1796998878,
+    "updatedAt": "2026-12-11T14:26:25.806Z",
+    "updatedAtTs": 1796999185,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1796998878,
-        6141
+        1796999185,
+        6135
       ],
       "peak24h": [
         1796913089,
         6401
       ],
       "peak48h": [
-        1796826371,
+        1796826710,
         6526
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796826371,
-          6526
-        ],
         [
           1796826710,
           6526
@@ -2344,6 +2340,10 @@
         [
           1796998878,
           6141
+        ],
+        [
+          1796999185,
+          6135
         ]
       ],
       "hourlyPeak": [
@@ -5383,5 +5383,5 @@
     }
   },
   "peak48h": 6526,
-  "peak48hAt": "2026-12-09T14:26:11.000Z"
+  "peak48hAt": "2026-12-09T14:31:50.000Z"
 }
