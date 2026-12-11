@@ -3,16 +3,16 @@
   "appid": "2001120",
   "steamAppid": 2001120,
   "name": "Split Fiction",
-  "players": 1374,
+  "players": 1402,
   "allTimePeak": 259003,
   "peak24h": 12106,
   "peak24hAt": "2026-12-10T13:56:14.000Z",
-  "updatedAt": "2026-12-11T02:01:22.116Z",
+  "updatedAt": "2026-12-11T02:06:02.104Z",
   "img_url": "2024/12/split-fiction-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-11T02:01:22.116Z",
-    "updatedAtTs": 1796954482,
+    "updatedAt": "2026-12-11T02:06:02.104Z",
+    "updatedAtTs": 1796954762,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1796954482,
-        1374
+        1796954762,
+        1402
       ],
       "peak24h": [
         1796910974,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796781699,
-          1730
-        ],
         [
           1796781963,
           1752
@@ -2348,6 +2344,10 @@
         [
           1796954482,
           1374
+        ],
+        [
+          1796954762,
+          1402
         ]
       ],
       "hourlyPeak": [
@@ -5033,6 +5033,10 @@
         ],
         [
           1796778000,
+          1730
+        ],
+        [
+          1796781600,
           1730
         ]
       ],
