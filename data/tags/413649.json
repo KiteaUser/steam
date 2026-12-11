@@ -3,16 +3,16 @@
   "appid": "1145350",
   "steamAppid": 1145350,
   "name": "Hades II",
-  "players": 3336,
+  "players": 3271,
   "allTimePeak": 112947,
   "peak24h": 3336,
   "peak24hAt": "2026-12-11T14:56:13.000Z",
-  "updatedAt": "2026-12-11T15:01:43.073Z",
+  "updatedAt": "2026-12-11T15:06:11.455Z",
   "img_url": "2025/09/hades-2-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-11T15:01:43.073Z",
-    "updatedAtTs": 1797001303,
+    "updatedAt": "2026-12-11T15:06:11.455Z",
+    "updatedAtTs": 1797001571,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797001303,
-        3336
+        1797001571,
+        3271
       ],
       "peak24h": [
         1797000973,
         3336
       ],
       "peak48h": [
-        1796828507,
+        1796828778,
         3403
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796828507,
-          3403
-        ],
         [
           1796828778,
           3403
@@ -2348,6 +2344,10 @@
         [
           1797001303,
           3336
+        ],
+        [
+          1797001571,
+          3271
         ]
       ],
       "hourlyPeak": [
@@ -5034,6 +5034,10 @@
         [
           1796824800,
           3440
+        ],
+        [
+          1796828400,
+          3403
         ]
       ],
       "dailyPeak": [
@@ -5443,5 +5447,5 @@
     }
   },
   "peak48h": 3403,
-  "peak48hAt": "2026-12-09T15:01:47.000Z"
+  "peak48hAt": "2026-12-09T15:06:18.000Z"
 }
