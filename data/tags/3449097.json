@@ -3,16 +3,16 @@
   "appid": "3164500",
   "steamAppid": 3164500,
   "name": "Schedule I",
-  "players": 5520,
+  "players": 5640,
   "allTimePeak": 459075,
   "peak24h": 7787,
   "peak24hAt": "2026-12-10T21:01:50.000Z",
-  "updatedAt": "2026-12-11T16:05:58.729Z",
+  "updatedAt": "2026-12-11T16:11:23.917Z",
   "img_url": "2025/03/schedule-i-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-11T16:05:58.729Z",
-    "updatedAtTs": 1797005158,
+    "updatedAt": "2026-12-11T16:11:23.917Z",
+    "updatedAtTs": 1797005483,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797005158,
-        5520
+        1797005483,
+        5640
       ],
       "peak24h": [
         1796936510,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796832385,
-          5000
-        ],
         [
           1796832700,
           5099
@@ -2348,6 +2344,10 @@
         [
           1797005158,
           5520
+        ],
+        [
+          1797005483,
+          5640
         ]
       ],
       "hourlyPeak": [
@@ -5037,7 +5037,7 @@
         ],
         [
           1796832000,
-          4966
+          5000
         ]
       ],
       "dailyPeak": [
