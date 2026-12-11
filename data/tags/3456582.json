@@ -3,16 +3,16 @@
   "appid": "522210",
   "steamAppid": 522210,
   "name": "Serial Cleaner",
-  "players": 4,
+  "players": 3,
   "allTimePeak": 13958,
   "peak24h": 9,
   "peak24hAt": "2026-12-10T14:56:45.000Z",
-  "updatedAt": "2026-12-11T07:51:01.892Z",
+  "updatedAt": "2026-12-11T07:55:55.140Z",
   "img_url": "2025/04/mixcollage-06-apr-2025-10-19-am-5728.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-11T07:51:01.892Z",
-    "updatedAtTs": 1796975461,
+    "updatedAt": "2026-12-11T07:55:55.140Z",
+    "updatedAtTs": 1796975755,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1796975461,
-        4
+        1796975755,
+        3
       ],
       "peak24h": [
         1796914605,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796802691,
-          2
-        ],
         [
           1796802974,
           2
@@ -2292,6 +2288,10 @@
         [
           1796975461,
           4
+        ],
+        [
+          1796975755,
+          3
         ]
       ],
       "hourlyPeak": [
