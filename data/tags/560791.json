@@ -3,16 +3,16 @@
   "appid": "2667970",
   "steamAppid": 2667970,
   "name": "100 Asian Cats",
-  "players": 7,
+  "players": 11,
   "allTimePeak": 13382,
-  "peak24h": 8,
-  "peak24hAt": "2026-12-12T13:41:23.000Z",
-  "updatedAt": "2026-12-12T13:51:06.371Z",
+  "peak24h": 11,
+  "peak24hAt": "2026-12-12T13:56:05.000Z",
+  "updatedAt": "2026-12-12T13:56:05.939Z",
   "img_url": "2024/12/mixcollage-03-dec-2024-11-35-pm-1321.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-12T13:51:06.371Z",
-    "updatedAtTs": 1797083466,
+    "updatedAt": "2026-12-12T13:56:05.939Z",
+    "updatedAtTs": 1797083765,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797083466,
-        7
+        1797083765,
+        11
       ],
       "peak24h": [
-        1797082883,
-        8
+        1797083765,
+        11
       ],
       "peak48h": [
-        1796957777,
-        8
+        1797083765,
+        11
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796910676,
-          1
-        ],
         [
           1796910974,
           1
@@ -2136,6 +2132,10 @@
         [
           1797083466,
           7
+        ],
+        [
+          1797083765,
+          11
         ]
       ],
       "hourlyPeak": [
@@ -5258,6 +5258,6 @@
       ]
     }
   },
-  "peak48h": 8,
-  "peak48hAt": "2026-12-11T02:56:17.000Z"
+  "peak48h": 11,
+  "peak48hAt": "2026-12-12T13:56:05.000Z"
 }
