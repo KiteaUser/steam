@@ -3,16 +3,16 @@
   "appid": "294040",
   "steamAppid": 294040,
   "name": "Loot Hero DX",
-  "players": 1,
+  "players": 2,
   "allTimePeak": 14306,
-  "peak24h": 1,
-  "peak24hAt": "2026-12-11T17:06:07.000Z",
-  "updatedAt": "2026-12-12T12:11:02.810Z",
+  "peak24h": 2,
+  "peak24hAt": "2026-12-12T12:16:09.000Z",
+  "updatedAt": "2026-12-12T12:16:09.799Z",
   "img_url": "2025/04/mixcollage-04-apr-2025-12-13-pm-1617.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-12T12:11:02.810Z",
-    "updatedAtTs": 1797077462,
+    "updatedAt": "2026-12-12T12:16:09.799Z",
+    "updatedAtTs": 1797077769,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,12 +23,12 @@
     },
     "summary": {
       "current": [
-        1797077462,
-        1
+        1797077769,
+        2
       ],
       "peak24h": [
-        1797008767,
-        1
+        1797077769,
+        2
       ],
       "peak48h": [
         1796926887,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796904670,
-          1
-        ],
         [
           1796914605,
           1
@@ -416,6 +412,10 @@
         [
           1797077462,
           1
+        ],
+        [
+          1797077769,
+          2
         ]
       ],
       "hourlyPeak": [
