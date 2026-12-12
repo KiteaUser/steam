@@ -3,16 +3,16 @@
   "appid": "2916700",
   "steamAppid": 2916700,
   "name": "Attack on Titan 3",
-  "players": 5445,
+  "players": 5466,
   "allTimePeak": 8362,
   "peak24h": 7676,
   "peak24hAt": "2026-12-11T14:56:13.000Z",
-  "updatedAt": "2026-12-12T00:56:14.854Z",
+  "updatedAt": "2026-12-12T01:01:32.895Z",
   "img_url": "2026/06/attack-on-titan-3-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-12T00:56:14.854Z",
-    "updatedAtTs": 1797036974,
+    "updatedAt": "2026-12-12T01:01:32.895Z",
+    "updatedAtTs": 1797037292,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797036974,
-        5445
+        1797037292,
+        5466
       ],
       "peak24h": [
         1797000973,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796864491,
-          2779
-        ],
         [
           1796864770,
           2764
@@ -2324,9 +2320,18 @@
         [
           1797036974,
           5445
+        ],
+        [
+          1797037292,
+          5466
         ]
       ],
-      "hourlyPeak": [],
+      "hourlyPeak": [
+        [
+          1796864400,
+          2779
+        ]
+      ],
       "dailyPeak": [],
       "monthlyPeak": []
     }
