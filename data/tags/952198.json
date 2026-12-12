@@ -3,16 +3,16 @@
   "appid": "3146520",
   "steamAppid": 3146520,
   "name": "WEBFISHING",
-  "players": 200,
+  "players": 182,
   "allTimePeak": 24085,
   "peak24h": 236,
   "peak24hAt": "2026-12-12T05:06:09.000Z",
-  "updatedAt": "2026-12-12T20:41:10.714Z",
+  "updatedAt": "2026-12-12T20:46:05.058Z",
   "img_url": "2024/10/webfishing-tag-image.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-12T20:41:10.714Z",
-    "updatedAtTs": 1797108070,
+    "updatedAt": "2026-12-12T20:46:05.058Z",
+    "updatedAtTs": 1797108365,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797108070,
-        200
+        1797108365,
+        182
       ],
       "peak24h": [
         1797051969,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796935273,
-          185
-        ],
         [
           1796935573,
           188
@@ -2324,6 +2320,10 @@
         [
           1797108070,
           200
+        ],
+        [
+          1797108365,
+          182
         ]
       ],
       "hourlyPeak": [
