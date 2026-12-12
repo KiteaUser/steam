@@ -3,16 +3,16 @@
   "appid": "3768760",
   "steamAppid": 3768760,
   "name": "007 First Light",
-  "players": 6064,
+  "players": 6060,
   "allTimePeak": 71073,
   "peak24h": 6064,
   "peak24hAt": "2026-12-12T14:21:04.000Z",
-  "updatedAt": "2026-12-12T14:21:04.024Z",
+  "updatedAt": "2026-12-12T14:26:05.145Z",
   "img_url": "2025/06/007-first-light-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-12T14:21:04.024Z",
-    "updatedAtTs": 1797085264,
+    "updatedAt": "2026-12-12T14:26:05.145Z",
+    "updatedAtTs": 1797085565,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797085264,
-        6064
+        1797085565,
+        6060
       ],
       "peak24h": [
         1797085264,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796912481,
-          3181
-        ],
         [
           1796912769,
           3181
@@ -2324,6 +2320,10 @@
         [
           1797085264,
           6064
+        ],
+        [
+          1797085565,
+          6060
         ]
       ],
       "hourlyPeak": [
@@ -5013,7 +5013,7 @@
         ],
         [
           1796911200,
-          3145
+          3181
         ]
       ],
       "dailyPeak": [
