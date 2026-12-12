@@ -3,16 +3,16 @@
   "appid": "245620",
   "steamAppid": 245620,
   "name": "Tropico 5",
-  "players": 111,
+  "players": 128,
   "allTimePeak": 13483,
-  "peak24h": 121,
-  "peak24hAt": "2026-12-12T18:46:18.000Z",
-  "updatedAt": "2026-12-12T21:36:04.197Z",
+  "peak24h": 128,
+  "peak24hAt": "2026-12-12T21:41:03.000Z",
+  "updatedAt": "2026-12-12T21:41:03.336Z",
   "img_url": "2024/12/mixcollage-10-dec-2024-11-49-pm-5109.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-12T21:36:04.197Z",
-    "updatedAtTs": 1797111364,
+    "updatedAt": "2026-12-12T21:41:03.336Z",
+    "updatedAtTs": 1797111663,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797111364,
-        111
+        1797111663,
+        128
       ],
       "peak24h": [
-        1797101178,
-        121
+        1797111663,
+        128
       ],
       "peak48h": [
-        1797101178,
-        121
+        1797111663,
+        128
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796938587,
-          90
-        ],
         [
           1796938871,
           91
@@ -2312,6 +2308,10 @@
         [
           1797111364,
           111
+        ],
+        [
+          1797111663,
+          128
         ]
       ],
       "hourlyPeak": [
@@ -5898,6 +5898,6 @@
       ]
     }
   },
-  "peak48h": 121,
-  "peak48hAt": "2026-12-12T18:46:18.000Z"
+  "peak48h": 128,
+  "peak48hAt": "2026-12-12T21:41:03.000Z"
 }
