@@ -3,16 +3,16 @@
   "appid": "1273400",
   "steamAppid": 1273400,
   "name": "Construction Simulator",
-  "players": 1000,
+  "players": 1013,
   "allTimePeak": 17365,
-  "peak24h": 1000,
-  "peak24hAt": "2026-12-12T14:01:33.000Z",
-  "updatedAt": "2026-12-12T14:05:56.601Z",
+  "peak24h": 1013,
+  "peak24hAt": "2026-12-12T14:11:00.000Z",
+  "updatedAt": "2026-12-12T14:11:00.126Z",
   "img_url": "2025/02/mixcollage-08-feb-2025-09-20-am-6411.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-12T14:05:56.601Z",
-    "updatedAtTs": 1797084356,
+    "updatedAt": "2026-12-12T14:11:00.126Z",
+    "updatedAtTs": 1797084660,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797084356,
-        1000
+        1797084660,
+        1013
       ],
       "peak24h": [
-        1797084093,
-        1000
+        1797084660,
+        1013
       ],
       "peak48h": [
-        1797084093,
-        1000
+        1797084660,
+        1013
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796911559,
-          786
-        ],
         [
           1796911876,
           786
@@ -2328,6 +2324,10 @@
         [
           1797084356,
           1000
+        ],
+        [
+          1797084660,
+          1013
         ]
       ],
       "hourlyPeak": [
@@ -5510,6 +5510,6 @@
       ]
     }
   },
-  "peak48h": 1000,
-  "peak48hAt": "2026-12-12T14:01:33.000Z"
+  "peak48h": 1013,
+  "peak48hAt": "2026-12-12T14:11:00.000Z"
 }
