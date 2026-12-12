@@ -3,16 +3,16 @@
   "appid": "1332010",
   "steamAppid": 1332010,
   "name": "Stray",
-  "players": 595,
+  "players": 600,
   "allTimePeak": 62963,
   "peak24h": 631,
   "peak24hAt": "2026-12-11T19:06:03.000Z",
-  "updatedAt": "2026-12-12T13:16:14.942Z",
+  "updatedAt": "2026-12-12T13:21:10.303Z",
   "img_url": "2022/09/stray-game.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-12T13:16:14.942Z",
-    "updatedAtTs": 1797081374,
+    "updatedAt": "2026-12-12T13:21:10.303Z",
+    "updatedAtTs": 1797081670,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797081374,
-        595
+        1797081670,
+        600
       ],
       "peak24h": [
         1797015963,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796908578,
-          355
-        ],
         [
           1796908872,
           373
@@ -2328,6 +2324,10 @@
         [
           1797081374,
           595
+        ],
+        [
+          1797081670,
+          600
         ]
       ],
       "hourlyPeak": [
