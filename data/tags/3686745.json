@@ -3,16 +3,16 @@
   "appid": "3722330",
   "steamAppid": 3722330,
   "name": "Shift At Midnight",
-  "players": 2630,
+  "players": 2562,
   "allTimePeak": 37590,
   "peak24h": 2630,
   "peak24hAt": "2026-12-12T13:31:12.000Z",
-  "updatedAt": "2026-12-12T13:31:12.272Z",
+  "updatedAt": "2026-12-12T13:36:00.487Z",
   "img_url": "2026/04/shift-at-midnight-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-12T13:31:12.272Z",
-    "updatedAtTs": 1797082272,
+    "updatedAt": "2026-12-12T13:36:00.487Z",
+    "updatedAtTs": 1797082560,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797082272,
-        2630
+        1797082560,
+        2562
       ],
       "peak24h": [
         1797082272,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796909475,
-          1598
-        ],
         [
           1796909769,
           1598
@@ -2328,6 +2324,10 @@
         [
           1797082272,
           2630
+        ],
+        [
+          1797082560,
+          2562
         ]
       ],
       "hourlyPeak": [
