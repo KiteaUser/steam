@@ -3,16 +3,16 @@
   "appid": "304050",
   "steamAppid": 304050,
   "name": "Trove",
-  "players": 493,
+  "players": 502,
   "allTimePeak": 58949,
-  "peak24h": 500,
-  "peak24hAt": "2026-12-12T13:56:05.000Z",
-  "updatedAt": "2026-12-12T14:16:16.082Z",
+  "peak24h": 502,
+  "peak24hAt": "2026-12-12T14:21:04.000Z",
+  "updatedAt": "2026-12-12T14:21:04.024Z",
   "img_url": "2024/11/mixcollage-26-nov-2024-12-13-pm-7444.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-12T14:16:16.082Z",
-    "updatedAtTs": 1797084976,
+    "updatedAt": "2026-12-12T14:21:04.024Z",
+    "updatedAtTs": 1797085264,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797084976,
-        493
+        1797085264,
+        502
       ],
       "peak24h": [
-        1797083765,
-        500
+        1797085264,
+        502
       ],
       "peak48h": [
-        1797083765,
-        500
+        1797085264,
+        502
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796912180,
-          398
-        ],
         [
           1796912481,
           404
@@ -2324,6 +2320,10 @@
         [
           1797084976,
           493
+        ],
+        [
+          1797085264,
+          502
         ]
       ],
       "hourlyPeak": [
@@ -5854,6 +5854,6 @@
       ]
     }
   },
-  "peak48h": 500,
-  "peak48hAt": "2026-12-12T13:56:05.000Z"
+  "peak48h": 502,
+  "peak48hAt": "2026-12-12T14:21:04.000Z"
 }
