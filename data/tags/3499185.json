@@ -3,16 +3,16 @@
   "appid": "2353060",
   "steamAppid": 2353060,
   "name": "Invincible VS",
-  "players": 60,
+  "players": 59,
   "allTimePeak": 5339,
   "peak24h": 108,
   "peak24hAt": "2026-12-12T02:26:06.000Z",
-  "updatedAt": "2026-12-12T23:40:55.758Z",
+  "updatedAt": "2026-12-12T23:46:11.152Z",
   "img_url": "2025/06/invincible-vs-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-12T23:40:55.758Z",
-    "updatedAtTs": 1797118855,
+    "updatedAt": "2026-12-12T23:46:11.152Z",
+    "updatedAtTs": 1797119171,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797118855,
-        60
+        1797119171,
+        59
       ],
       "peak24h": [
         1797042366,
         108
       ],
       "peak48h": [
-        1796946071,
+        1796946662,
         114
       ],
       "allTimePeak": [
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796946071,
-          114
-        ],
-        [
-          1796946369,
-          114
-        ],
         [
           1796946662,
           114
@@ -2324,6 +2316,10 @@
         [
           1797118855,
           60
+        ],
+        [
+          1797119171,
+          59
         ]
       ],
       "hourlyPeak": [
@@ -5013,7 +5009,7 @@
         ],
         [
           1796943600,
-          113
+          114
         ]
       ],
       "dailyPeak": [
@@ -5331,5 +5327,5 @@
     }
   },
   "peak48h": 114,
-  "peak48hAt": "2026-12-10T23:41:11.000Z"
+  "peak48hAt": "2026-12-10T23:51:02.000Z"
 }
