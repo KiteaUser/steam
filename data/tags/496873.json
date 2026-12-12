@@ -3,16 +3,16 @@
   "appid": "2218750",
   "steamAppid": 2218750,
   "name": "Halls of Torment",
-  "players": 278,
+  "players": 284,
   "allTimePeak": 26061,
   "peak24h": 358,
   "peak24hAt": "2026-12-12T21:11:05.000Z",
-  "updatedAt": "2026-12-12T23:06:03.215Z",
+  "updatedAt": "2026-12-12T23:11:07.965Z",
   "img_url": "2024/11/mixcollage-27-nov-2024-12-47-am-5606.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-12T23:06:03.215Z",
-    "updatedAtTs": 1797116763,
+    "updatedAt": "2026-12-12T23:11:07.965Z",
+    "updatedAtTs": 1797117067,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797116763,
-        278
+        1797117067,
+        284
       ],
       "peak24h": [
         1797109865,
         358
       ],
       "peak48h": [
-        1796943966,
-        365
+        1797109865,
+        358
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796943966,
-          365
-        ],
         [
           1796944276,
           354
@@ -2324,6 +2320,10 @@
         [
           1797116763,
           278
+        ],
+        [
+          1797117067,
+          284
         ]
       ],
       "hourlyPeak": [
@@ -5474,6 +5474,6 @@
       ]
     }
   },
-  "peak48h": 365,
-  "peak48hAt": "2026-12-10T23:06:06.000Z"
+  "peak48h": 358,
+  "peak48hAt": "2026-12-12T21:11:05.000Z"
 }
