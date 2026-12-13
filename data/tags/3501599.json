@@ -3,16 +3,16 @@
   "appid": "295110",
   "steamAppid": 295110,
   "name": "Just Survive",
-  "players": 14,
+  "players": 13,
   "allTimePeak": 40335,
   "peak24h": 31,
   "peak24hAt": "2026-12-12T22:51:15.000Z",
-  "updatedAt": "2026-12-13T22:21:14.225Z",
+  "updatedAt": "2026-12-13T22:25:59.380Z",
   "img_url": "2025/06/just-survive.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-13T22:21:14.225Z",
-    "updatedAtTs": 1797200474,
+    "updatedAt": "2026-12-13T22:25:59.380Z",
+    "updatedAtTs": 1797200759,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797200474,
-        14
+        1797200759,
+        13
       ],
       "peak24h": [
         1797115875,
         31
       ],
       "peak48h": [
-        1797027680,
+        1797028558,
         32
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797027680,
-          32
-        ],
         [
           1797027975,
           31
@@ -2340,6 +2336,10 @@
         [
           1797200474,
           14
+        ],
+        [
+          1797200759,
+          13
         ]
       ],
       "hourlyPeak": [
@@ -5029,7 +5029,7 @@
         ],
         [
           1797026400,
-          30
+          32
         ]
       ],
       "dailyPeak": [
@@ -5895,5 +5895,5 @@
     }
   },
   "peak48h": 32,
-  "peak48hAt": "2026-12-11T22:21:20.000Z"
+  "peak48hAt": "2026-12-11T22:35:58.000Z"
 }
