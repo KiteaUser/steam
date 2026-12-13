@@ -3,16 +3,16 @@
   "appid": "224600",
   "steamAppid": 224600,
   "name": "Defiance",
-  "players": 2,
+  "players": 1,
   "allTimePeak": 12690,
   "peak24h": 3,
   "peak24hAt": "2026-12-13T16:41:06.000Z",
-  "updatedAt": "2026-12-13T22:06:04.629Z",
+  "updatedAt": "2026-12-13T22:11:15.469Z",
   "img_url": "sharedimages/2024/08/defiance-cover.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-13T22:06:04.629Z",
-    "updatedAtTs": 1797199564,
+    "updatedAt": "2026-12-13T22:11:15.469Z",
+    "updatedAtTs": 1797199875,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797199564,
-        2
+        1797199875,
+        1
       ],
       "peak24h": [
         1797180066,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797026773,
-          1
-        ],
         [
           1797027379,
           1
@@ -1880,6 +1876,10 @@
         [
           1797199564,
           2
+        ],
+        [
+          1797199875,
+          1
         ]
       ],
       "hourlyPeak": [
@@ -3605,6 +3605,10 @@
         ],
         [
           1797022800,
+          1
+        ],
+        [
+          1797026400,
           1
         ]
       ],
