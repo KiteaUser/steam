@@ -5,14 +5,14 @@
   "name": "Splitgate",
   "players": 18,
   "allTimePeak": 67724,
-  "peak24h": 48,
-  "peak24hAt": "2026-12-12T23:51:11.000Z",
-  "updatedAt": "2026-12-13T23:51:06.271Z",
+  "peak24h": 47,
+  "peak24hAt": "2026-12-13T00:01:30.000Z",
+  "updatedAt": "2026-12-13T23:56:00.070Z",
   "img_url": "2024/12/mixcollage-09-dec-2024-11-08-am-7611.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-13T23:51:06.271Z",
-    "updatedAtTs": 1797205866,
+    "updatedAt": "2026-12-13T23:56:00.070Z",
+    "updatedAtTs": 1797206160,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,12 +23,12 @@
     },
     "summary": {
       "current": [
-        1797205866,
+        1797206160,
         18
       ],
       "peak24h": [
-        1797119471,
-        48
+        1797120090,
+        47
       ],
       "peak48h": [
         1797108365,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797033075,
-          14
-        ],
         [
           1797033362,
           15
@@ -2331,6 +2327,10 @@
         ],
         [
           1797205866,
+          18
+        ],
+        [
+          1797206160,
           18
         ]
       ],
