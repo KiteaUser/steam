@@ -3,16 +3,16 @@
   "appid": "285800",
   "steamAppid": 285800,
   "name": "Braveland",
-  "players": 5,
+  "players": 8,
   "allTimePeak": 218169,
-  "peak24h": 7,
-  "peak24hAt": "2026-12-13T08:01:21.000Z",
-  "updatedAt": "2026-12-13T08:35:59.175Z",
+  "peak24h": 8,
+  "peak24hAt": "2026-12-13T08:41:03.000Z",
+  "updatedAt": "2026-12-13T08:41:03.784Z",
   "img_url": "2024/12/mixcollage-29-dec-2024-11-10-am-2749.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-13T08:35:59.175Z",
-    "updatedAtTs": 1797150959,
+    "updatedAt": "2026-12-13T08:41:03.784Z",
+    "updatedAtTs": 1797151263,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797150959,
-        5
+        1797151263,
+        8
       ],
       "peak24h": [
-        1797148881,
-        7
+        1797151263,
+        8
       ],
       "peak48h": [
-        1797148881,
-        7
+        1797151263,
+        8
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796978165,
-          3
-        ],
         [
           1796978471,
           3
@@ -2240,6 +2236,10 @@
         [
           1797150959,
           5
+        ],
+        [
+          1797151263,
+          8
         ]
       ],
       "hourlyPeak": [
@@ -5782,6 +5782,6 @@
       ]
     }
   },
-  "peak48h": 7,
-  "peak48hAt": "2026-12-13T08:01:21.000Z"
+  "peak48h": 8,
+  "peak48hAt": "2026-12-13T08:41:03.000Z"
 }
