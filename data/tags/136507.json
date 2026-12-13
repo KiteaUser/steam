@@ -3,16 +3,16 @@
   "appid": "203160",
   "steamAppid": 203160,
   "name": "Tomb Raider",
-  "players": 1418,
+  "players": 1380,
   "allTimePeak": 89538,
   "peak24h": 1655,
   "peak24hAt": "2026-12-12T14:35:57.000Z",
-  "updatedAt": "2026-12-13T12:01:25.172Z",
+  "updatedAt": "2026-12-13T12:05:57.165Z",
   "img_url": "2025/01/tomb-raider.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-13T12:01:25.172Z",
-    "updatedAtTs": 1797163285,
+    "updatedAt": "2026-12-13T12:05:57.165Z",
+    "updatedAtTs": 1797163557,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797163285,
-        1418
+        1797163557,
+        1380
       ],
       "peak24h": [
         1797086157,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1796990492,
-          982
-        ],
         [
           1796990778,
           982
@@ -2328,6 +2324,10 @@
         [
           1797163285,
           1418
+        ],
+        [
+          1797163557,
+          1380
         ]
       ],
       "hourlyPeak": [
@@ -5014,6 +5014,10 @@
         [
           1796986800,
           1001
+        ],
+        [
+          1796990400,
+          982
         ]
       ],
       "dailyPeak": [
