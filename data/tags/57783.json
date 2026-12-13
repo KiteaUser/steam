@@ -7,12 +7,12 @@
   "allTimePeak": 5122,
   "peak24h": 708,
   "peak24hAt": "2026-12-12T22:31:11.000Z",
-  "updatedAt": "2026-12-13T17:21:11.026Z",
+  "updatedAt": "2026-12-13T17:26:00.683Z",
   "img_url": "2025/02/worms-w-m-d.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-13T17:21:11.026Z",
-    "updatedAtTs": 1797182471,
+    "updatedAt": "2026-12-13T17:26:00.683Z",
+    "updatedAtTs": 1797182760,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,7 +23,7 @@
     },
     "summary": {
       "current": [
-        1797182471,
+        1797182760,
         498
       ],
       "peak24h": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797009680,
-          256
-        ],
         [
           1797009970,
           256
@@ -2315,6 +2311,10 @@
         ],
         [
           1797182471,
+          498
+        ],
+        [
+          1797182760,
           498
         ]
       ],
