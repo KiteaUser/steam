@@ -3,16 +3,16 @@
   "appid": "1818450",
   "steamAppid": 1818450,
   "name": "STALCRAFT: X",
-  "players": 36043,
+  "players": 35273,
   "allTimePeak": 42425,
   "peak24h": 36096,
   "peak24hAt": "2026-12-13T18:06:14.000Z",
-  "updatedAt": "2026-12-14T18:02:03.679Z",
+  "updatedAt": "2026-12-14T18:06:14.519Z",
   "img_url": "2024/11/mixcollage-23-nov-2024-09-34-am-858.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-14T18:02:03.679Z",
-    "updatedAtTs": 1797271323,
+    "updatedAt": "2026-12-14T18:06:14.519Z",
+    "updatedAtTs": 1797271574,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797271323,
-        36043
+        1797271574,
+        35273
       ],
       "peak24h": [
         1797185174,
         36096
       ],
       "peak48h": [
-        1797098763,
-        39170
+        1797168077,
+        39079
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797098763,
-          39170
-        ],
         [
           1797099062,
           38292
@@ -2344,6 +2340,10 @@
         [
           1797271323,
           36043
+        ],
+        [
+          1797271574,
+          35273
         ]
       ],
       "hourlyPeak": [
@@ -5522,6 +5522,6 @@
       ]
     }
   },
-  "peak48h": 39170,
-  "peak48hAt": "2026-12-12T18:06:03.000Z"
+  "peak48h": 39079,
+  "peak48hAt": "2026-12-13T13:21:17.000Z"
 }
