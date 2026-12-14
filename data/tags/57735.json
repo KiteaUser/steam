@@ -3,16 +3,16 @@
   "appid": "391720",
   "steamAppid": 391720,
   "name": "Layers of Fear 2016",
-  "players": 31,
+  "players": 30,
   "allTimePeak": 145384,
   "peak24h": 50,
   "peak24hAt": "2026-12-14T13:41:28.000Z",
-  "updatedAt": "2026-12-14T15:56:22.466Z",
+  "updatedAt": "2026-12-14T16:01:44.420Z",
   "img_url": "2022/10/LayersOfFearTagPage.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-14T15:56:22.466Z",
-    "updatedAtTs": 1797263782,
+    "updatedAt": "2026-12-14T16:01:44.420Z",
+    "updatedAtTs": 1797264104,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797263782,
-        31
+        1797264104,
+        30
       ],
       "peak24h": [
         1797255688,
         50
       ],
       "peak48h": [
-        1797091297,
-        77
+        1797168077,
+        74
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797091297,
-          77
-        ],
         [
           1797091570,
           69
@@ -2344,13 +2340,13 @@
         [
           1797263782,
           31
+        ],
+        [
+          1797264104,
+          30
         ]
       ],
       "hourlyPeak": [
-        [
-          1794672000,
-          48
-        ],
         [
           1794675600,
           31
@@ -5034,6 +5030,10 @@
         [
           1797087600,
           87
+        ],
+        [
+          1797091200,
+          77
         ]
       ],
       "dailyPeak": [
@@ -5874,6 +5874,6 @@
       ]
     }
   },
-  "peak48h": 77,
-  "peak48hAt": "2026-12-12T16:01:37.000Z"
+  "peak48h": 74,
+  "peak48hAt": "2026-12-13T13:21:17.000Z"
 }
