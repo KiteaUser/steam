@@ -3,16 +3,16 @@
   "appid": "824550",
   "steamAppid": 824550,
   "name": "SD GUNDAM BATTLE ALLIANCE",
-  "players": 29,
+  "players": 30,
   "allTimePeak": 21909,
   "peak24h": 49,
   "peak24hAt": "2026-12-13T14:41:14.000Z",
-  "updatedAt": "2026-12-14T06:26:08.961Z",
+  "updatedAt": "2026-12-14T06:31:23.712Z",
   "img_url": "2025/03/mixcollage-05-mar-2025-08-26-am-3885.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-14T06:26:08.961Z",
-    "updatedAtTs": 1797229568,
+    "updatedAt": "2026-12-14T06:31:23.712Z",
+    "updatedAtTs": 1797229883,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797229568,
-        29
+        1797229883,
+        30
       ],
       "peak24h": [
         1797172874,
         49
       ],
       "peak48h": [
-        1797057079,
+        1797057354,
         49
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797057079,
-          49
-        ],
         [
           1797057354,
           49
@@ -2344,6 +2340,10 @@
         [
           1797229568,
           29
+        ],
+        [
+          1797229883,
+          30
         ]
       ],
       "hourlyPeak": [
@@ -5033,7 +5033,7 @@
         ],
         [
           1797055200,
-          40
+          49
         ]
       ],
       "dailyPeak": [
@@ -5539,5 +5539,5 @@
     }
   },
   "peak48h": 49,
-  "peak48hAt": "2026-12-12T06:31:19.000Z"
+  "peak48hAt": "2026-12-12T06:35:54.000Z"
 }
