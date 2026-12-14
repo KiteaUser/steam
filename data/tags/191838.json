@@ -3,16 +3,16 @@
   "appid": "704270",
   "steamAppid": 704270,
   "name": "Generation Zero",
-  "players": 427,
+  "players": 426,
   "allTimePeak": 11416,
-  "peak24h": 555,
-  "peak24hAt": "2026-12-13T20:51:10.000Z",
-  "updatedAt": "2026-12-14T20:46:20.576Z",
+  "peak24h": 529,
+  "peak24hAt": "2026-12-13T21:11:13.000Z",
+  "updatedAt": "2026-12-14T20:51:15.927Z",
   "img_url": "2024/12/mixcollage-10-dec-2024-07-36-pm-8136.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-14T20:46:20.576Z",
-    "updatedAtTs": 1797281180,
+    "updatedAt": "2026-12-14T20:51:15.927Z",
+    "updatedAtTs": 1797281475,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797281180,
-        427
+        1797281475,
+        426
       ],
       "peak24h": [
-        1797195070,
-        555
+        1797196273,
+        529
       ],
       "peak48h": [
-        1797108666,
-        590
+        1797108963,
+        588
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797108666,
-          590
-        ],
         [
           1797108963,
           588
@@ -2344,6 +2340,10 @@
         [
           1797281180,
           427
+        ],
+        [
+          1797281475,
+          426
         ]
       ],
       "hourlyPeak": [
@@ -5033,7 +5033,7 @@
         ],
         [
           1797105600,
-          588
+          590
         ]
       ],
       "dailyPeak": [
@@ -5702,6 +5702,6 @@
       ]
     }
   },
-  "peak48h": 590,
-  "peak48hAt": "2026-12-12T20:51:06.000Z"
+  "peak48h": 588,
+  "peak48hAt": "2026-12-12T20:56:03.000Z"
 }
