@@ -3,16 +3,16 @@
   "appid": "2381590",
   "steamAppid": 2381590,
   "name": "Only Up",
-  "players": 5,
+  "players": 4,
   "allTimePeak": 11239,
   "peak24h": 17,
   "peak24hAt": "2026-12-13T13:25:58.000Z",
-  "updatedAt": "2026-12-14T10:06:09.097Z",
+  "updatedAt": "2026-12-14T10:11:13.159Z",
   "img_url": "2025/01/mixcollage-19-jan-2025-12-09-pm-2429.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-14T10:06:09.097Z",
-    "updatedAtTs": 1797242769,
+    "updatedAt": "2026-12-14T10:11:13.159Z",
+    "updatedAtTs": 1797243073,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797242769,
-        5
+        1797243073,
+        4
       ],
       "peak24h": [
         1797168358,
         17
       ],
       "peak48h": [
-        1797070259,
+        1797070574,
         18
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797070259,
-          18
-        ],
         [
           1797070574,
           18
@@ -2344,6 +2340,10 @@
         [
           1797242769,
           5
+        ],
+        [
+          1797243073,
+          4
         ]
       ],
       "hourlyPeak": [
@@ -5503,5 +5503,5 @@
     }
   },
   "peak48h": 18,
-  "peak48hAt": "2026-12-12T10:10:59.000Z"
+  "peak48hAt": "2026-12-12T10:16:14.000Z"
 }
