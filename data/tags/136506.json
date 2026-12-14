@@ -3,16 +3,16 @@
   "appid": "1097840",
   "steamAppid": 1097840,
   "name": "Gears 5",
-  "players": 180,
+  "players": 174,
   "allTimePeak": 10196,
   "peak24h": 286,
   "peak24hAt": "2026-12-14T02:06:06.000Z",
-  "updatedAt": "2026-12-14T21:06:15.430Z",
+  "updatedAt": "2026-12-14T21:11:10.621Z",
   "img_url": "2024/12/mixcollage-11-dec-2024-08-30-am-5883.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-14T21:06:15.430Z",
-    "updatedAtTs": 1797282375,
+    "updatedAt": "2026-12-14T21:11:10.621Z",
+    "updatedAtTs": 1797282670,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797282375,
-        180
+        1797282670,
+        174
       ],
       "peak24h": [
         1797213966,
         286
       ],
       "peak48h": [
-        1797109865,
-        315
+        1797132689,
+        307
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797109865,
-          315
-        ],
         [
           1797110168,
           302
@@ -2344,6 +2340,10 @@
         [
           1797282375,
           180
+        ],
+        [
+          1797282670,
+          174
         ]
       ],
       "hourlyPeak": [
@@ -5678,6 +5678,6 @@
       ]
     }
   },
-  "peak48h": 315,
-  "peak48hAt": "2026-12-12T21:11:05.000Z"
+  "peak48h": 307,
+  "peak48hAt": "2026-12-13T03:31:29.000Z"
 }

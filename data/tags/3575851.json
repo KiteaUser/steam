@@ -3,16 +3,16 @@
   "appid": "1421250",
   "steamAppid": 1421250,
   "name": "Tiny Bunny",
-  "players": 125,
+  "players": 118,
   "allTimePeak": 25465,
   "peak24h": 182,
   "peak24hAt": "2026-12-14T19:06:15.000Z",
-  "updatedAt": "2026-12-14T21:06:15.430Z",
+  "updatedAt": "2026-12-14T21:11:10.621Z",
   "img_url": "2025/12/tiny-bunny-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-14T21:06:15.430Z",
-    "updatedAtTs": 1797282375,
+    "updatedAt": "2026-12-14T21:11:10.621Z",
+    "updatedAtTs": 1797282670,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797282375,
-        125
+        1797282670,
+        118
       ],
       "peak24h": [
         1797275175,
         182
       ],
       "peak48h": [
-        1797109865,
-        204
+        1797176769,
+        197
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797109865,
-          204
-        ],
         [
           1797110168,
           191
@@ -2344,6 +2340,10 @@
         [
           1797282375,
           125
+        ],
+        [
+          1797282670,
+          118
         ]
       ],
       "hourlyPeak": [
@@ -5033,7 +5033,7 @@
         ],
         [
           1797109200,
-          196
+          204
         ]
       ],
       "dailyPeak": [
@@ -5602,6 +5602,6 @@
       ]
     }
   },
-  "peak48h": 204,
-  "peak48hAt": "2026-12-12T21:11:05.000Z"
+  "peak48h": 197,
+  "peak48hAt": "2026-12-13T15:46:09.000Z"
 }
