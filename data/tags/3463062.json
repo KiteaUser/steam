@@ -3,16 +3,16 @@
   "appid": "3065800",
   "steamAppid": 3065800,
   "name": "Marathon",
-  "players": 11721,
+  "players": 11579,
   "allTimePeak": 88337,
   "peak24h": 28560,
   "peak24hAt": "2026-12-13T21:41:12.000Z",
-  "updatedAt": "2026-12-14T13:31:31.854Z",
+  "updatedAt": "2026-12-14T13:36:00.169Z",
   "img_url": "2026/01/marathon-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-14T13:31:31.854Z",
-    "updatedAtTs": 1797255091,
+    "updatedAt": "2026-12-14T13:36:00.169Z",
+    "updatedAtTs": 1797255360,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797255091,
-        11721
+        1797255360,
+        11579
       ],
       "peak24h": [
         1797198072,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797082560,
-          17254
-        ],
         [
           1797082883,
           17527
@@ -2344,6 +2340,10 @@
         [
           1797255091,
           11721
+        ],
+        [
+          1797255360,
+          11579
         ]
       ],
       "hourlyPeak": [
@@ -5033,7 +5033,7 @@
         ],
         [
           1797080400,
-          17023
+          17254
         ]
       ],
       "dailyPeak": [
