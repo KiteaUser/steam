@@ -3,16 +3,16 @@
   "appid": "3722330",
   "steamAppid": 3722330,
   "name": "Shift At Midnight",
-  "players": 832,
+  "players": 776,
   "allTimePeak": 37590,
   "peak24h": 1721,
   "peak24hAt": "2026-12-14T14:06:03.000Z",
-  "updatedAt": "2026-12-14T16:41:14.647Z",
+  "updatedAt": "2026-12-14T16:46:14.758Z",
   "img_url": "2026/04/shift-at-midnight-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-14T16:41:14.647Z",
-    "updatedAtTs": 1797266474,
+    "updatedAt": "2026-12-14T16:46:14.758Z",
+    "updatedAtTs": 1797266774,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797266474,
-        832
+        1797266774,
+        776
       ],
       "peak24h": [
         1797257163,
         1721
       ],
       "peak48h": [
-        1797093676,
-        2103
+        1797170765,
+        2070
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797093676,
-          2103
-        ],
-        [
-          1797093964,
-          2056
-        ],
         [
           1797094272,
           2030
@@ -2348,6 +2340,10 @@
         [
           1797266474,
           832
+        ],
+        [
+          1797266774,
+          776
         ]
       ],
       "hourlyPeak": [
@@ -5350,6 +5346,6 @@
       ]
     }
   },
-  "peak48h": 2103,
-  "peak48hAt": "2026-12-12T16:41:16.000Z"
+  "peak48h": 2070,
+  "peak48hAt": "2026-12-13T14:06:05.000Z"
 }
