@@ -3,16 +3,16 @@
   "appid": "2305790",
   "steamAppid": 2305790,
   "name": "1v1LOL",
-  "players": 5,
+  "players": 6,
   "allTimePeak": 11042,
   "peak24h": 11,
   "peak24hAt": "2026-12-13T19:51:12.000Z",
-  "updatedAt": "2026-12-14T03:56:05.825Z",
+  "updatedAt": "2026-12-14T04:01:39.518Z",
   "img_url": "2025/10/1v1-lol-custom-art-tag-page.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-14T03:56:05.825Z",
-    "updatedAtTs": 1797220565,
+    "updatedAt": "2026-12-14T04:01:39.518Z",
+    "updatedAtTs": 1797220899,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797220565,
-        5
+        1797220899,
+        6
       ],
       "peak24h": [
         1797191472,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797047768,
-          3
-        ],
-        [
-          1797048087,
-          3
-        ],
         [
           1797048355,
           3
@@ -2348,13 +2340,13 @@
         [
           1797220565,
           5
+        ],
+        [
+          1797220899,
+          6
         ]
       ],
       "hourlyPeak": [
-        [
-          1794628800,
-          3
-        ],
         [
           1794632400,
           4
@@ -5038,6 +5030,10 @@
         [
           1797044400,
           4
+        ],
+        [
+          1797048000,
+          3
         ]
       ],
       "dailyPeak": [
