@@ -3,16 +3,16 @@
   "appid": "2904000",
   "steamAppid": 2904000,
   "name": "The Spell Brigade",
-  "players": 3673,
+  "players": 3608,
   "allTimePeak": 14514,
-  "peak24h": 4740,
-  "peak24hAt": "2026-12-13T15:31:32.000Z",
-  "updatedAt": "2026-12-14T15:31:28.330Z",
+  "peak24h": 4544,
+  "peak24hAt": "2026-12-13T15:41:19.000Z",
+  "updatedAt": "2026-12-14T15:36:20.402Z",
   "img_url": "2025/01/the-spell-brigade-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-14T15:31:28.330Z",
-    "updatedAtTs": 1797262288,
+    "updatedAt": "2026-12-14T15:36:20.402Z",
+    "updatedAtTs": 1797262580,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797262288,
-        3673
+        1797262580,
+        3608
       ],
       "peak24h": [
-        1797175892,
-        4740
+        1797176479,
+        4544
       ],
       "peak48h": [
-        1797089763,
+        1797090066,
         5693
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797089763,
-          5693
-        ],
         [
           1797090066,
           5693
@@ -2344,6 +2340,10 @@
         [
           1797262288,
           3673
+        ],
+        [
+          1797262580,
+          3608
         ]
       ],
       "hourlyPeak": [
@@ -5439,5 +5439,5 @@
     }
   },
   "peak48h": 5693,
-  "peak48hAt": "2026-12-12T15:36:03.000Z"
+  "peak48hAt": "2026-12-12T15:41:06.000Z"
 }
