@@ -3,16 +3,16 @@
   "appid": "1307550",
   "steamAppid": 1307550,
   "name": "Craftopia",
-  "players": 65,
+  "players": 66,
   "allTimePeak": 27246,
   "peak24h": 98,
   "peak24hAt": "2026-12-13T18:35:51.000Z",
-  "updatedAt": "2026-12-14T18:06:14.519Z",
+  "updatedAt": "2026-12-14T18:11:09.639Z",
   "img_url": "2025/03/craftopia-cover.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-14T18:06:14.519Z",
-    "updatedAtTs": 1797271574,
+    "updatedAt": "2026-12-14T18:11:09.639Z",
+    "updatedAtTs": 1797271869,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797271574,
-        65
+        1797271869,
+        66
       ],
       "peak24h": [
         1797186951,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797099062,
-          75
-        ],
         [
           1797099372,
           67
@@ -2344,6 +2340,10 @@
         [
           1797271574,
           65
+        ],
+        [
+          1797271869,
+          66
         ]
       ],
       "hourlyPeak": [
