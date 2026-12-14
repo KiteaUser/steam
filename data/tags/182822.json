@@ -3,16 +3,16 @@
   "appid": "242760",
   "steamAppid": 242760,
   "name": "The Forest",
-  "players": 3097,
+  "players": 3098,
   "allTimePeak": 109397,
-  "peak24h": 3924,
-  "peak24hAt": "2026-12-13T21:31:17.000Z",
-  "updatedAt": "2026-12-14T21:26:11.315Z",
+  "peak24h": 3839,
+  "peak24hAt": "2026-12-13T21:35:59.000Z",
+  "updatedAt": "2026-12-14T21:31:21.610Z",
   "img_url": "2024/12/mixcollage-25-dec-2024-02-27-pm-111.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-14T21:26:11.315Z",
-    "updatedAtTs": 1797283571,
+    "updatedAt": "2026-12-14T21:31:21.610Z",
+    "updatedAtTs": 1797283881,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797283571,
-        3097
+        1797283881,
+        3098
       ],
       "peak24h": [
-        1797197477,
-        3924
+        1797197759,
+        3839
       ],
       "peak48h": [
-        1797111075,
-        4838
+        1797172274,
+        4801
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797111075,
-          4838
-        ],
         [
           1797111364,
           4795
@@ -2344,6 +2340,10 @@
         [
           1797283571,
           3097
+        ],
+        [
+          1797283881,
+          3098
         ]
       ],
       "hourlyPeak": [
@@ -5934,6 +5934,6 @@
       ]
     }
   },
-  "peak48h": 4838,
-  "peak48hAt": "2026-12-12T21:31:15.000Z"
+  "peak48h": 4801,
+  "peak48hAt": "2026-12-13T14:31:14.000Z"
 }

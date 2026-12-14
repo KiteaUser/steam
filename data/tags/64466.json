@@ -3,16 +3,16 @@
   "appid": "1928980",
   "steamAppid": 1928980,
   "name": "Nightingale",
-  "players": 63,
+  "players": 62,
   "allTimePeak": 47569,
   "peak24h": 100,
   "peak24hAt": "2026-12-13T21:35:59.000Z",
-  "updatedAt": "2026-12-14T21:26:11.315Z",
+  "updatedAt": "2026-12-14T21:31:21.610Z",
   "img_url": "2024/12/mixcollage-04-dec-2024-08-43-am-475.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-14T21:26:11.315Z",
-    "updatedAtTs": 1797283571,
+    "updatedAt": "2026-12-14T21:31:21.610Z",
+    "updatedAtTs": 1797283881,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797283571,
-        63
+        1797283881,
+        62
       ],
       "peak24h": [
         1797197759,
         100
       ],
       "peak48h": [
-        1797111075,
-        118
+        1797111663,
+        117
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797111075,
-          118
-        ],
         [
           1797111364,
           116
@@ -2344,6 +2340,10 @@
         [
           1797283571,
           63
+        ],
+        [
+          1797283881,
+          62
         ]
       ],
       "hourlyPeak": [
@@ -5033,7 +5033,7 @@
         ],
         [
           1797109200,
-          115
+          118
         ]
       ],
       "dailyPeak": [
@@ -5466,6 +5466,6 @@
       ]
     }
   },
-  "peak48h": 118,
-  "peak48hAt": "2026-12-12T21:31:15.000Z"
+  "peak48h": 117,
+  "peak48hAt": "2026-12-12T21:41:03.000Z"
 }
