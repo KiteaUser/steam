@@ -7,12 +7,12 @@
   "allTimePeak": 11866,
   "peak24h": 366,
   "peak24hAt": "2026-12-13T14:31:14.000Z",
-  "updatedAt": "2026-12-14T03:35:59.240Z",
+  "updatedAt": "2026-12-14T03:41:13.960Z",
   "img_url": "sharedimages/2024/07/norland-cover.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-14T03:35:59.240Z",
-    "updatedAtTs": 1797219359,
+    "updatedAt": "2026-12-14T03:41:13.960Z",
+    "updatedAtTs": 1797219673,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,7 +23,7 @@
     },
     "summary": {
       "current": [
-        1797219359,
+        1797219673,
         130
       ],
       "peak24h": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797046560,
-          182
-        ],
         [
           1797046875,
           176
@@ -2347,6 +2343,10 @@
         ],
         [
           1797219359,
+          130
+        ],
+        [
+          1797219673,
           130
         ]
       ],
