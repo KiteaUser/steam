@@ -3,16 +3,16 @@
   "appid": "730",
   "steamAppid": 730,
   "name": "Counter-Strike 2",
-  "players": 1071366,
+  "players": 1058335,
   "allTimePeak": 1862531,
   "peak24h": 1150279,
   "peak24hAt": "2026-12-15T14:26:09.000Z",
-  "updatedAt": "2026-12-15T15:26:02.835Z",
+  "updatedAt": "2026-12-15T15:31:23.109Z",
   "img_url": "2024/12/mixcollage-12-dec-2024-05-24-pm-5634.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T15:26:02.835Z",
-    "updatedAtTs": 1797348362,
+    "updatedAt": "2026-12-15T15:31:23.109Z",
+    "updatedAtTs": 1797348683,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797348362,
-        1071366
+        1797348683,
+        1058335
       ],
       "peak24h": [
         1797344769,
         1150279
       ],
       "peak48h": [
-        1797175566,
+        1797175892,
         1230532
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797175566,
-          1230532
-        ],
         [
           1797175892,
           1230532
@@ -2340,6 +2336,10 @@
         [
           1797348362,
           1071366
+        ],
+        [
+          1797348683,
+          1058335
         ]
       ],
       "hourlyPeak": [
@@ -6023,5 +6023,5 @@
     }
   },
   "peak48h": 1230532,
-  "peak48hAt": "2026-12-13T15:26:06.000Z"
+  "peak48hAt": "2026-12-13T15:31:32.000Z"
 }
