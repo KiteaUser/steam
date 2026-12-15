@@ -3,16 +3,16 @@
   "appid": "883710",
   "steamAppid": 883710,
   "name": "Resident Evil 2",
-  "players": 4251,
+  "players": 4082,
   "allTimePeak": 74227,
   "peak24h": 4503,
   "peak24hAt": "2026-12-15T14:31:17.000Z",
-  "updatedAt": "2026-12-15T15:16:14.901Z",
+  "updatedAt": "2026-12-15T15:21:26.747Z",
   "img_url": "2024/12/resident-evil-2-1998.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T15:16:14.901Z",
-    "updatedAtTs": 1797347774,
+    "updatedAt": "2026-12-15T15:21:26.747Z",
+    "updatedAtTs": 1797348086,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797347774,
-        4251
+        1797348086,
+        4082
       ],
       "peak24h": [
         1797345077,
         4503
       ],
       "peak48h": [
-        1797175274,
+        1797175566,
         5237
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797175274,
-          5237
-        ],
         [
           1797175566,
           5237
@@ -2336,6 +2332,10 @@
         [
           1797347774,
           4251
+        ],
+        [
+          1797348086,
+          4082
         ]
       ],
       "hourlyPeak": [
@@ -5707,5 +5707,5 @@
     }
   },
   "peak48h": 5237,
-  "peak48hAt": "2026-12-13T15:21:14.000Z"
+  "peak48hAt": "2026-12-13T15:26:06.000Z"
 }
