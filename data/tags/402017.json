@@ -3,16 +3,16 @@
   "appid": "799600",
   "steamAppid": 799600,
   "name": "Cosmoteer: Starship Architect & Commander",
-  "players": 407,
+  "players": 401,
   "allTimePeak": 13794,
   "peak24h": 490,
   "peak24hAt": "2026-12-15T19:51:15.000Z",
-  "updatedAt": "2026-12-15T22:01:22.297Z",
+  "updatedAt": "2026-12-15T22:06:08.342Z",
   "img_url": "2024/11/mixcollage-18-nov-2024-02-19-pm-9370.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T22:01:22.297Z",
-    "updatedAtTs": 1797372082,
+    "updatedAt": "2026-12-15T22:06:08.342Z",
+    "updatedAtTs": 1797372368,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797372082,
-        407
+        1797372368,
+        401
       ],
       "peak24h": [
         1797364275,
         490
       ],
       "peak48h": [
-        1797199286,
-        582
+        1797199875,
+        553
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797199286,
-          582
-        ],
-        [
-          1797199564,
-          573
-        ],
         [
           1797199875,
           553
@@ -2340,6 +2332,10 @@
         [
           1797372082,
           407
+        ],
+        [
+          1797372368,
+          401
         ]
       ],
       "hourlyPeak": [
@@ -5026,6 +5022,10 @@
         [
           1797195600,
           594
+        ],
+        [
+          1797199200,
+          582
         ]
       ],
       "dailyPeak": [
@@ -5534,6 +5534,6 @@
       ]
     }
   },
-  "peak48h": 582,
-  "peak48hAt": "2026-12-13T22:01:26.000Z"
+  "peak48h": 553,
+  "peak48hAt": "2026-12-13T22:11:15.000Z"
 }
