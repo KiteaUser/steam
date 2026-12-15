@@ -3,16 +3,16 @@
   "appid": "1313140",
   "steamAppid": 1313140,
   "name": "Cult of the Lamb",
-  "players": 1512,
+  "players": 1502,
   "allTimePeak": 61780,
   "peak24h": 1670,
   "peak24hAt": "2026-12-15T21:06:11.000Z",
-  "updatedAt": "2026-12-15T22:46:19.849Z",
+  "updatedAt": "2026-12-15T22:51:06.113Z",
   "img_url": "2024/12/mixcollage-04-dec-2024-06-54-pm-5046.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T22:46:19.849Z",
-    "updatedAtTs": 1797374779,
+    "updatedAt": "2026-12-15T22:51:06.113Z",
+    "updatedAtTs": 1797375066,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797374779,
-        1512
+        1797375066,
+        1502
       ],
       "peak24h": [
         1797368771,
         1670
       ],
       "peak48h": [
-        1797202266,
-        1904
+        1797202556,
+        1855
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797202266,
-          1904
-        ],
         [
           1797202556,
           1855
@@ -2336,6 +2332,10 @@
         [
           1797374779,
           1512
+        ],
+        [
+          1797375066,
+          1502
         ]
       ],
       "hourlyPeak": [
@@ -5534,6 +5534,6 @@
       ]
     }
   },
-  "peak48h": 1904,
-  "peak48hAt": "2026-12-13T22:51:06.000Z"
+  "peak48h": 1855,
+  "peak48hAt": "2026-12-13T22:55:56.000Z"
 }
