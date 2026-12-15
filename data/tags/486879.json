@@ -3,16 +3,16 @@
   "appid": "1342490",
   "steamAppid": 1342490,
   "name": "Daemon X Machina: Titanic Scion",
-  "players": 39,
+  "players": 42,
   "allTimePeak": 10185,
   "peak24h": 61,
   "peak24hAt": "2026-12-15T14:31:17.000Z",
-  "updatedAt": "2026-12-15T21:11:19.151Z",
+  "updatedAt": "2026-12-15T21:16:10.932Z",
   "img_url": "2025/04/daemon-x-machina-titanic-scion-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T21:11:19.151Z",
-    "updatedAtTs": 1797369079,
+    "updatedAt": "2026-12-15T21:16:10.932Z",
+    "updatedAtTs": 1797369370,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797369079,
-        39
+        1797369370,
+        42
       ],
       "peak24h": [
         1797345077,
         61
       ],
       "peak48h": [
-        1797196560,
-        63
+        1797345077,
+        61
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797196560,
-          63
-        ],
         [
           1797196872,
           59
@@ -2340,6 +2336,10 @@
         [
           1797369079,
           39
+        ],
+        [
+          1797369370,
+          42
         ]
       ],
       "hourlyPeak": [
@@ -5390,6 +5390,6 @@
       ]
     }
   },
-  "peak48h": 63,
-  "peak48hAt": "2026-12-13T21:16:00.000Z"
+  "peak48h": 61,
+  "peak48hAt": "2026-12-15T14:31:17.000Z"
 }

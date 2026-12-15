@@ -3,16 +3,16 @@
   "appid": "2529790",
   "steamAppid": 2529790,
   "name": "GRIME II",
-  "players": 40,
+  "players": 37,
   "allTimePeak": 1755,
   "peak24h": 43,
   "peak24hAt": "2026-12-15T20:06:06.000Z",
-  "updatedAt": "2026-12-15T21:11:19.151Z",
+  "updatedAt": "2026-12-15T21:16:10.932Z",
   "img_url": "2025/04/grime-ii-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T21:11:19.151Z",
-    "updatedAtTs": 1797369079,
+    "updatedAt": "2026-12-15T21:16:10.932Z",
+    "updatedAtTs": 1797369370,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797369079,
-        40
+        1797369370,
+        37
       ],
       "peak24h": [
         1797365166,
         43
       ],
       "peak48h": [
-        1797196560,
+        1797196872,
         54
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797196560,
-          54
-        ],
         [
           1797196872,
           54
@@ -2340,6 +2336,10 @@
         [
           1797369079,
           40
+        ],
+        [
+          1797369370,
+          37
         ]
       ],
       "hourlyPeak": [
@@ -5363,5 +5363,5 @@
     }
   },
   "peak48h": 54,
-  "peak48hAt": "2026-12-13T21:16:00.000Z"
+  "peak48hAt": "2026-12-13T21:21:12.000Z"
 }

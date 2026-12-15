@@ -3,16 +3,16 @@
   "appid": "242920",
   "steamAppid": 242920,
   "name": "Banished",
-  "players": 473,
+  "players": 464,
   "allTimePeak": 24636,
   "peak24h": 485,
   "peak24hAt": "2026-12-15T18:41:13.000Z",
-  "updatedAt": "2026-12-15T21:11:19.151Z",
+  "updatedAt": "2026-12-15T21:16:10.932Z",
   "img_url": "2024/11/mixcollage-29-nov-2024-11-38-am-5433.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T21:11:19.151Z",
-    "updatedAtTs": 1797369079,
+    "updatedAt": "2026-12-15T21:16:10.932Z",
+    "updatedAtTs": 1797369370,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797369079,
-        473
+        1797369370,
+        464
       ],
       "peak24h": [
         1797360073,
         485
       ],
       "peak48h": [
-        1797196560,
+        1797196872,
         611
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797196560,
-          611
-        ],
         [
           1797196872,
           611
@@ -2340,6 +2336,10 @@
         [
           1797369079,
           473
+        ],
+        [
+          1797369370,
+          464
         ]
       ],
       "hourlyPeak": [
@@ -5963,5 +5963,5 @@
     }
   },
   "peak48h": 611,
-  "peak48hAt": "2026-12-13T21:16:00.000Z"
+  "peak48hAt": "2026-12-13T21:21:12.000Z"
 }
