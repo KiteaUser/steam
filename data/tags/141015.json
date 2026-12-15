@@ -3,16 +3,16 @@
   "appid": "1080110",
   "steamAppid": 1080110,
   "name": "F1 2020",
-  "players": 64,
+  "players": 59,
   "allTimePeak": 24010,
   "peak24h": 125,
   "peak24hAt": "2026-12-14T20:01:57.000Z",
-  "updatedAt": "2026-12-15T00:31:15.917Z",
+  "updatedAt": "2026-12-15T00:36:16.623Z",
   "img_url": "2024/12/mixcollage-06-dec-2024-01-27-am-2621.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T00:31:15.917Z",
-    "updatedAtTs": 1797294675,
+    "updatedAt": "2026-12-15T00:36:16.623Z",
+    "updatedAtTs": 1797294976,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797294675,
-        64
+        1797294976,
+        59
       ],
       "peak24h": [
         1797278517,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797121882,
-          73
-        ],
-        [
-          1797122158,
-          72
-        ],
         [
           1797122467,
           72
@@ -2348,6 +2340,10 @@
         [
           1797294675,
           64
+        ],
+        [
+          1797294976,
+          59
         ]
       ],
       "hourlyPeak": [
