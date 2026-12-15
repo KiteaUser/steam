@@ -3,16 +3,16 @@
   "appid": "2479810",
   "steamAppid": 2479810,
   "name": "Gray Zone Warfare",
-  "players": 4917,
+  "players": 4874,
   "allTimePeak": 72548,
   "peak24h": 6188,
   "peak24hAt": "2026-12-15T20:36:25.000Z",
-  "updatedAt": "2026-12-15T23:01:35.429Z",
+  "updatedAt": "2026-12-15T23:06:10.124Z",
   "img_url": "2024/12/mixcollage-07-dec-2024-12-21-am-2326.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T23:01:35.429Z",
-    "updatedAtTs": 1797375695,
+    "updatedAt": "2026-12-15T23:06:10.124Z",
+    "updatedAtTs": 1797375970,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797375695,
-        4917
+        1797375970,
+        4874
       ],
       "peak24h": [
         1797366985,
         6188
       ],
       "peak48h": [
-        1797203164,
-        6802
+        1797279695,
+        6733
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797203164,
-          6802
-        ],
         [
           1797203468,
           6527
@@ -2336,6 +2332,10 @@
         [
           1797375695,
           4917
+        ],
+        [
+          1797375970,
+          4874
         ]
       ],
       "hourlyPeak": [
@@ -5025,7 +5025,7 @@
         ],
         [
           1797202800,
-          6732
+          6802
         ]
       ],
       "dailyPeak": [
@@ -5454,6 +5454,6 @@
       ]
     }
   },
-  "peak48h": 6802,
-  "peak48hAt": "2026-12-13T23:06:04.000Z"
+  "peak48h": 6733,
+  "peak48hAt": "2026-12-14T20:21:35.000Z"
 }
