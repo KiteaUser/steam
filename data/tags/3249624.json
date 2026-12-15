@@ -3,16 +3,16 @@
   "appid": "208090",
   "steamAppid": 208090,
   "name": "Loadout",
-  "players": 1,
+  "players": 2,
   "allTimePeak": 29424,
-  "peak24h": 1,
-  "peak24hAt": "2026-12-14T02:01:32.000Z",
-  "updatedAt": "2026-12-15T01:26:07.522Z",
+  "peak24h": 2,
+  "peak24hAt": "2026-12-15T01:31:31.000Z",
+  "updatedAt": "2026-12-15T01:31:31.522Z",
   "img_url": "2024/12/mixcollage-29-dec-2024-11-45-am-6905.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T01:26:07.522Z",
-    "updatedAtTs": 1797297967,
+    "updatedAt": "2026-12-15T01:31:31.522Z",
+    "updatedAtTs": 1797298291,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,12 +23,12 @@
     },
     "summary": {
       "current": [
-        1797297967,
-        1
+        1797298291,
+        2
       ],
       "peak24h": [
-        1797213692,
-        1
+        1797298291,
+        2
       ],
       "peak48h": [
         1797151569,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797125478,
-          1
-        ],
         [
           1797125767,
           1
@@ -1308,6 +1304,10 @@
         [
           1797297967,
           1
+        ],
+        [
+          1797298291,
+          2
         ]
       ],
       "hourlyPeak": [
