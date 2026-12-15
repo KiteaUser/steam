@@ -3,16 +3,16 @@
   "appid": "2357570",
   "steamAppid": 2357570,
   "name": "Overwatch",
-  "players": 50864,
+  "players": 50408,
   "allTimePeak": 165651,
   "peak24h": 54660,
   "peak24hAt": "2026-12-15T02:36:14.000Z",
-  "updatedAt": "2026-12-15T22:16:35.729Z",
+  "updatedAt": "2026-12-15T22:21:22.879Z",
   "img_url": "2024/12/mixcollage-24-dec-2024-11-08-am-494.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T22:16:35.729Z",
-    "updatedAtTs": 1797372995,
+    "updatedAt": "2026-12-15T22:21:22.879Z",
+    "updatedAtTs": 1797373282,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797372995,
-        50864
+        1797373282,
+        50408
       ],
       "peak24h": [
         1797302174,
         54660
       ],
       "peak48h": [
-        1797200474,
+        1797200759,
         58614
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797200474,
-          58614
-        ],
         [
           1797200759,
           58614
@@ -2336,6 +2332,10 @@
         [
           1797372995,
           50864
+        ],
+        [
+          1797373282,
+          50408
         ]
       ],
       "hourlyPeak": [
@@ -5487,5 +5487,5 @@
     }
   },
   "peak48h": 58614,
-  "peak48hAt": "2026-12-13T22:21:14.000Z"
+  "peak48hAt": "2026-12-13T22:25:59.000Z"
 }
