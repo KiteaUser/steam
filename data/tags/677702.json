@@ -3,16 +3,16 @@
   "appid": "1903340",
   "steamAppid": 1903340,
   "name": "Clair Obscur: Expedition 33",
-  "players": 3976,
+  "players": 3871,
   "allTimePeak": 145063,
   "peak24h": 4824,
   "peak24hAt": "2026-12-15T21:06:11.000Z",
-  "updatedAt": "2026-12-15T22:51:06.113Z",
+  "updatedAt": "2026-12-15T22:56:12.323Z",
   "img_url": "2024/12/mixcollage-09-dec-2024-02-13-am-5318.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T22:51:06.113Z",
-    "updatedAtTs": 1797375066,
+    "updatedAt": "2026-12-15T22:56:12.323Z",
+    "updatedAtTs": 1797375372,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797375066,
-        3976
+        1797375372,
+        3871
       ],
       "peak24h": [
         1797368771,
         4824
       ],
       "peak48h": [
-        1797202556,
-        5183
+        1797202879,
+        5144
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797202556,
-          5183
-        ],
         [
           1797202879,
           5144
@@ -2336,6 +2332,10 @@
         [
           1797375066,
           3976
+        ],
+        [
+          1797375372,
+          3871
         ]
       ],
       "hourlyPeak": [
@@ -5406,6 +5406,6 @@
       ]
     }
   },
-  "peak48h": 5183,
-  "peak48hAt": "2026-12-13T22:55:56.000Z"
+  "peak48h": 5144,
+  "peak48hAt": "2026-12-13T23:01:19.000Z"
 }
