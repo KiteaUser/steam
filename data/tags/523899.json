@@ -3,16 +3,16 @@
   "appid": "1211020",
   "steamAppid": 1211020,
   "name": "Wobbly Life",
-  "players": 656,
+  "players": 606,
   "allTimePeak": 10421,
   "peak24h": 953,
   "peak24hAt": "2026-12-15T17:56:21.000Z",
-  "updatedAt": "2026-12-15T20:11:10.028Z",
+  "updatedAt": "2026-12-15T20:16:12.020Z",
   "img_url": "2024/11/mixcollage-26-nov-2024-12-40-pm-9182.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T20:11:10.028Z",
-    "updatedAtTs": 1797365470,
+    "updatedAt": "2026-12-15T20:16:12.020Z",
+    "updatedAtTs": 1797365772,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797365470,
-        656
+        1797365772,
+        606
       ],
       "peak24h": [
         1797357381,
         953
       ],
       "peak48h": [
-        1797192967,
-        1166
+        1797193262,
+        1143
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797192967,
-          1166
-        ],
         [
           1797193262,
           1143
@@ -2340,6 +2336,10 @@
         [
           1797365470,
           656
+        ],
+        [
+          1797365772,
+          606
         ]
       ],
       "hourlyPeak": [
@@ -5638,6 +5638,6 @@
       ]
     }
   },
-  "peak48h": 1166,
-  "peak48hAt": "2026-12-13T20:16:07.000Z"
+  "peak48h": 1143,
+  "peak48hAt": "2026-12-13T20:21:02.000Z"
 }

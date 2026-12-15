@@ -3,16 +3,16 @@
   "appid": "333930",
   "steamAppid": 333930,
   "name": "Dirty Bomb",
-  "players": 33,
+  "players": 35,
   "allTimePeak": 13113,
   "peak24h": 57,
   "peak24hAt": "2026-12-14T20:46:20.000Z",
-  "updatedAt": "2026-12-15T20:11:10.028Z",
+  "updatedAt": "2026-12-15T20:16:12.020Z",
   "img_url": "2025/02/dirty-bomb-tag-cover.png",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T20:11:10.028Z",
-    "updatedAtTs": 1797365470,
+    "updatedAt": "2026-12-15T20:16:12.020Z",
+    "updatedAtTs": 1797365772,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797365470,
-        33
+        1797365772,
+        35
       ],
       "peak24h": [
         1797281180,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797192967,
-          54
-        ],
         [
           1797193262,
           60
@@ -2340,6 +2336,10 @@
         [
           1797365470,
           33
+        ],
+        [
+          1797365772,
+          35
         ]
       ],
       "hourlyPeak": [

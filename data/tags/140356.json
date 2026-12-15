@@ -3,16 +3,16 @@
   "appid": "427290",
   "steamAppid": 427290,
   "name": "Vampyr",
-  "players": 122,
+  "players": 128,
   "allTimePeak": 16120,
   "peak24h": 141,
   "peak24hAt": "2026-12-14T20:41:02.000Z",
-  "updatedAt": "2026-12-15T20:11:10.028Z",
+  "updatedAt": "2026-12-15T20:16:12.020Z",
   "img_url": "2024/12/mixcollage-12-dec-2024-12-03-pm-7422.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T20:11:10.028Z",
-    "updatedAtTs": 1797365470,
+    "updatedAt": "2026-12-15T20:16:12.020Z",
+    "updatedAtTs": 1797365772,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797365470,
-        122
+        1797365772,
+        128
       ],
       "peak24h": [
         1797280862,
         141
       ],
       "peak48h": [
-        1797192967,
+        1797193874,
         164
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797192967,
-          164
-        ],
         [
           1797193262,
           162
@@ -2336,6 +2332,10 @@
         [
           1797365470,
           122
+        ],
+        [
+          1797365772,
+          128
         ]
       ],
       "hourlyPeak": [
@@ -5775,5 +5775,5 @@
     }
   },
   "peak48h": 164,
-  "peak48hAt": "2026-12-13T20:16:07.000Z"
+  "peak48hAt": "2026-12-13T20:31:14.000Z"
 }
