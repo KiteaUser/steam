@@ -3,16 +3,16 @@
   "appid": "1507580",
   "steamAppid": 1507580,
   "name": "Enigma of Fear",
-  "players": 52,
+  "players": 53,
   "allTimePeak": 10542,
   "peak24h": 61,
   "peak24hAt": "2026-12-15T00:51:13.000Z",
-  "updatedAt": "2026-12-15T22:26:06.520Z",
+  "updatedAt": "2026-12-15T22:31:25.681Z",
   "img_url": "2025/02/mixcollage-07-feb-2025-09-54-am-7270.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T22:26:06.520Z",
-    "updatedAtTs": 1797373566,
+    "updatedAt": "2026-12-15T22:31:25.681Z",
+    "updatedAtTs": 1797373885,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797373566,
-        52
+        1797373885,
+        53
       ],
       "peak24h": [
         1797295873,
         61
       ],
       "peak48h": [
-        1797201078,
+        1797295873,
         61
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797201078,
-          61
-        ],
         [
           1797201355,
           57
@@ -2336,6 +2332,10 @@
         [
           1797373566,
           52
+        ],
+        [
+          1797373885,
+          53
         ]
       ],
       "hourlyPeak": [
@@ -5427,5 +5427,5 @@
     }
   },
   "peak48h": 61,
-  "peak48hAt": "2026-12-13T22:31:18.000Z"
+  "peak48hAt": "2026-12-15T00:51:13.000Z"
 }
