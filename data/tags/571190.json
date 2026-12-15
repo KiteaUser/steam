@@ -3,16 +3,16 @@
   "appid": "444200",
   "steamAppid": 444200,
   "name": "World of Tanks Blitz",
-  "players": 9016,
+  "players": 8947,
   "allTimePeak": 56669,
   "peak24h": 9045,
   "peak24hAt": "2026-12-15T18:06:16.000Z",
-  "updatedAt": "2026-12-15T18:11:10.036Z",
+  "updatedAt": "2026-12-15T18:16:21.176Z",
   "img_url": "2024/11/mixcollage-30-nov-2024-02-08-pm-2821.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T18:11:10.036Z",
-    "updatedAtTs": 1797358270,
+    "updatedAt": "2026-12-15T18:16:21.176Z",
+    "updatedAtTs": 1797358581,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797358270,
-        9016
+        1797358581,
+        8947
       ],
       "peak24h": [
         1797357976,
         9045
       ],
       "peak48h": [
-        1797185772,
-        9330
+        1797186074,
+        9322
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797185498,
-          9319
-        ],
-        [
-          1797185772,
-          9330
-        ],
         [
           1797186074,
           9322
@@ -2340,6 +2332,10 @@
         [
           1797358270,
           9016
+        ],
+        [
+          1797358581,
+          8947
         ]
       ],
       "hourlyPeak": [
@@ -5818,6 +5814,6 @@
       ]
     }
   },
-  "peak48h": 9330,
-  "peak48hAt": "2026-12-13T18:16:12.000Z"
+  "peak48h": 9322,
+  "peak48hAt": "2026-12-13T18:21:14.000Z"
 }
