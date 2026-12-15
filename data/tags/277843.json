@@ -3,16 +3,16 @@
   "appid": "1974050",
   "steamAppid": 1974050,
   "name": "Torchlight: Infinite",
-  "players": 472,
+  "players": 456,
   "allTimePeak": 27406,
   "peak24h": 487,
   "peak24hAt": "2026-12-14T13:41:28.000Z",
-  "updatedAt": "2026-12-15T13:36:01.894Z",
+  "updatedAt": "2026-12-15T13:41:10.196Z",
   "img_url": "2025/03/torchlight-infinite-cover.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T13:36:01.894Z",
-    "updatedAtTs": 1797341761,
+    "updatedAt": "2026-12-15T13:41:10.196Z",
+    "updatedAtTs": 1797342070,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797341761,
-        472
+        1797342070,
+        456
       ],
       "peak24h": [
         1797255688,
         487
       ],
       "peak48h": [
-        1797168965,
+        1797169278,
         558
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797168965,
-          558
-        ],
         [
           1797169278,
           558
@@ -2340,6 +2336,10 @@
         [
           1797341761,
           472
+        ],
+        [
+          1797342070,
+          456
         ]
       ],
       "hourlyPeak": [
@@ -5531,5 +5531,5 @@
     }
   },
   "peak48h": 558,
-  "peak48hAt": "2026-12-13T13:36:05.000Z"
+  "peak48hAt": "2026-12-13T13:41:18.000Z"
 }
