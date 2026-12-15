@@ -3,16 +3,16 @@
   "appid": "2001760",
   "steamAppid": 2001760,
   "name": "Beast of Reincarnation",
-  "players": 64,
+  "players": 55,
   "allTimePeak": 14991,
   "peak24h": 65,
   "peak24hAt": "2026-12-15T12:51:09.000Z",
-  "updatedAt": "2026-12-15T14:26:09.043Z",
+  "updatedAt": "2026-12-15T14:31:17.427Z",
   "img_url": "2026/02/beast-of-reincarnation-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T14:26:09.043Z",
-    "updatedAtTs": 1797344769,
+    "updatedAt": "2026-12-15T14:31:17.427Z",
+    "updatedAtTs": 1797345077,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797344769,
-        64
+        1797345077,
+        55
       ],
       "peak24h": [
         1797339069,
         65
       ],
       "peak48h": [
-        1797172274,
-        93
+        1797173476,
+        86
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797172274,
-          93
-        ],
         [
           1797172561,
           84
@@ -2340,6 +2336,10 @@
         [
           1797344769,
           64
+        ],
+        [
+          1797345077,
+          55
         ]
       ],
       "hourlyPeak": [
@@ -5350,6 +5350,6 @@
       ]
     }
   },
-  "peak48h": 93,
-  "peak48hAt": "2026-12-13T14:31:14.000Z"
+  "peak48h": 86,
+  "peak48hAt": "2026-12-13T14:51:16.000Z"
 }
