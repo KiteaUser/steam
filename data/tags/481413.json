@@ -3,16 +3,16 @@
   "appid": "1527950",
   "steamAppid": 1527950,
   "name": "Wartales",
-  "players": 3226,
+  "players": 3211,
   "allTimePeak": 35879,
   "peak24h": 3681,
   "peak24hAt": "2026-12-14T19:31:19.000Z",
-  "updatedAt": "2026-12-15T16:41:57.079Z",
+  "updatedAt": "2026-12-15T16:46:20.422Z",
   "img_url": "2024/12/mixcollage-06-dec-2024-04-04-pm-6095.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T16:41:57.079Z",
-    "updatedAtTs": 1797352917,
+    "updatedAt": "2026-12-15T16:46:20.422Z",
+    "updatedAtTs": 1797353180,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797352917,
-        3226
+        1797353180,
+        3211
       ],
       "peak24h": [
         1797276679,
         3681
       ],
       "peak48h": [
-        1797180372,
-        4674
+        1797180667,
+        4644
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797180372,
-          4674
-        ],
         [
           1797180667,
           4644
@@ -2332,6 +2328,10 @@
         [
           1797352917,
           3226
+        ],
+        [
+          1797353180,
+          3211
         ]
       ],
       "hourlyPeak": [
@@ -5562,6 +5562,6 @@
       ]
     }
   },
-  "peak48h": 4674,
-  "peak48hAt": "2026-12-13T16:46:12.000Z"
+  "peak48h": 4644,
+  "peak48hAt": "2026-12-13T16:51:07.000Z"
 }
