@@ -3,16 +3,16 @@
   "appid": "4704690",
   "steamAppid": 4704690,
   "name": "MECCHA CHAMELEON",
-  "players": 1440,
+  "players": 1380,
   "allTimePeak": 340394,
   "peak24h": 2559,
   "peak24hAt": "2026-12-14T14:21:39.000Z",
-  "updatedAt": "2026-12-15T04:51:11.711Z",
+  "updatedAt": "2026-12-15T04:56:00.425Z",
   "img_url": "2026/06/meccha-chameleon-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T04:51:11.711Z",
-    "updatedAtTs": 1797310271,
+    "updatedAt": "2026-12-15T04:56:00.425Z",
+    "updatedAtTs": 1797310560,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797310271,
-        1440
+        1797310560,
+        1380
       ],
       "peak24h": [
         1797258099,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797137760,
-          3056
-        ],
         [
           1797138087,
           3100
@@ -2344,6 +2340,10 @@
         [
           1797310271,
           1440
+        ],
+        [
+          1797310560,
+          1380
         ]
       ],
       "hourlyPeak": [
