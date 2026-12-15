@@ -3,16 +3,16 @@
   "appid": "962130",
   "steamAppid": 962130,
   "name": "Grounded",
-  "players": 3423,
+  "players": 3536,
   "allTimePeak": 32012,
   "peak24h": 3603,
   "peak24hAt": "2026-12-14T14:41:14.000Z",
-  "updatedAt": "2026-12-15T14:06:05.969Z",
+  "updatedAt": "2026-12-15T14:11:13.448Z",
   "img_url": "2022/09/GROUNDED.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T14:06:05.969Z",
-    "updatedAtTs": 1797343565,
+    "updatedAt": "2026-12-15T14:11:13.448Z",
+    "updatedAtTs": 1797343873,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797343565,
-        3423
+        1797343873,
+        3536
       ],
       "peak24h": [
         1797259274,
         3603
       ],
       "peak48h": [
-        1797171071,
-        4868
+        1797172274,
+        4862
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797171071,
-          4868
-        ],
         [
           1797171368,
           4861
@@ -2340,6 +2336,10 @@
         [
           1797343565,
           3423
+        ],
+        [
+          1797343873,
+          3536
         ]
       ],
       "hourlyPeak": [
@@ -5638,6 +5638,6 @@
       ]
     }
   },
-  "peak48h": 4868,
-  "peak48hAt": "2026-12-13T14:11:11.000Z"
+  "peak48h": 4862,
+  "peak48hAt": "2026-12-13T14:31:14.000Z"
 }
