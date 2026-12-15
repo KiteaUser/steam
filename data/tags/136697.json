@@ -3,16 +3,16 @@
   "appid": "1407200",
   "steamAppid": 1407200,
   "name": "World of Tanks",
-  "players": 16697,
+  "players": 16564,
   "allTimePeak": 24172,
   "peak24h": 16899,
-  "peak24hAt": "2026-12-14T19:16:15.000Z",
-  "updatedAt": "2026-12-15T19:16:09.575Z",
+  "peak24hAt": "2026-12-14T19:21:14.000Z",
+  "updatedAt": "2026-12-15T19:21:06.666Z",
   "img_url": "2025/09/world-of-tanks-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T19:16:09.575Z",
-    "updatedAtTs": 1797362169,
+    "updatedAt": "2026-12-15T19:21:06.666Z",
+    "updatedAtTs": 1797362466,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797362169,
-        16697
+        1797362466,
+        16564
       ],
       "peak24h": [
-        1797275775,
+        1797276074,
         16899
       ],
       "peak48h": [
-        1797189381,
-        18100
+        1797189675,
+        17946
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797189381,
-          18100
-        ],
         [
           1797189675,
           17946
@@ -2344,6 +2340,10 @@
         [
           1797362169,
           16697
+        ],
+        [
+          1797362466,
+          16564
         ]
       ],
       "hourlyPeak": [
@@ -5606,6 +5606,6 @@
       ]
     }
   },
-  "peak48h": 18100,
-  "peak48hAt": "2026-12-13T19:16:21.000Z"
+  "peak48h": 17946,
+  "peak48hAt": "2026-12-13T19:21:15.000Z"
 }
