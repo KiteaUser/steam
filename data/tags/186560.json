@@ -3,16 +3,16 @@
   "appid": "588430",
   "steamAppid": 588430,
   "name": "Fallout Shelter",
-  "players": 1851,
+  "players": 1826,
   "allTimePeak": 42656,
   "peak24h": 1913,
   "peak24hAt": "2026-12-14T19:26:01.000Z",
-  "updatedAt": "2026-12-15T18:01:40.011Z",
+  "updatedAt": "2026-12-15T18:06:16.173Z",
   "img_url": "2024/12/mixcollage-04-dec-2024-07-20-am-4825.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T18:01:40.011Z",
-    "updatedAtTs": 1797357700,
+    "updatedAt": "2026-12-15T18:06:16.173Z",
+    "updatedAtTs": 1797357976,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797357700,
-        1851
+        1797357976,
+        1826
       ],
       "peak24h": [
         1797276361,
         1913
       ],
       "peak48h": [
-        1797185174,
-        2053
+        1797185498,
+        2025
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797185174,
-          2053
-        ],
         [
           1797185498,
           2025
@@ -2340,6 +2336,10 @@
         [
           1797357700,
           1851
+        ],
+        [
+          1797357976,
+          1826
         ]
       ],
       "hourlyPeak": [
@@ -5029,7 +5029,7 @@
         ],
         [
           1797184800,
-          2018
+          2053
         ]
       ],
       "dailyPeak": [
@@ -5798,6 +5798,6 @@
       ]
     }
   },
-  "peak48h": 2053,
-  "peak48hAt": "2026-12-13T18:06:14.000Z"
+  "peak48h": 2025,
+  "peak48hAt": "2026-12-13T18:11:38.000Z"
 }
