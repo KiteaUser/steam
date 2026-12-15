@@ -3,16 +3,16 @@
   "appid": "227940",
   "steamAppid": 227940,
   "name": "Heroes & Generals",
-  "players": 5,
+  "players": 4,
   "allTimePeak": 21026,
   "peak24h": 5,
   "peak24hAt": "2026-12-15T07:56:08.000Z",
-  "updatedAt": "2026-12-15T23:46:15.850Z",
+  "updatedAt": "2026-12-15T23:51:13.016Z",
   "img_url": "2024/12/mixcollage-29-dec-2024-08-44-am-349.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T23:46:15.850Z",
-    "updatedAtTs": 1797378375,
+    "updatedAt": "2026-12-15T23:51:13.016Z",
+    "updatedAtTs": 1797378673,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797378375,
-        5
+        1797378673,
+        4
       ],
       "peak24h": [
         1797321368,
         5
       ],
       "peak48h": [
-        1797205866,
+        1797278782,
         7
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797205866,
-          7
-        ],
         [
           1797206160,
           6
@@ -2204,6 +2200,10 @@
         [
           1797378375,
           5
+        ],
+        [
+          1797378673,
+          4
         ]
       ],
       "hourlyPeak": [
@@ -4893,7 +4893,7 @@
         ],
         [
           1797202800,
-          6
+          7
         ]
       ],
       "dailyPeak": [
@@ -5867,5 +5867,5 @@
     }
   },
   "peak48h": 7,
-  "peak48hAt": "2026-12-13T23:51:06.000Z"
+  "peak48hAt": "2026-12-14T20:06:22.000Z"
 }
