@@ -3,16 +3,16 @@
   "appid": "508440",
   "steamAppid": 508440,
   "name": "Totally Accurate Battle Simulator",
-  "players": 1311,
+  "players": 1305,
   "allTimePeak": 13674,
   "peak24h": 1314,
   "peak24hAt": "2026-12-14T15:01:40.000Z",
-  "updatedAt": "2026-12-15T14:01:27.700Z",
+  "updatedAt": "2026-12-15T14:06:05.969Z",
   "img_url": "2024/11/mixcollage-21-nov-2024-10-38-pm-6029.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T14:01:27.700Z",
-    "updatedAtTs": 1797343287,
+    "updatedAt": "2026-12-15T14:06:05.969Z",
+    "updatedAtTs": 1797343565,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797343287,
-        1311
+        1797343565,
+        1305
       ],
       "peak24h": [
         1797260500,
         1314
       ],
       "peak48h": [
-        1797170765,
+        1797171368,
         1826
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797170765,
-          1826
-        ],
         [
           1797171071,
           1803
@@ -2340,6 +2336,10 @@
         [
           1797343287,
           1311
+        ],
+        [
+          1797343565,
+          1305
         ]
       ],
       "hourlyPeak": [
@@ -5029,7 +5029,7 @@
         ],
         [
           1797170400,
-          1803
+          1826
         ]
       ],
       "dailyPeak": [
@@ -5779,5 +5779,5 @@
     }
   },
   "peak48h": 1826,
-  "peak48hAt": "2026-12-13T14:06:05.000Z"
+  "peak48hAt": "2026-12-13T14:16:08.000Z"
 }
