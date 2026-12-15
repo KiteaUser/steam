@@ -3,16 +3,16 @@
   "appid": "433340",
   "steamAppid": 433340,
   "name": "Slime Rancher",
-  "players": 1461,
+  "players": 1434,
   "allTimePeak": 17059,
-  "peak24h": 1712,
-  "peak24hAt": "2026-12-14T15:01:40.000Z",
-  "updatedAt": "2026-12-15T15:01:39.510Z",
+  "peak24h": 1677,
+  "peak24hAt": "2026-12-14T15:11:08.000Z",
+  "updatedAt": "2026-12-15T15:06:28.913Z",
   "img_url": "2024/12/mixcollage-12-dec-2024-04-01-pm-8648.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T15:01:39.510Z",
-    "updatedAtTs": 1797346899,
+    "updatedAt": "2026-12-15T15:06:28.913Z",
+    "updatedAtTs": 1797347188,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797346899,
-        1461
+        1797347188,
+        1434
       ],
       "peak24h": [
-        1797260500,
-        1712
+        1797261068,
+        1677
       ],
       "peak48h": [
-        1797174370,
-        2465
+        1797174673,
+        2422
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797174370,
-          2465
-        ],
         [
           1797174673,
           2422
@@ -2336,6 +2332,10 @@
         [
           1797346899,
           1461
+        ],
+        [
+          1797347188,
+          1434
         ]
       ],
       "hourlyPeak": [
@@ -5850,6 +5850,6 @@
       ]
     }
   },
-  "peak48h": 2465,
-  "peak48hAt": "2026-12-13T15:06:10.000Z"
+  "peak48h": 2422,
+  "peak48hAt": "2026-12-13T15:11:13.000Z"
 }
