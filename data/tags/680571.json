@@ -3,16 +3,16 @@
   "appid": "3014080",
   "steamAppid": 3014080,
   "name": "The Hundred Line -Last Defense Academy-",
-  "players": 109,
+  "players": 104,
   "allTimePeak": 10026,
   "peak24h": 129,
   "peak24hAt": "2026-12-14T17:41:19.000Z",
-  "updatedAt": "2026-12-15T16:56:18.038Z",
+  "updatedAt": "2026-12-15T17:01:37.538Z",
   "img_url": "2024/10/hundred-line-cover.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T16:56:18.038Z",
-    "updatedAtTs": 1797353778,
+    "updatedAt": "2026-12-15T17:01:37.538Z",
+    "updatedAtTs": 1797354097,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797353778,
-        109
+        1797354097,
+        104
       ],
       "peak24h": [
         1797270079,
         129
       ],
       "peak48h": [
-        1797181297,
-        163
+        1797181874,
+        162
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797181297,
-          163
-        ],
         [
           1797181560,
           160
@@ -2336,13 +2332,13 @@
         [
           1797353778,
           109
+        ],
+        [
+          1797354097,
+          104
         ]
       ],
       "hourlyPeak": [
-        [
-          1794762000,
-          141
-        ],
         [
           1794765600,
           146
@@ -5026,6 +5022,10 @@
         [
           1797177600,
           163
+        ],
+        [
+          1797181200,
+          163
         ]
       ],
       "dailyPeak": [
@@ -5406,6 +5406,6 @@
       ]
     }
   },
-  "peak48h": 163,
-  "peak48hAt": "2026-12-13T17:01:37.000Z"
+  "peak48h": 162,
+  "peak48hAt": "2026-12-13T17:11:14.000Z"
 }
