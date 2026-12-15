@@ -3,16 +3,16 @@
   "appid": "286570",
   "steamAppid": 286570,
   "name": "F1 2015",
-  "players": 26,
+  "players": 23,
   "allTimePeak": 88029,
   "peak24h": 26,
   "peak24hAt": "2026-12-15T19:26:22.000Z",
-  "updatedAt": "2026-12-15T19:31:36.615Z",
+  "updatedAt": "2026-12-15T19:36:55.612Z",
   "img_url": "2025/04/mixcollage-04-apr-2025-12-36-pm-2940.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T19:31:36.615Z",
-    "updatedAtTs": 1797363096,
+    "updatedAt": "2026-12-15T19:36:55.612Z",
+    "updatedAtTs": 1797363415,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797363096,
-        26
+        1797363415,
+        23
       ],
       "peak24h": [
         1797362782,
         26
       ],
       "peak48h": [
-        1797190564,
+        1797190870,
         27
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797190564,
-          27
-        ],
         [
           1797190870,
           27
@@ -2336,6 +2332,10 @@
         [
           1797363096,
           26
+        ],
+        [
+          1797363415,
+          23
         ]
       ],
       "hourlyPeak": [
@@ -5891,5 +5891,5 @@
     }
   },
   "peak48h": 27,
-  "peak48hAt": "2026-12-13T19:36:04.000Z"
+  "peak48hAt": "2026-12-13T19:41:10.000Z"
 }

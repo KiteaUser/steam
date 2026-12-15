@@ -3,16 +3,16 @@
   "appid": "50130",
   "steamAppid": 50130,
   "name": "Mafia II Classic",
-  "players": 604,
+  "players": 597,
   "allTimePeak": 29474,
   "peak24h": 648,
   "peak24hAt": "2026-12-15T17:46:22.000Z",
-  "updatedAt": "2026-12-15T19:31:36.615Z",
+  "updatedAt": "2026-12-15T19:36:55.612Z",
   "img_url": "2024/12/mixcollage-14-dec-2024-11-12-am-6839.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T19:31:36.615Z",
-    "updatedAtTs": 1797363096,
+    "updatedAt": "2026-12-15T19:36:55.612Z",
+    "updatedAtTs": 1797363415,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797363096,
-        604
+        1797363415,
+        597
       ],
       "peak24h": [
         1797356782,
         648
       ],
       "peak48h": [
-        1797190564,
-        651
+        1797356782,
+        648
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797190564,
-          651
-        ],
         [
           1797190870,
           640
@@ -2340,6 +2336,10 @@
         [
           1797363096,
           604
+        ],
+        [
+          1797363415,
+          597
         ]
       ],
       "hourlyPeak": [
@@ -6022,6 +6022,6 @@
       ]
     }
   },
-  "peak48h": 651,
-  "peak48hAt": "2026-12-13T19:36:04.000Z"
+  "peak48h": 648,
+  "peak48hAt": "2026-12-15T17:46:22.000Z"
 }
