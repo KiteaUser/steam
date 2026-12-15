@@ -7,12 +7,12 @@
   "allTimePeak": 221,
   "peak24h": 26,
   "peak24hAt": "2026-12-14T22:56:06.000Z",
-  "updatedAt": "2026-12-15T19:36:55.612Z",
+  "updatedAt": "2026-12-15T19:41:15.537Z",
   "img_url": "2025/02/darwin-s-paradox-cover-1.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T19:36:55.612Z",
-    "updatedAtTs": 1797363415,
+    "updatedAt": "2026-12-15T19:41:15.537Z",
+    "updatedAtTs": 1797363675,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,7 +23,7 @@
     },
     "summary": {
       "current": [
-        1797363415,
+        1797363675,
         20
       ],
       "peak24h": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797190870,
-          27
-        ],
         [
           1797191168,
           27
@@ -2339,6 +2335,10 @@
         ],
         [
           1797363415,
+          20
+        ],
+        [
+          1797363675,
           20
         ]
       ],
@@ -5029,7 +5029,7 @@
         ],
         [
           1797188400,
-          26
+          27
         ]
       ],
       "dailyPeak": [

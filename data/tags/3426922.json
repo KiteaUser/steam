@@ -3,16 +3,16 @@
   "appid": "1119730",
   "steamAppid": 1119730,
   "name": "Ranch Simulator",
-  "players": 900,
+  "players": 888,
   "allTimePeak": 12624,
   "peak24h": 984,
   "peak24hAt": "2026-12-14T19:56:10.000Z",
-  "updatedAt": "2026-12-15T19:36:55.612Z",
+  "updatedAt": "2026-12-15T19:41:15.537Z",
   "img_url": "2025/02/ranch-simulator-tag-page-cover-art-1.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T19:36:55.612Z",
-    "updatedAtTs": 1797363415,
+    "updatedAt": "2026-12-15T19:41:15.537Z",
+    "updatedAtTs": 1797363675,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797363415,
-        900
+        1797363675,
+        888
       ],
       "peak24h": [
         1797278170,
         984
       ],
       "peak48h": [
-        1797190870,
+        1797191168,
         1211
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797190870,
-          1211
-        ],
         [
           1797191168,
           1211
@@ -2336,6 +2332,10 @@
         [
           1797363415,
           900
+        ],
+        [
+          1797363675,
+          888
         ]
       ],
       "hourlyPeak": [
@@ -5603,5 +5603,5 @@
     }
   },
   "peak48h": 1211,
-  "peak48hAt": "2026-12-13T19:41:10.000Z"
+  "peak48hAt": "2026-12-13T19:46:08.000Z"
 }
