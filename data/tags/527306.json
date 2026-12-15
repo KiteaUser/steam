@@ -3,16 +3,16 @@
   "appid": "1676840",
   "steamAppid": 1676840,
   "name": "For The King II",
-  "players": 1001,
+  "players": 975,
   "allTimePeak": 28528,
   "peak24h": 1098,
   "peak24hAt": "2026-12-14T14:51:11.000Z",
-  "updatedAt": "2026-12-15T14:41:06.492Z",
+  "updatedAt": "2026-12-15T14:46:20.211Z",
   "img_url": "2024/11/mixcollage-23-nov-2024-03-42-pm-1525.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T14:41:06.492Z",
-    "updatedAtTs": 1797345666,
+    "updatedAt": "2026-12-15T14:46:20.211Z",
+    "updatedAtTs": 1797345980,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797345666,
-        1001
+        1797345980,
+        975
       ],
       "peak24h": [
         1797259871,
         1098
       ],
       "peak48h": [
-        1797173169,
-        1605
+        1797174087,
+        1578
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797172874,
-          1566
-        ],
-        [
-          1797173169,
-          1605
-        ],
         [
           1797173476,
           1566
@@ -2344,6 +2336,10 @@
         [
           1797345666,
           1001
+        ],
+        [
+          1797345980,
+          975
         ]
       ],
       "hourlyPeak": [
@@ -5482,6 +5478,6 @@
       ]
     }
   },
-  "peak48h": 1605,
-  "peak48hAt": "2026-12-13T14:46:09.000Z"
+  "peak48h": 1578,
+  "peak48hAt": "2026-12-13T15:01:27.000Z"
 }

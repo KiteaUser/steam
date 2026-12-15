@@ -3,16 +3,16 @@
   "appid": "2001120",
   "steamAppid": 2001120,
   "name": "Split Fiction",
-  "players": 11029,
+  "players": 10758,
   "allTimePeak": 259003,
   "peak24h": 11491,
   "peak24hAt": "2026-12-15T14:01:27.000Z",
-  "updatedAt": "2026-12-15T14:41:06.492Z",
+  "updatedAt": "2026-12-15T14:46:20.211Z",
   "img_url": "2024/12/split-fiction-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T14:41:06.492Z",
-    "updatedAtTs": 1797345666,
+    "updatedAt": "2026-12-15T14:46:20.211Z",
+    "updatedAtTs": 1797345980,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797345666,
-        11029
+        1797345980,
+        10758
       ],
       "peak24h": [
         1797343287,
         11491
       ],
       "peak48h": [
-        1797172874,
-        13704
+        1797173476,
+        13395
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797172874,
-          13704
-        ],
-        [
-          1797173169,
-          13395
-        ],
         [
           1797173476,
           13395
@@ -2336,6 +2328,10 @@
         [
           1797345666,
           11029
+        ],
+        [
+          1797345980,
+          10758
         ]
       ],
       "hourlyPeak": [
@@ -5410,6 +5406,6 @@
       ]
     }
   },
-  "peak48h": 13704,
-  "peak48hAt": "2026-12-13T14:41:14.000Z"
+  "peak48h": 13395,
+  "peak48hAt": "2026-12-13T14:51:16.000Z"
 }

@@ -3,16 +3,16 @@
   "appid": "3834090",
   "steamAppid": 3834090,
   "name": "YAPYAP",
-  "players": 357,
+  "players": 351,
   "allTimePeak": 14775,
   "peak24h": 357,
   "peak24hAt": "2026-12-15T14:41:06.000Z",
-  "updatedAt": "2026-12-15T14:41:06.492Z",
+  "updatedAt": "2026-12-15T14:46:20.211Z",
   "img_url": "2026/01/yapyap-custom-cover-art-image.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T14:41:06.492Z",
-    "updatedAtTs": 1797345666,
+    "updatedAt": "2026-12-15T14:46:20.211Z",
+    "updatedAtTs": 1797345980,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797345666,
-        357
+        1797345980,
+        351
       ],
       "peak24h": [
         1797345666,
         357
       ],
       "peak48h": [
-        1797172874,
+        1797173476,
         519
       ],
       "allTimePeak": [
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797172874,
-          519
-        ],
-        [
-          1797173169,
-          509
-        ],
         [
           1797173476,
           519
@@ -2336,6 +2328,10 @@
         [
           1797345666,
           357
+        ],
+        [
+          1797345980,
+          351
         ]
       ],
       "hourlyPeak": [
@@ -5367,5 +5363,5 @@
     }
   },
   "peak48h": 519,
-  "peak48hAt": "2026-12-13T14:41:14.000Z"
+  "peak48hAt": "2026-12-13T14:51:16.000Z"
 }
