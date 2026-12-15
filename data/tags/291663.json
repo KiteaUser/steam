@@ -3,16 +3,16 @@
   "appid": "758330",
   "steamAppid": 758330,
   "name": "Shenmue",
-  "players": 24,
+  "players": 22,
   "allTimePeak": 1554,
   "peak24h": 31,
   "peak24hAt": "2026-12-14T22:51:19.000Z",
-  "updatedAt": "2026-12-15T22:31:25.681Z",
+  "updatedAt": "2026-12-15T22:36:11.053Z",
   "img_url": "2024/12/mixcollage-18-dec-2024-02-06-am-564.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T22:31:25.681Z",
-    "updatedAtTs": 1797373885,
+    "updatedAt": "2026-12-15T22:36:11.053Z",
+    "updatedAtTs": 1797374171,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797373885,
-        24
+        1797374171,
+        22
       ],
       "peak24h": [
         1797288679,
         31
       ],
       "peak48h": [
-        1797201355,
+        1797201667,
         35
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797201355,
-          35
-        ],
         [
           1797201667,
           35
@@ -2340,6 +2336,10 @@
         [
           1797373885,
           24
+        ],
+        [
+          1797374171,
+          22
         ]
       ],
       "hourlyPeak": [
@@ -5731,5 +5731,5 @@
     }
   },
   "peak48h": 35,
-  "peak48hAt": "2026-12-13T22:35:55.000Z"
+  "peak48hAt": "2026-12-13T22:41:07.000Z"
 }
