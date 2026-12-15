@@ -3,16 +3,16 @@
   "appid": "204300",
   "steamAppid": 204300,
   "name": "Awesomenauts",
-  "players": 54,
+  "players": 47,
   "allTimePeak": 12156,
   "peak24h": 64,
   "peak24hAt": "2026-12-15T20:41:05.000Z",
-  "updatedAt": "2026-12-15T21:21:24.365Z",
+  "updatedAt": "2026-12-15T21:26:05.257Z",
   "img_url": "2025/02/awesomenauts-tag-cover.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T21:21:24.365Z",
-    "updatedAtTs": 1797369684,
+    "updatedAt": "2026-12-15T21:26:05.257Z",
+    "updatedAtTs": 1797369965,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797369684,
-        54
+        1797369965,
+        47
       ],
       "peak24h": [
         1797367265,
         64
       ],
       "peak48h": [
-        1797197164,
-        71
+        1797281788,
+        65
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797197164,
-          71
-        ],
         [
           1797197477,
           63
@@ -2340,6 +2336,10 @@
         [
           1797369684,
           54
+        ],
+        [
+          1797369965,
+          47
         ]
       ],
       "hourlyPeak": [
@@ -6018,6 +6018,6 @@
       ]
     }
   },
-  "peak48h": 71,
-  "peak48hAt": "2026-12-13T21:26:04.000Z"
+  "peak48h": 65,
+  "peak48hAt": "2026-12-14T20:56:28.000Z"
 }
