@@ -3,16 +3,16 @@
   "appid": "3513350",
   "steamAppid": 3513350,
   "name": "Wuthering Waves",
-  "players": 6172,
+  "players": 6190,
   "allTimePeak": 49497,
   "peak24h": 7347,
   "peak24hAt": "2026-12-15T15:21:26.000Z",
-  "updatedAt": "2026-12-15T18:31:30.954Z",
+  "updatedAt": "2026-12-15T18:36:24.324Z",
   "img_url": "2024/12/mixcollage-25-dec-2024-03-54-am-8390.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T18:31:30.954Z",
-    "updatedAtTs": 1797359490,
+    "updatedAt": "2026-12-15T18:36:24.324Z",
+    "updatedAtTs": 1797359784,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797359490,
-        6172
+        1797359784,
+        6190
       ],
       "peak24h": [
         1797348086,
         7347
       ],
       "peak48h": [
-        1797186951,
-        8168
+        1797187265,
+        8018
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797186951,
-          8168
-        ],
         [
           1797187265,
           8018
@@ -2340,6 +2336,10 @@
         [
           1797359490,
           6172
+        ],
+        [
+          1797359784,
+          6190
         ]
       ],
       "hourlyPeak": [
@@ -5406,6 +5406,6 @@
       ]
     }
   },
-  "peak48h": 8168,
-  "peak48hAt": "2026-12-13T18:35:51.000Z"
+  "peak48h": 8018,
+  "peak48hAt": "2026-12-13T18:41:05.000Z"
 }

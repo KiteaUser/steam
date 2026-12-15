@@ -3,16 +3,16 @@
   "appid": "113400",
   "steamAppid": 113400,
   "name": "APB Reloaded",
-  "players": 172,
+  "players": 173,
   "allTimePeak": 11813,
   "peak24h": 197,
   "peak24hAt": "2026-12-14T18:41:08.000Z",
-  "updatedAt": "2026-12-15T18:31:30.954Z",
+  "updatedAt": "2026-12-15T18:36:24.324Z",
   "img_url": "2025/03/apb-reloaded-cover.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T18:31:30.954Z",
-    "updatedAtTs": 1797359490,
+    "updatedAt": "2026-12-15T18:36:24.324Z",
+    "updatedAtTs": 1797359784,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797359490,
-        172
+        1797359784,
+        173
       ],
       "peak24h": [
         1797273668,
         197
       ],
       "peak48h": [
-        1797186951,
+        1797187265,
         203
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797186951,
-          203
-        ],
         [
           1797187265,
           203
@@ -2332,6 +2328,10 @@
         [
           1797359490,
           172
+        ],
+        [
+          1797359784,
+          173
         ]
       ],
       "hourlyPeak": [
@@ -6015,5 +6015,5 @@
     }
   },
   "peak48h": 203,
-  "peak48hAt": "2026-12-13T18:35:51.000Z"
+  "peak48hAt": "2026-12-13T18:41:05.000Z"
 }
