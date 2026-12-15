@@ -3,16 +3,16 @@
   "appid": "1336490",
   "steamAppid": 1336490,
   "name": "Against the Storm",
-  "players": 1113,
+  "players": 1095,
   "allTimePeak": 12832,
   "peak24h": 1265,
   "peak24hAt": "2026-12-14T20:31:20.000Z",
-  "updatedAt": "2026-12-15T17:36:01.486Z",
+  "updatedAt": "2026-12-15T17:41:05.087Z",
   "img_url": "2024/12/mixcollage-07-dec-2024-08-47-am-9612.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T17:36:01.486Z",
-    "updatedAtTs": 1797356161,
+    "updatedAt": "2026-12-15T17:41:05.087Z",
+    "updatedAtTs": 1797356465,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797356161,
-        1113
+        1797356465,
+        1095
       ],
       "peak24h": [
         1797280280,
         1265
       ],
       "peak48h": [
-        1797183372,
-        1596
+        1797184280,
+        1578
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797183372,
-          1596
-        ],
-        [
-          1797183663,
-          1596
-        ],
         [
           1797183969,
           1574
@@ -2336,6 +2328,10 @@
         [
           1797356161,
           1113
+        ],
+        [
+          1797356465,
+          1095
         ]
       ],
       "hourlyPeak": [
@@ -5522,6 +5518,6 @@
       ]
     }
   },
-  "peak48h": 1596,
-  "peak48hAt": "2026-12-13T17:36:12.000Z"
+  "peak48h": 1578,
+  "peak48hAt": "2026-12-13T17:51:20.000Z"
 }
