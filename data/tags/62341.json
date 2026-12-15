@@ -7,12 +7,12 @@
   "allTimePeak": 27246,
   "peak24h": 69,
   "peak24hAt": "2026-12-15T12:26:04.000Z",
-  "updatedAt": "2026-12-15T18:41:13.704Z",
+  "updatedAt": "2026-12-15T18:46:22.474Z",
   "img_url": "2025/03/craftopia-cover.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T18:41:13.704Z",
-    "updatedAtTs": 1797360073,
+    "updatedAt": "2026-12-15T18:46:22.474Z",
+    "updatedAtTs": 1797360382,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,7 +23,7 @@
     },
     "summary": {
       "current": [
-        1797360073,
+        1797360382,
         59
       ],
       "peak24h": [
@@ -31,8 +31,8 @@
         69
       ],
       "peak48h": [
-        1797187567,
-        95
+        1797191168,
+        87
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797187567,
-          95
-        ],
         [
           1797187861,
           85
@@ -2335,6 +2331,10 @@
         ],
         [
           1797360073,
+          59
+        ],
+        [
+          1797360382,
           59
         ]
       ],
@@ -5626,6 +5626,6 @@
       ]
     }
   },
-  "peak48h": 95,
-  "peak48hAt": "2026-12-13T18:46:07.000Z"
+  "peak48h": 87,
+  "peak48hAt": "2026-12-13T19:46:08.000Z"
 }
