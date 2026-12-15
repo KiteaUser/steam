@@ -3,16 +3,16 @@
   "appid": "3183280",
   "steamAppid": 3183280,
   "name": "Game of Thrones: Kingsroad",
-  "players": 83,
+  "players": 82,
   "allTimePeak": 10727,
   "peak24h": 90,
   "peak24hAt": "2026-12-14T19:21:14.000Z",
-  "updatedAt": "2026-12-15T17:21:06.987Z",
+  "updatedAt": "2026-12-15T17:26:09.289Z",
   "img_url": "2025/01/mixcollage-21-jan-2025-08-49-am-3212.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T17:21:06.987Z",
-    "updatedAtTs": 1797355266,
+    "updatedAt": "2026-12-15T17:26:09.289Z",
+    "updatedAtTs": 1797355569,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797355266,
-        83
+        1797355569,
+        82
       ],
       "peak24h": [
         1797276074,
         90
       ],
       "peak48h": [
-        1797182471,
-        98
+        1797276074,
+        90
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797182471,
-          98
-        ],
-        [
-          1797182760,
-          97
-        ],
         [
           1797183077,
           86
@@ -2344,6 +2336,10 @@
         [
           1797355266,
           83
+        ],
+        [
+          1797355569,
+          82
         ]
       ],
       "hourlyPeak": [
@@ -5418,6 +5414,6 @@
       ]
     }
   },
-  "peak48h": 98,
-  "peak48hAt": "2026-12-13T17:21:11.000Z"
+  "peak48h": 90,
+  "peak48hAt": "2026-12-14T19:21:14.000Z"
 }
