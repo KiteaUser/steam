@@ -3,16 +3,16 @@
   "appid": "2406770",
   "steamAppid": 2406770,
   "name": "Bodycam",
-  "players": 3206,
+  "players": 3193,
   "allTimePeak": 38912,
   "peak24h": 3520,
   "peak24hAt": "2026-12-14T20:16:15.000Z",
-  "updatedAt": "2026-12-15T19:41:15.537Z",
+  "updatedAt": "2026-12-15T19:46:12.537Z",
   "img_url": "2025/02/mixcollage-13-feb-2025-05-51-am-4114.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T19:41:15.537Z",
-    "updatedAtTs": 1797363675,
+    "updatedAt": "2026-12-15T19:46:12.537Z",
+    "updatedAtTs": 1797363972,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797363675,
-        3206
+        1797363972,
+        3193
       ],
       "peak24h": [
         1797279375,
         3520
       ],
       "peak48h": [
-        1797191168,
-        4609
+        1797191472,
+        4575
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797191168,
-          4609
-        ],
         [
           1797191472,
           4575
@@ -2336,6 +2332,10 @@
         [
           1797363675,
           3206
+        ],
+        [
+          1797363972,
+          3193
         ]
       ],
       "hourlyPeak": [
@@ -5446,6 +5446,6 @@
       ]
     }
   },
-  "peak48h": 4609,
-  "peak48hAt": "2026-12-13T19:46:08.000Z"
+  "peak48h": 4575,
+  "peak48hAt": "2026-12-13T19:51:12.000Z"
 }
