@@ -3,16 +3,16 @@
   "appid": "881100",
   "steamAppid": 881100,
   "name": "Noita",
-  "players": 1591,
+  "players": 1558,
   "allTimePeak": 9256,
   "peak24h": 1721,
   "peak24hAt": "2026-12-15T15:41:11.000Z",
-  "updatedAt": "2026-12-15T20:46:02.461Z",
+  "updatedAt": "2026-12-15T20:51:08.211Z",
   "img_url": "2024/12/mixcollage-12-dec-2024-09-48-pm-2173.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T20:46:02.461Z",
-    "updatedAtTs": 1797367562,
+    "updatedAt": "2026-12-15T20:51:08.211Z",
+    "updatedAtTs": 1797367868,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797367562,
-        1591
+        1797367868,
+        1558
       ],
       "peak24h": [
         1797349271,
         1721
       ],
       "peak48h": [
-        1797194779,
+        1797195070,
         1809
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797194779,
-          1809
-        ],
         [
           1797195070,
           1809
@@ -2344,6 +2340,10 @@
         [
           1797367562,
           1591
+        ],
+        [
+          1797367868,
+          1558
         ]
       ],
       "hourlyPeak": [
@@ -5683,5 +5683,5 @@
     }
   },
   "peak48h": 1809,
-  "peak48hAt": "2026-12-13T20:46:19.000Z"
+  "peak48hAt": "2026-12-13T20:51:10.000Z"
 }
