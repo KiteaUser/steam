@@ -3,16 +3,16 @@
   "appid": "961200",
   "steamAppid": 961200,
   "name": "Predecessor",
-  "players": 2050,
+  "players": 1873,
   "allTimePeak": 7339,
   "peak24h": 2063,
   "peak24hAt": "2026-12-15T23:01:35.000Z",
-  "updatedAt": "2026-12-15T23:11:06.648Z",
+  "updatedAt": "2026-12-15T23:16:04.387Z",
   "img_url": "2024/11/mixcollage-24-nov-2024-06-54-pm-9956.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T23:11:06.648Z",
-    "updatedAtTs": 1797376266,
+    "updatedAt": "2026-12-15T23:16:04.387Z",
+    "updatedAtTs": 1797376564,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797376266,
-        2050
+        1797376564,
+        1873
       ],
       "peak24h": [
         1797375695,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797203468,
-          2001
-        ],
         [
           1797203771,
           2001
@@ -2344,6 +2340,10 @@
         [
           1797376266,
           2050
+        ],
+        [
+          1797376564,
+          1873
         ]
       ],
       "hourlyPeak": [
