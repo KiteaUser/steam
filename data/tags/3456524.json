@@ -3,16 +3,16 @@
   "appid": "511470",
   "steamAppid": 511470,
   "name": "Glass Masquerade",
-  "players": 2,
+  "players": 4,
   "allTimePeak": 29689,
   "peak24h": 19,
   "peak24hAt": "2026-12-15T13:11:10.000Z",
-  "updatedAt": "2026-12-15T18:16:21.176Z",
+  "updatedAt": "2026-12-15T18:21:18.726Z",
   "img_url": "2025/04/mixcollage-08-apr-2025-07-40-am-86.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T18:16:21.176Z",
-    "updatedAtTs": 1797358581,
+    "updatedAt": "2026-12-15T18:21:18.726Z",
+    "updatedAtTs": 1797358878,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797358581,
-        2
+        1797358878,
+        4
       ],
       "peak24h": [
         1797340270,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797186074,
-          10
-        ],
         [
           1797186366,
           11
@@ -2340,6 +2336,10 @@
         [
           1797358581,
           2
+        ],
+        [
+          1797358878,
+          4
         ]
       ],
       "hourlyPeak": [
