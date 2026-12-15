@@ -3,16 +3,16 @@
   "appid": "2198150",
   "steamAppid": 2198150,
   "name": "Tiny Glade",
-  "players": 235,
+  "players": 220,
   "allTimePeak": 10692,
   "peak24h": 236,
   "peak24hAt": "2026-12-15T18:26:12.000Z",
-  "updatedAt": "2026-12-15T20:26:15.765Z",
+  "updatedAt": "2026-12-15T20:31:32.320Z",
   "img_url": "2024/09/tiny-glade-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-15T20:26:15.765Z",
-    "updatedAtTs": 1797366375,
+    "updatedAt": "2026-12-15T20:31:32.320Z",
+    "updatedAtTs": 1797366692,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797366375,
-        235
+        1797366692,
+        220
       ],
       "peak24h": [
         1797359172,
         236
       ],
       "peak48h": [
-        1797193874,
-        308
+        1797194161,
+        296
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797193874,
-          308
-        ],
         [
           1797194161,
           296
@@ -2336,6 +2332,10 @@
         [
           1797366375,
           235
+        ],
+        [
+          1797366692,
+          220
         ]
       ],
       "hourlyPeak": [
@@ -5434,6 +5434,6 @@
       ]
     }
   },
-  "peak48h": 308,
-  "peak48hAt": "2026-12-13T20:31:14.000Z"
+  "peak48h": 296,
+  "peak48hAt": "2026-12-13T20:36:01.000Z"
 }
