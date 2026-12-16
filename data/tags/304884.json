@@ -3,16 +3,16 @@
   "appid": "626690",
   "steamAppid": 626690,
   "name": "Sword Art Online: Fatal Bullet",
-  "players": 32,
+  "players": 33,
   "allTimePeak": 21727,
   "peak24h": 70,
   "peak24hAt": "2026-12-15T18:01:40.000Z",
-  "updatedAt": "2026-12-16T04:01:45.693Z",
+  "updatedAt": "2026-12-16T04:06:11.503Z",
   "img_url": "2025/01/fatal-bullet.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-16T04:01:45.693Z",
-    "updatedAtTs": 1797393705,
+    "updatedAt": "2026-12-16T04:06:11.503Z",
+    "updatedAtTs": 1797393971,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797393705,
-        32
+        1797393971,
+        33
       ],
       "peak24h": [
         1797357700,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797221160,
-          62
-        ],
         [
           1797221464,
           60
@@ -2328,6 +2324,10 @@
         [
           1797393705,
           32
+        ],
+        [
+          1797393971,
+          33
         ]
       ],
       "hourlyPeak": [
