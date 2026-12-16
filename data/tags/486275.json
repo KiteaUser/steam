@@ -3,16 +3,16 @@
   "appid": "1669980",
   "steamAppid": 1669980,
   "name": "Volcano Princess",
-  "players": 525,
+  "players": 521,
   "allTimePeak": 31057,
   "peak24h": 534,
   "peak24hAt": "2026-12-16T14:46:36.000Z",
-  "updatedAt": "2026-12-16T14:56:03.607Z",
+  "updatedAt": "2026-12-16T15:02:50.063Z",
   "img_url": "2025/08/volcano-princess-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-16T14:56:03.607Z",
-    "updatedAtTs": 1797432963,
+    "updatedAt": "2026-12-16T15:02:50.063Z",
+    "updatedAtTs": 1797433370,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797432963,
-        525
+        1797433370,
+        521
       ],
       "peak24h": [
         1797432396,
         534
       ],
       "peak48h": [
-        1797260181,
+        1797260763,
         575
       ],
       "allTimePeak": [
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797260181,
-          575
-        ],
-        [
-          1797260500,
-          575
-        ],
         [
           1797260763,
           575
@@ -2332,13 +2324,13 @@
         [
           1797432963,
           525
+        ],
+        [
+          1797433370,
+          521
         ]
       ],
       "hourlyPeak": [
-        [
-          1794841200,
-          919
-        ],
         [
           1794844800,
           714
@@ -5022,6 +5014,10 @@
         [
           1797256800,
           590
+        ],
+        [
+          1797260400,
+          575
         ]
       ],
       "dailyPeak": [
@@ -5503,5 +5499,5 @@
     }
   },
   "peak48h": 575,
-  "peak48hAt": "2026-12-14T14:56:21.000Z"
+  "peak48hAt": "2026-12-14T15:06:03.000Z"
 }
