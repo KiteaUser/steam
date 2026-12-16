@@ -3,16 +3,16 @@
   "appid": "466240",
   "steamAppid": 466240,
   "name": "Deceit",
-  "players": 1,
+  "players": 4,
   "allTimePeak": 16923,
   "peak24h": 35,
-  "peak24hAt": "2026-12-15T12:46:01.000Z",
-  "updatedAt": "2026-12-16T12:41:10.422Z",
+  "peak24hAt": "2026-12-15T12:56:01.000Z",
+  "updatedAt": "2026-12-16T12:46:32.172Z",
   "img_url": "2025/02/mixcollage-24-feb-2025-12-53-am-2211.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-16T12:41:10.422Z",
-    "updatedAtTs": 1797424870,
+    "updatedAt": "2026-12-16T12:46:32.172Z",
+    "updatedAtTs": 1797425192,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,11 +23,11 @@
     },
     "summary": {
       "current": [
-        1797424870,
-        1
+        1797425192,
+        4
       ],
       "peak24h": [
-        1797338761,
+        1797339361,
         35
       ],
       "peak48h": [
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797252075,
-          19
-        ],
-        [
-          1797252373,
-          19
-        ],
         [
           1797252673,
           19
@@ -2248,6 +2240,10 @@
         [
           1797424870,
           1
+        ],
+        [
+          1797425192,
+          4
         ]
       ],
       "hourlyPeak": [
