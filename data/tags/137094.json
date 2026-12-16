@@ -3,16 +3,16 @@
   "appid": "1102190",
   "steamAppid": 1102190,
   "name": "Monster Train",
-  "players": 116,
+  "players": 129,
   "allTimePeak": 14073,
   "peak24h": 140,
   "peak24hAt": "2026-12-15T14:06:05.000Z",
-  "updatedAt": "2026-12-16T13:41:19.731Z",
+  "updatedAt": "2026-12-16T13:46:19.022Z",
   "img_url": "2024/12/mixcollage-11-dec-2024-06-11-pm-3015.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-16T13:41:19.731Z",
-    "updatedAtTs": 1797428479,
+    "updatedAt": "2026-12-16T13:46:19.022Z",
+    "updatedAtTs": 1797428779,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797428479,
-        116
+        1797428779,
+        129
       ],
       "peak24h": [
         1797343565,
         140
       ],
       "peak48h": [
-        1797255688,
-        141
+        1797256894,
+        140
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797255688,
-          141
-        ],
-        [
-          1797255976,
-          139
-        ],
         [
           1797256274,
           134
@@ -2344,6 +2336,10 @@
         [
           1797428479,
           116
+        ],
+        [
+          1797428779,
+          129
         ]
       ],
       "hourlyPeak": [
@@ -5033,7 +5029,7 @@
         ],
         [
           1797253200,
-          135
+          141
         ]
       ],
       "dailyPeak": [
@@ -5654,6 +5650,6 @@
       ]
     }
   },
-  "peak48h": 141,
-  "peak48hAt": "2026-12-14T13:41:28.000Z"
+  "peak48h": 140,
+  "peak48hAt": "2026-12-14T14:01:34.000Z"
 }
