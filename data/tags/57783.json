@@ -3,16 +3,16 @@
   "appid": "327030",
   "steamAppid": 327030,
   "name": "Worms WMD",
-  "players": 376,
+  "players": 375,
   "allTimePeak": 5122,
   "peak24h": 425,
   "peak24hAt": "2026-12-15T21:16:10.000Z",
-  "updatedAt": "2026-12-16T20:41:18.604Z",
+  "updatedAt": "2026-12-16T20:46:22.824Z",
   "img_url": "2025/02/worms-w-m-d.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-16T20:41:18.604Z",
-    "updatedAtTs": 1797453678,
+    "updatedAt": "2026-12-16T20:46:22.824Z",
+    "updatedAtTs": 1797453982,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797453678,
-        376
+        1797453982,
+        375
       ],
       "peak24h": [
         1797369370,
         425
       ],
       "peak48h": [
-        1797281180,
+        1797281475,
         495
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797281180,
-          495
-        ],
         [
           1797281475,
           495
@@ -2328,6 +2324,10 @@
         [
           1797453678,
           376
+        ],
+        [
+          1797453982,
+          375
         ]
       ],
       "hourlyPeak": [
@@ -5017,7 +5017,7 @@
         ],
         [
           1797278400,
-          490
+          495
         ]
       ],
       "dailyPeak": [
@@ -5839,5 +5839,5 @@
     }
   },
   "peak48h": 495,
-  "peak48hAt": "2026-12-14T20:46:20.000Z"
+  "peak48hAt": "2026-12-14T20:51:15.000Z"
 }
