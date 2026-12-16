@@ -3,16 +3,16 @@
   "appid": "438740",
   "steamAppid": 438740,
   "name": "Friday the 13th: The Game",
-  "players": 10,
+  "players": 14,
   "allTimePeak": 16096,
-  "peak24h": 12,
-  "peak24hAt": "2026-12-16T13:51:11.000Z",
-  "updatedAt": "2026-12-16T17:21:16.585Z",
+  "peak24h": 14,
+  "peak24hAt": "2026-12-16T17:26:04.000Z",
+  "updatedAt": "2026-12-16T17:26:04.793Z",
   "img_url": "",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-16T17:21:16.585Z",
-    "updatedAtTs": 1797441676,
+    "updatedAt": "2026-12-16T17:26:04.793Z",
+    "updatedAtTs": 1797441964,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797441676,
-        10
+        1797441964,
+        14
       ],
       "peak24h": [
-        1797429071,
-        12
+        1797441964,
+        14
       ],
       "peak48h": [
-        1797429071,
-        12
+        1797441964,
+        14
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797268878,
-          5
-        ],
-        [
-          1797269163,
-          5
-        ],
         [
           1797269498,
           8
@@ -2296,6 +2288,10 @@
         [
           1797441676,
           10
+        ],
+        [
+          1797441964,
+          14
         ]
       ],
       "hourlyPeak": [
@@ -5798,6 +5794,6 @@
       ]
     }
   },
-  "peak48h": 12,
-  "peak48hAt": "2026-12-16T13:51:11.000Z"
+  "peak48h": 14,
+  "peak48hAt": "2026-12-16T17:26:04.000Z"
 }
