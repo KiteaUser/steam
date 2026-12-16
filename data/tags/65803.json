@@ -3,16 +3,16 @@
   "appid": "581320",
   "steamAppid": 581320,
   "name": "Insurgency: Sandstorm",
-  "players": 806,
+  "players": 798,
   "allTimePeak": 14606,
   "peak24h": 862,
   "peak24hAt": "2026-12-16T19:21:49.000Z",
-  "updatedAt": "2026-12-16T20:16:11.096Z",
+  "updatedAt": "2026-12-16T20:21:35.061Z",
   "img_url": "2025/02/insurgency-sandstorm-tag-cover.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-16T20:16:11.096Z",
-    "updatedAtTs": 1797452171,
+    "updatedAt": "2026-12-16T20:21:35.061Z",
+    "updatedAtTs": 1797452495,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797452171,
-        806
+        1797452495,
+        798
       ],
       "peak24h": [
         1797448909,
         862
       ],
       "peak48h": [
-        1797279695,
-        888
+        1797279968,
+        880
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797279375,
-          880
-        ],
-        [
-          1797279695,
-          888
-        ],
         [
           1797279968,
           880
@@ -2336,6 +2328,10 @@
         [
           1797452171,
           806
+        ],
+        [
+          1797452495,
+          798
         ]
       ],
       "hourlyPeak": [
@@ -5025,7 +5021,7 @@
         ],
         [
           1797278400,
-          873
+          888
         ]
       ],
       "dailyPeak": [
@@ -5714,6 +5710,6 @@
       ]
     }
   },
-  "peak48h": 888,
-  "peak48hAt": "2026-12-14T20:21:35.000Z"
+  "peak48h": 880,
+  "peak48hAt": "2026-12-14T20:26:08.000Z"
 }
