@@ -3,16 +3,16 @@
   "appid": "863550",
   "steamAppid": 863550,
   "name": "HITMAN 2",
-  "players": 120,
+  "players": 122,
   "allTimePeak": 361001,
   "peak24h": 141,
   "peak24hAt": "2026-12-15T15:56:05.000Z",
-  "updatedAt": "2026-12-16T14:31:30.951Z",
+  "updatedAt": "2026-12-16T14:36:09.745Z",
   "img_url": "2024/12/mixcollage-09-dec-2024-10-20-am-6773.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-16T14:31:30.951Z",
-    "updatedAtTs": 1797431490,
+    "updatedAt": "2026-12-16T14:36:09.745Z",
+    "updatedAtTs": 1797431769,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797431490,
-        120
+        1797431769,
+        122
       ],
       "peak24h": [
         1797350165,
         141
       ],
       "peak48h": [
-        1797258703,
+        1797350165,
         141
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797258703,
-          141
-        ],
         [
           1797259027,
           140
@@ -2328,6 +2324,10 @@
         [
           1797431490,
           120
+        ],
+        [
+          1797431769,
+          122
         ]
       ],
       "hourlyPeak": [
@@ -5711,5 +5711,5 @@
     }
   },
   "peak48h": 141,
-  "peak48hAt": "2026-12-14T14:31:43.000Z"
+  "peak48hAt": "2026-12-15T15:56:05.000Z"
 }

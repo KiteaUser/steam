@@ -3,16 +3,16 @@
   "appid": "1876890",
   "steamAppid": 1876890,
   "name": "Wandering Sword",
-  "players": 3012,
+  "players": 3013,
   "allTimePeak": 22824,
   "peak24h": 3204,
   "peak24hAt": "2026-12-15T14:36:19.000Z",
-  "updatedAt": "2026-12-16T14:31:30.951Z",
+  "updatedAt": "2026-12-16T14:36:09.745Z",
   "img_url": "2024/11/mixcollage-30-nov-2024-08-31-am-8031.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-16T14:31:30.951Z",
-    "updatedAtTs": 1797431490,
+    "updatedAt": "2026-12-16T14:36:09.745Z",
+    "updatedAtTs": 1797431769,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797431490,
-        3012
+        1797431769,
+        3013
       ],
       "peak24h": [
         1797345379,
         3204
       ],
       "peak48h": [
-        1797258703,
-        3305
+        1797259274,
+        3282
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797258703,
-          3305
-        ],
         [
           1797259027,
           3245
@@ -2344,6 +2340,10 @@
         [
           1797431490,
           3012
+        ],
+        [
+          1797431769,
+          3013
         ]
       ],
       "hourlyPeak": [
@@ -5494,6 +5494,6 @@
       ]
     }
   },
-  "peak48h": 3305,
-  "peak48hAt": "2026-12-14T14:31:43.000Z"
+  "peak48h": 3282,
+  "peak48hAt": "2026-12-14T14:41:14.000Z"
 }
