@@ -3,16 +3,16 @@
   "appid": "2707930",
   "steamAppid": 2707930,
   "name": "Palia",
-  "players": 5033,
+  "players": 5016,
   "allTimePeak": 24104,
   "peak24h": 5454,
   "peak24hAt": "2026-12-15T20:11:10.000Z",
-  "updatedAt": "2026-12-16T19:36:15.549Z",
+  "updatedAt": "2026-12-16T19:41:11.932Z",
   "img_url": "2024/12/mixcollage-04-dec-2024-07-31-pm-5624.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-16T19:36:15.549Z",
-    "updatedAtTs": 1797449775,
+    "updatedAt": "2026-12-16T19:41:11.932Z",
+    "updatedAtTs": 1797450071,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797449775,
-        5033
+        1797450071,
+        5016
       ],
       "peak24h": [
         1797365470,
         5454
       ],
       "peak48h": [
-        1797277271,
+        1797277577,
         5884
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797277271,
-          5884
-        ],
         [
           1797277577,
           5884
@@ -2336,6 +2332,10 @@
         [
           1797449775,
           5033
+        ],
+        [
+          1797450071,
+          5016
         ]
       ],
       "hourlyPeak": [
@@ -5463,5 +5463,5 @@
     }
   },
   "peak48h": 5884,
-  "peak48hAt": "2026-12-14T19:41:11.000Z"
+  "peak48hAt": "2026-12-14T19:46:17.000Z"
 }
