@@ -3,16 +3,16 @@
   "appid": "2357570",
   "steamAppid": 2357570,
   "name": "Overwatch",
-  "players": 52697,
+  "players": 52780,
   "allTimePeak": 165651,
-  "peak24h": 54606,
-  "peak24hAt": "2026-12-15T02:41:16.000Z",
-  "updatedAt": "2026-12-16T02:36:19.547Z",
+  "peak24h": 54104,
+  "peak24hAt": "2026-12-15T02:46:12.000Z",
+  "updatedAt": "2026-12-16T02:41:23.053Z",
   "img_url": "2026/02/overwatch-formerly-overwatch-2-s1-conquest-tag-page-cover-art-1.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-16T02:36:19.547Z",
-    "updatedAtTs": 1797388579,
+    "updatedAt": "2026-12-16T02:41:23.053Z",
+    "updatedAtTs": 1797388883,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797388579,
-        52697
+        1797388883,
+        52780
       ],
       "peak24h": [
-        1797302476,
-        54606
+        1797302772,
+        54104
       ],
       "peak48h": [
-        1797216068,
+        1797216369,
         55286
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797216068,
-          55286
-        ],
         [
           1797216369,
           55286
@@ -2332,6 +2328,10 @@
         [
           1797388579,
           52697
+        ],
+        [
+          1797388883,
+          52780
         ]
       ],
       "hourlyPeak": [
@@ -5487,5 +5487,5 @@
     }
   },
   "peak48h": 55286,
-  "peak48hAt": "2026-12-14T02:41:08.000Z"
+  "peak48hAt": "2026-12-14T02:46:09.000Z"
 }
