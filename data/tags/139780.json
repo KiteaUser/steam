@@ -3,16 +3,16 @@
   "appid": "1364020",
   "steamAppid": 1364020,
   "name": "Boundary",
-  "players": 2,
+  "players": 3,
   "allTimePeak": 24840,
   "peak24h": 6,
   "peak24hAt": "2026-12-16T03:16:10.000Z",
-  "updatedAt": "2026-12-16T11:16:16.915Z",
+  "updatedAt": "2026-12-16T11:21:27.219Z",
   "img_url": "2024/12/mixcollage-02-dec-2024-01-18-pm-6337.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-16T11:16:16.915Z",
-    "updatedAtTs": 1797419776,
+    "updatedAt": "2026-12-16T11:21:27.219Z",
+    "updatedAtTs": 1797420087,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797419776,
-        2
+        1797420087,
+        3
       ],
       "peak24h": [
         1797390970,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797246980,
-          1
-        ],
-        [
-          1797247268,
-          1
-        ],
         [
           1797247558,
           1
@@ -2340,6 +2332,10 @@
         [
           1797419776,
           2
+        ],
+        [
+          1797420087,
+          3
         ]
       ],
       "hourlyPeak": [
