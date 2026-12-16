@@ -3,16 +3,16 @@
   "appid": "1134570",
   "steamAppid": 1134570,
   "name": "F1 2021",
-  "players": 42,
+  "players": 47,
   "allTimePeak": 25575,
   "peak24h": 78,
   "peak24hAt": "2026-12-15T17:11:14.000Z",
-  "updatedAt": "2026-12-16T12:31:24.990Z",
+  "updatedAt": "2026-12-16T12:36:07.848Z",
   "img_url": "",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-16T12:31:24.990Z",
-    "updatedAtTs": 1797424284,
+    "updatedAt": "2026-12-16T12:36:07.848Z",
+    "updatedAtTs": 1797424567,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797424284,
-        42
+        1797424567,
+        47
       ],
       "peak24h": [
         1797354674,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797251489,
-          45
-        ],
-        [
-          1797251760,
-          45
-        ],
         [
           1797252075,
           46
@@ -2336,6 +2328,10 @@
         [
           1797424284,
           42
+        ],
+        [
+          1797424567,
+          47
         ]
       ],
       "hourlyPeak": [
