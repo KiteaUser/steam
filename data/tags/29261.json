@@ -3,16 +3,16 @@
   "appid": "48000",
   "steamAppid": 48000,
   "name": "LIMBO",
-  "players": 61,
+  "players": 60,
   "allTimePeak": 27466,
   "peak24h": 107,
   "peak24hAt": "2026-12-16T15:02:50.000Z",
-  "updatedAt": "2026-12-16T21:56:08.349Z",
+  "updatedAt": "2026-12-16T22:01:33.807Z",
   "img_url": "2025/03/limbo-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-16T21:56:08.349Z",
-    "updatedAtTs": 1797458168,
+    "updatedAt": "2026-12-16T22:01:33.807Z",
+    "updatedAtTs": 1797458493,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797458168,
-        61
+        1797458493,
+        60
       ],
       "peak24h": [
         1797433370,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797285686,
-          96
-        ],
         [
           1797285968,
           89
@@ -2336,13 +2332,13 @@
         [
           1797458168,
           61
+        ],
+        [
+          1797458493,
+          60
         ]
       ],
       "hourlyPeak": [
-        [
-          1794866400,
-          64
-        ],
         [
           1794870000,
           57
@@ -5026,6 +5022,10 @@
         [
           1797282000,
           113
+        ],
+        [
+          1797285600,
+          96
         ]
       ],
       "dailyPeak": [
