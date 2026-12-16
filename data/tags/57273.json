@@ -3,16 +3,16 @@
   "appid": "65800",
   "steamAppid": 65800,
   "name": "Dungeon Defenders",
-  "players": 230,
+  "players": 231,
   "allTimePeak": 21862,
   "peak24h": 237,
   "peak24hAt": "2026-12-16T03:21:23.000Z",
-  "updatedAt": "2026-12-16T21:06:14.958Z",
+  "updatedAt": "2026-12-16T21:11:16.087Z",
   "img_url": "2025/06/dungeon-defenders.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-16T21:06:14.958Z",
-    "updatedAtTs": 1797455174,
+    "updatedAt": "2026-12-16T21:11:16.087Z",
+    "updatedAtTs": 1797455476,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797455174,
-        230
+        1797455476,
+        231
       ],
       "peak24h": [
         1797391283,
         237
       ],
       "peak48h": [
-        1797282670,
-        266
+        1797282974,
+        258
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797282375,
-          258
-        ],
-        [
-          1797282670,
-          266
-        ],
         [
           1797282974,
           258
@@ -2344,6 +2336,10 @@
         [
           1797455174,
           230
+        ],
+        [
+          1797455476,
+          231
         ]
       ],
       "hourlyPeak": [
@@ -6030,6 +6026,6 @@
       ]
     }
   },
-  "peak48h": 266,
-  "peak48hAt": "2026-12-14T21:11:10.000Z"
+  "peak48h": 258,
+  "peak48hAt": "2026-12-14T21:16:14.000Z"
 }
