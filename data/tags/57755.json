@@ -5,14 +5,14 @@
   "name": "Tyranny",
   "players": 42,
   "allTimePeak": 15792,
-  "peak24h": 59,
-  "peak24hAt": "2026-12-15T21:11:19.000Z",
-  "updatedAt": "2026-12-16T21:11:16.087Z",
+  "peak24h": 54,
+  "peak24hAt": "2026-12-15T21:21:24.000Z",
+  "updatedAt": "2026-12-16T21:16:15.043Z",
   "img_url": "2024/12/mixcollage-13-dec-2024-12-21-am-8907.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-16T21:11:16.087Z",
-    "updatedAtTs": 1797455476,
+    "updatedAt": "2026-12-16T21:16:15.043Z",
+    "updatedAtTs": 1797455775,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,12 +23,12 @@
     },
     "summary": {
       "current": [
-        1797455476,
+        1797455775,
         42
       ],
       "peak24h": [
-        1797369079,
-        59
+        1797369684,
+        54
       ],
       "peak48h": [
         1797366985,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797282974,
-          53
-        ],
         [
           1797283267,
           55
@@ -2331,6 +2327,10 @@
         ],
         [
           1797455476,
+          42
+        ],
+        [
+          1797455775,
           42
         ]
       ],
