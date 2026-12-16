@@ -3,16 +3,16 @@
   "appid": "289070",
   "steamAppid": 289070,
   "name": "Sid Meier's Civilization VI",
-  "players": 30608,
+  "players": 30512,
   "allTimePeak": 162657,
-  "peak24h": 31008,
-  "peak24hAt": "2026-12-15T14:51:07.000Z",
-  "updatedAt": "2026-12-16T14:46:36.886Z",
+  "peak24h": 30886,
+  "peak24hAt": "2026-12-15T14:56:15.000Z",
+  "updatedAt": "2026-12-16T14:51:25.068Z",
   "img_url": "2024/12/mixcollage-12-dec-2024-10-48-am-2414.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-16T14:46:36.886Z",
-    "updatedAtTs": 1797432396,
+    "updatedAt": "2026-12-16T14:51:25.068Z",
+    "updatedAtTs": 1797432685,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797432396,
-        30608
+        1797432685,
+        30512
       ],
       "peak24h": [
-        1797346267,
-        31008
+        1797346575,
+        30886
       ],
       "peak48h": [
-        1797259871,
-        31453
+        1797260500,
+        31305
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797259871,
-          31453
-        ],
         [
           1797260181,
           31160
@@ -2332,6 +2328,10 @@
         [
           1797432396,
           30608
+        ],
+        [
+          1797432685,
+          30512
         ]
       ],
       "hourlyPeak": [
@@ -5814,6 +5814,6 @@
       ]
     }
   },
-  "peak48h": 31453,
-  "peak48hAt": "2026-12-14T14:51:11.000Z"
+  "peak48h": 31305,
+  "peak48hAt": "2026-12-14T15:01:40.000Z"
 }

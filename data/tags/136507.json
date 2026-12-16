@@ -3,16 +3,16 @@
   "appid": "203160",
   "steamAppid": 203160,
   "name": "Tomb Raider",
-  "players": 1212,
+  "players": 1182,
   "allTimePeak": 89538,
-  "peak24h": 1266,
-  "peak24hAt": "2026-12-15T14:51:07.000Z",
-  "updatedAt": "2026-12-16T14:46:36.886Z",
+  "peak24h": 1251,
+  "peak24hAt": "2026-12-15T14:56:15.000Z",
+  "updatedAt": "2026-12-16T14:51:25.068Z",
   "img_url": "2025/01/tomb-raider.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-16T14:46:36.886Z",
-    "updatedAtTs": 1797432396,
+    "updatedAt": "2026-12-16T14:51:25.068Z",
+    "updatedAtTs": 1797432685,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797432396,
-        1212
+        1797432685,
+        1182
       ],
       "peak24h": [
-        1797346267,
-        1266
+        1797346575,
+        1251
       ],
       "peak48h": [
-        1797259871,
+        1797260500,
         1282
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797259871,
-          1282
-        ],
         [
           1797260181,
           1256
@@ -2336,6 +2332,10 @@
         [
           1797432396,
           1212
+        ],
+        [
+          1797432685,
+          1182
         ]
       ],
       "hourlyPeak": [
@@ -5991,5 +5991,5 @@
     }
   },
   "peak48h": 1282,
-  "peak48hAt": "2026-12-14T14:51:11.000Z"
+  "peak48hAt": "2026-12-14T15:01:40.000Z"
 }
