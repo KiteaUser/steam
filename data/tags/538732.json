@@ -3,16 +3,16 @@
   "appid": "2296990",
   "steamAppid": 2296990,
   "name": "We Were Here Expeditions: The FriendShip",
-  "players": 46,
+  "players": 41,
   "allTimePeak": 22392,
   "peak24h": 60,
   "peak24hAt": "2026-12-16T20:55:59.000Z",
-  "updatedAt": "2026-12-16T23:01:40.327Z",
+  "updatedAt": "2026-12-16T23:06:13.013Z",
   "img_url": "2024/12/mixcollage-12-dec-2024-12-03-pm-251-1.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-16T23:01:40.327Z",
-    "updatedAtTs": 1797462100,
+    "updatedAt": "2026-12-16T23:06:13.013Z",
+    "updatedAtTs": 1797462373,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797462100,
-        46
+        1797462373,
+        41
       ],
       "peak24h": [
         1797454559,
         60
       ],
       "peak48h": [
-        1797289310,
+        1797345980,
         71
       ],
       "allTimePeak": [
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797289310,
-          71
-        ],
-        [
-          1797289561,
-          63
-        ],
         [
           1797289888,
           57
@@ -2344,6 +2336,10 @@
         [
           1797462100,
           46
+        ],
+        [
+          1797462373,
+          41
         ]
       ],
       "hourlyPeak": [
@@ -5030,6 +5026,10 @@
         [
           1797285600,
           76
+        ],
+        [
+          1797289200,
+          71
         ]
       ],
       "dailyPeak": [
@@ -5491,5 +5491,5 @@
     }
   },
   "peak48h": 71,
-  "peak48hAt": "2026-12-14T23:01:50.000Z"
+  "peak48hAt": "2026-12-15T14:46:20.000Z"
 }
