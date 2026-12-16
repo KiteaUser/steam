@@ -3,16 +3,16 @@
   "appid": "343710",
   "steamAppid": 343710,
   "name": "KHOLAT",
-  "players": 5,
+  "players": 3,
   "allTimePeak": 275043,
   "peak24h": 7,
   "peak24hAt": "2026-12-16T12:46:32.000Z",
-  "updatedAt": "2026-12-16T17:51:27.020Z",
+  "updatedAt": "2026-12-16T17:56:15.721Z",
   "img_url": "2024/11/mixcollage-23-nov-2024-10-15-am-8326.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-16T17:51:27.020Z",
-    "updatedAtTs": 1797443487,
+    "updatedAt": "2026-12-16T17:56:15.721Z",
+    "updatedAtTs": 1797443775,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797443487,
-        5
+        1797443775,
+        3
       ],
       "peak24h": [
         1797425192,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797270972,
-          3
-        ],
         [
           1797271323,
           4
@@ -2156,6 +2152,10 @@
         [
           1797443487,
           5
+        ],
+        [
+          1797443775,
+          3
         ]
       ],
       "hourlyPeak": [
