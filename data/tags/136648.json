@@ -3,16 +3,16 @@
   "appid": "1252330",
   "steamAppid": 1252330,
   "name": "DEATHLOOP",
-  "players": 95,
+  "players": 102,
   "allTimePeak": 20094,
-  "peak24h": 99,
-  "peak24hAt": "2026-12-15T20:46:02.000Z",
-  "updatedAt": "2026-12-16T20:06:17.459Z",
+  "peak24h": 102,
+  "peak24hAt": "2026-12-16T20:11:17.000Z",
+  "updatedAt": "2026-12-16T20:11:17.670Z",
   "img_url": "2024/12/mixcollage-06-dec-2024-10-31-pm-5065.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-16T20:06:17.459Z",
-    "updatedAtTs": 1797451577,
+    "updatedAt": "2026-12-16T20:11:17.670Z",
+    "updatedAtTs": 1797451877,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797451577,
-        95
+        1797451877,
+        102
       ],
       "peak24h": [
-        1797367562,
-        99
+        1797451877,
+        102
       ],
       "peak48h": [
-        1797367562,
-        99
+        1797451877,
+        102
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797278782,
-          84
-        ],
         [
           1797279081,
           84
@@ -2332,6 +2328,10 @@
         [
           1797451577,
           95
+        ],
+        [
+          1797451877,
+          102
         ]
       ],
       "hourlyPeak": [
@@ -5021,7 +5021,7 @@
         ],
         [
           1797278400,
-          81
+          84
         ]
       ],
       "dailyPeak": [
@@ -5578,6 +5578,6 @@
       ]
     }
   },
-  "peak48h": 99,
-  "peak48hAt": "2026-12-15T20:46:02.000Z"
+  "peak48h": 102,
+  "peak48hAt": "2026-12-16T20:11:17.000Z"
 }

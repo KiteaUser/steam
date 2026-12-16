@@ -3,16 +3,16 @@
   "appid": "1063730",
   "steamAppid": 1063730,
   "name": "New World: Aeternum",
-  "players": 444,
+  "players": 438,
   "allTimePeak": 913634,
   "peak24h": 466,
   "peak24hAt": "2026-12-15T20:46:02.000Z",
-  "updatedAt": "2026-12-16T20:06:17.459Z",
+  "updatedAt": "2026-12-16T20:11:17.670Z",
   "img_url": "2024/12/mixcollage-10-dec-2024-07-41-pm-7737.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-16T20:06:17.459Z",
-    "updatedAtTs": 1797451577,
+    "updatedAt": "2026-12-16T20:11:17.670Z",
+    "updatedAtTs": 1797451877,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797451577,
-        444
+        1797451877,
+        438
       ],
       "peak24h": [
         1797367562,
         466
       ],
       "peak48h": [
-        1797278782,
+        1797367562,
         466
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797278782,
-          466
-        ],
         [
           1797279081,
           458
@@ -2336,6 +2332,10 @@
         [
           1797451577,
           444
+        ],
+        [
+          1797451877,
+          438
         ]
       ],
       "hourlyPeak": [
@@ -5025,7 +5025,7 @@
         ],
         [
           1797278400,
-          454
+          466
         ]
       ],
       "dailyPeak": [
@@ -5583,5 +5583,5 @@
     }
   },
   "peak48h": 466,
-  "peak48hAt": "2026-12-14T20:06:22.000Z"
+  "peak48hAt": "2026-12-15T20:46:02.000Z"
 }
