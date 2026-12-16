@@ -3,16 +3,16 @@
   "appid": "298110",
   "steamAppid": 298110,
   "name": "Far Cry 4",
-  "players": 1200,
+  "players": 1234,
   "allTimePeak": 16963,
   "peak24h": 1247,
   "peak24hAt": "2026-12-15T18:56:25.000Z",
-  "updatedAt": "2026-12-16T16:21:13.592Z",
+  "updatedAt": "2026-12-16T16:26:01.433Z",
   "img_url": "2024/12/mixcollage-03-dec-2024-10-32-pm-7511.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-16T16:21:13.592Z",
-    "updatedAtTs": 1797438073,
+    "updatedAt": "2026-12-16T16:26:01.433Z",
+    "updatedAtTs": 1797438361,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797438073,
-        1200
+        1797438361,
+        1234
       ],
       "peak24h": [
         1797360985,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797265275,
-          1196
-        ],
         [
           1797265576,
           1194
@@ -2332,6 +2328,10 @@
         [
           1797438073,
           1200
+        ],
+        [
+          1797438361,
+          1234
         ]
       ],
       "hourlyPeak": [
