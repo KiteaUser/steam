@@ -3,16 +3,16 @@
   "appid": "1113120",
   "steamAppid": 1113120,
   "name": "IXION",
-  "players": 295,
+  "players": 300,
   "allTimePeak": 17189,
   "peak24h": 321,
   "peak24hAt": "2026-12-17T20:51:14.000Z",
-  "updatedAt": "2026-12-17T22:06:00.494Z",
+  "updatedAt": "2026-12-17T22:11:38.131Z",
   "img_url": "2024/12/mixcollage-08-dec-2024-07-39-am-5233.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-17T22:06:00.494Z",
-    "updatedAtTs": 1797545160,
+    "updatedAt": "2026-12-17T22:11:38.131Z",
+    "updatedAtTs": 1797545498,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797545160,
-        295
+        1797545498,
+        300
       ],
       "peak24h": [
         1797540674,
         321
       ],
       "peak48h": [
-        1797372368,
-        334
+        1797448909,
+        331
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797372368,
-          334
-        ],
-        [
-          1797372673,
-          334
-        ],
         [
           1797372995,
           320
@@ -2344,6 +2336,10 @@
         [
           1797545160,
           295
+        ],
+        [
+          1797545498,
+          300
         ]
       ],
       "hourlyPeak": [
@@ -5534,6 +5530,6 @@
       ]
     }
   },
-  "peak48h": 334,
-  "peak48hAt": "2026-12-15T22:06:08.000Z"
+  "peak48h": 331,
+  "peak48hAt": "2026-12-16T19:21:49.000Z"
 }
