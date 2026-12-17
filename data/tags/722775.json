@@ -3,16 +3,16 @@
   "appid": "1040200",
   "steamAppid": 1040200,
   "name": "Crime Scene Cleaner",
-  "players": 780,
+  "players": 789,
   "allTimePeak": 13577,
   "peak24h": 817,
   "peak24hAt": "2026-12-16T14:51:25.000Z",
-  "updatedAt": "2026-12-17T13:41:26.701Z",
+  "updatedAt": "2026-12-17T13:46:17.774Z",
   "img_url": "2024/12/mixcollage-27-dec-2024-02-16-am-8110.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-17T13:41:26.701Z",
-    "updatedAtTs": 1797514886,
+    "updatedAt": "2026-12-17T13:46:17.774Z",
+    "updatedAtTs": 1797515177,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797514886,
-        780
+        1797515177,
+        789
       ],
       "peak24h": [
         1797432685,
         817
       ],
       "peak48h": [
-        1797342367,
-        872
+        1797342677,
+        870
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797342367,
-          872
-        ],
         [
           1797342677,
           870
@@ -2336,6 +2332,10 @@
         [
           1797514886,
           780
+        ],
+        [
+          1797515177,
+          789
         ]
       ],
       "hourlyPeak": [
@@ -5025,7 +5025,7 @@
         ],
         [
           1797339600,
-          867
+          872
         ]
       ],
       "dailyPeak": [
@@ -5446,6 +5446,6 @@
       ]
     }
   },
-  "peak48h": 872,
-  "peak48hAt": "2026-12-15T13:46:07.000Z"
+  "peak48h": 870,
+  "peak48hAt": "2026-12-15T13:51:17.000Z"
 }
