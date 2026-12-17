@@ -3,16 +3,16 @@
   "appid": "2397300",
   "steamAppid": 2397300,
   "name": "Half Sword",
-  "players": 1027,
+  "players": 1013,
   "allTimePeak": 21604,
   "peak24h": 1068,
   "peak24hAt": "2026-12-16T22:21:21.000Z",
-  "updatedAt": "2026-12-17T20:26:06.310Z",
+  "updatedAt": "2026-12-17T20:31:23.558Z",
   "img_url": "2026/01/half-sword-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-17T20:26:06.310Z",
-    "updatedAtTs": 1797539166,
+    "updatedAt": "2026-12-17T20:31:23.558Z",
+    "updatedAtTs": 1797539483,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797539166,
-        1027
+        1797539483,
+        1013
       ],
       "peak24h": [
         1797459681,
         1068
       ],
       "peak48h": [
-        1797366375,
+        1797366692,
         1103
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797366375,
-          1103
-        ],
         [
           1797366692,
           1103
@@ -2336,6 +2332,10 @@
         [
           1797539166,
           1027
+        ],
+        [
+          1797539483,
+          1013
         ]
       ],
       "hourlyPeak": [
@@ -5025,7 +5025,7 @@
         ],
         [
           1797364800,
-          1076
+          1103
         ]
       ],
       "dailyPeak": [
@@ -5375,5 +5375,5 @@
     }
   },
   "peak48h": 1103,
-  "peak48hAt": "2026-12-15T20:26:15.000Z"
+  "peak48hAt": "2026-12-15T20:31:32.000Z"
 }

@@ -3,16 +3,16 @@
   "appid": "3354750",
   "steamAppid": 3354750,
   "name": "skate",
-  "players": 2009,
+  "players": 2025,
   "allTimePeak": 134901,
   "peak24h": 2171,
-  "peak24hAt": "2026-12-16T20:26:23.000Z",
-  "updatedAt": "2026-12-17T20:26:06.310Z",
+  "peak24hAt": "2026-12-16T20:36:04.000Z",
+  "updatedAt": "2026-12-17T20:31:23.558Z",
   "img_url": "2025/09/skate-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-17T20:26:06.310Z",
-    "updatedAtTs": 1797539166,
+    "updatedAt": "2026-12-17T20:31:23.558Z",
+    "updatedAtTs": 1797539483,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797539166,
-        2009
+        1797539483,
+        2025
       ],
       "peak24h": [
-        1797452783,
+        1797453364,
         2171
       ],
       "peak48h": [
-        1797366375,
+        1797366692,
         2252
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797366375,
-          2252
-        ],
         [
           1797366692,
           2252
@@ -2336,6 +2332,10 @@
         [
           1797539166,
           2009
+        ],
+        [
+          1797539483,
+          2025
         ]
       ],
       "hourlyPeak": [
@@ -5395,5 +5395,5 @@
     }
   },
   "peak48h": 2252,
-  "peak48hAt": "2026-12-15T20:26:15.000Z"
+  "peak48hAt": "2026-12-15T20:31:32.000Z"
 }
