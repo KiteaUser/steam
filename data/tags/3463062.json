@@ -3,16 +3,16 @@
   "appid": "3065800",
   "steamAppid": 3065800,
   "name": "Marathon",
-  "players": 17505,
+  "players": 17339,
   "allTimePeak": 88337,
   "peak24h": 22175,
-  "peak24hAt": "2026-12-16T03:41:11.000Z",
-  "updatedAt": "2026-12-17T03:36:09.782Z",
+  "peak24hAt": "2026-12-16T03:46:09.000Z",
+  "updatedAt": "2026-12-17T03:41:22.302Z",
   "img_url": "2026/01/marathon-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-17T03:36:09.782Z",
-    "updatedAtTs": 1797478569,
+    "updatedAt": "2026-12-17T03:41:22.302Z",
+    "updatedAtTs": 1797478882,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797478569,
-        17505
+        1797478882,
+        17339
       ],
       "peak24h": [
-        1797392471,
+        1797392769,
         22175
       ],
       "peak48h": [
-        1797306068,
-        22925
+        1797306362,
+        22886
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797306068,
-          22925
-        ],
         [
           1797306362,
           22886
@@ -2332,6 +2328,10 @@
         [
           1797478569,
           17505
+        ],
+        [
+          1797478882,
+          17339
         ]
       ],
       "hourlyPeak": [
@@ -5366,6 +5366,6 @@
       ]
     }
   },
-  "peak48h": 22925,
-  "peak48hAt": "2026-12-15T03:41:08.000Z"
+  "peak48h": 22886,
+  "peak48hAt": "2026-12-15T03:46:02.000Z"
 }
