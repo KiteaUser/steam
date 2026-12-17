@@ -3,16 +3,16 @@
   "appid": "629760",
   "steamAppid": 629760,
   "name": "MORDHAU",
-  "players": 491,
+  "players": 483,
   "allTimePeak": 60204,
   "peak24h": 501,
   "peak24hAt": "2026-12-17T19:31:33.000Z",
-  "updatedAt": "2026-12-17T20:36:13.919Z",
+  "updatedAt": "2026-12-17T20:41:04.555Z",
   "img_url": "2024/12/mixcollage-04-dec-2024-02-11-am-3947.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-17T20:36:13.919Z",
-    "updatedAtTs": 1797539773,
+    "updatedAt": "2026-12-17T20:41:04.555Z",
+    "updatedAtTs": 1797540064,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797539773,
-        491
+        1797540064,
+        483
       ],
       "peak24h": [
         1797535893,
         501
       ],
       "peak48h": [
-        1797366985,
-        502
+        1797535893,
+        501
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797366985,
-          502
-        ],
         [
           1797367265,
           491
@@ -2340,6 +2336,10 @@
         [
           1797539773,
           491
+        ],
+        [
+          1797540064,
+          483
         ]
       ],
       "hourlyPeak": [
@@ -5706,6 +5706,6 @@
       ]
     }
   },
-  "peak48h": 502,
-  "peak48hAt": "2026-12-15T20:36:25.000Z"
+  "peak48h": 501,
+  "peak48hAt": "2026-12-17T19:31:33.000Z"
 }
