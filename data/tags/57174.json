@@ -3,16 +3,16 @@
   "appid": "44350",
   "steamAppid": 44350,
   "name": "GRID 2",
-  "players": 32,
+  "players": 38,
   "allTimePeak": 27339,
   "peak24h": 54,
-  "peak24hAt": "2026-12-16T19:16:35.000Z",
-  "updatedAt": "2026-12-17T19:16:20.624Z",
+  "peak24hAt": "2026-12-16T19:21:49.000Z",
+  "updatedAt": "2026-12-17T19:21:09.039Z",
   "img_url": "2024/12/mixcollage-13-dec-2024-08-47-am-3707.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-17T19:16:20.624Z",
-    "updatedAtTs": 1797534980,
+    "updatedAt": "2026-12-17T19:21:09.039Z",
+    "updatedAtTs": 1797535269,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,11 +23,11 @@
     },
     "summary": {
       "current": [
-        1797534980,
-        32
+        1797535269,
+        38
       ],
       "peak24h": [
-        1797448595,
+        1797448909,
         54
       ],
       "peak48h": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797362466,
-          55
-        ],
         [
           1797362782,
           53
@@ -2344,6 +2340,10 @@
         [
           1797534980,
           32
+        ],
+        [
+          1797535269,
+          38
         ]
       ],
       "hourlyPeak": [
