@@ -3,16 +3,16 @@
   "appid": "2825860",
   "steamAppid": 2825860,
   "name": "The Sinking City 2",
-  "players": 60,
+  "players": 58,
   "allTimePeak": 950,
-  "peak24h": 62,
-  "peak24hAt": "2026-12-16T20:36:04.000Z",
-  "updatedAt": "2026-12-17T20:31:23.558Z",
+  "peak24h": 60,
+  "peak24hAt": "2026-12-17T20:31:23.000Z",
+  "updatedAt": "2026-12-17T20:36:13.919Z",
   "img_url": "2025/01/mixcollage-25-jan-2025-07-46-am-1401.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-17T20:31:23.558Z",
-    "updatedAtTs": 1797539483,
+    "updatedAt": "2026-12-17T20:36:13.919Z",
+    "updatedAtTs": 1797539773,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,12 +23,12 @@
     },
     "summary": {
       "current": [
-        1797539483,
-        60
+        1797539773,
+        58
       ],
       "peak24h": [
-        1797453364,
-        62
+        1797539483,
+        60
       ],
       "peak48h": [
         1797447366,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797366692,
-          68
-        ],
         [
           1797366985,
           70
@@ -2348,6 +2344,10 @@
         [
           1797539483,
           60
+        ],
+        [
+          1797539773,
+          58
         ]
       ],
       "hourlyPeak": [
