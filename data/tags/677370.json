@@ -3,16 +3,16 @@
   "appid": "1588550",
   "steamAppid": 1588550,
   "name": "Cairn",
-  "players": 760,
+  "players": 757,
   "allTimePeak": 14996,
   "peak24h": 864,
   "peak24hAt": "2026-12-17T14:16:34.000Z",
-  "updatedAt": "2026-12-17T15:21:15.882Z",
+  "updatedAt": "2026-12-17T15:26:57.121Z",
   "img_url": "2025/02/cairn-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-17T15:21:15.882Z",
-    "updatedAtTs": 1797520875,
+    "updatedAt": "2026-12-17T15:26:57.121Z",
+    "updatedAtTs": 1797521217,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797520875,
-        760
+        1797521217,
+        757
       ],
       "peak24h": [
         1797516994,
         864
       ],
       "peak48h": [
-        1797348086,
+        1797516994,
         864
       ],
       "allTimePeak": [
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797348086,
-          864
-        ],
-        [
-          1797348362,
-          823
-        ],
         [
           1797348683,
           823
@@ -2348,6 +2340,10 @@
         [
           1797520875,
           760
+        ],
+        [
+          1797521217,
+          757
         ]
       ],
       "hourlyPeak": [
@@ -5387,5 +5383,5 @@
     }
   },
   "peak48h": 864,
-  "peak48hAt": "2026-12-15T15:21:26.000Z"
+  "peak48hAt": "2026-12-17T14:16:34.000Z"
 }
