@@ -7,12 +7,12 @@
   "allTimePeak": 301322,
   "peak24h": 3526,
   "peak24hAt": "2026-12-16T14:16:26.000Z",
-  "updatedAt": "2026-12-17T14:06:12.829Z",
+  "updatedAt": "2026-12-17T14:11:26.514Z",
   "img_url": "2025/10/escape-from-duckov-tag-image.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-17T14:06:12.829Z",
-    "updatedAtTs": 1797516372,
+    "updatedAt": "2026-12-17T14:11:26.514Z",
+    "updatedAtTs": 1797516686,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,7 +23,7 @@
     },
     "summary": {
       "current": [
-        1797516372,
+        1797516686,
         3324
       ],
       "peak24h": [
@@ -31,8 +31,8 @@
         3526
       ],
       "peak48h": [
-        1797343873,
-        3812
+        1797344166,
+        3798
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797343873,
-          3812
-        ],
         [
           1797344166,
           3798
@@ -2323,6 +2319,10 @@
         ],
         [
           1797516372,
+          3324
+        ],
+        [
+          1797516686,
           3324
         ]
       ],
@@ -5378,6 +5378,6 @@
       ]
     }
   },
-  "peak48h": 3812,
-  "peak48hAt": "2026-12-15T14:11:13.000Z"
+  "peak48h": 3798,
+  "peak48hAt": "2026-12-15T14:16:06.000Z"
 }
