@@ -3,16 +3,16 @@
   "appid": "2825860",
   "steamAppid": 2825860,
   "name": "The Sinking City 2",
-  "players": 51,
+  "players": 52,
   "allTimePeak": 950,
   "peak24h": 71,
   "peak24hAt": "2026-12-16T18:56:06.000Z",
-  "updatedAt": "2026-12-17T16:51:12.724Z",
+  "updatedAt": "2026-12-17T16:56:18.121Z",
   "img_url": "2025/01/mixcollage-25-jan-2025-07-46-am-1401.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-17T16:51:12.724Z",
-    "updatedAtTs": 1797526272,
+    "updatedAt": "2026-12-17T16:56:18.121Z",
+    "updatedAtTs": 1797526578,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797526272,
-        51
+        1797526578,
+        52
       ],
       "peak24h": [
         1797447366,
         71
       ],
       "peak48h": [
-        1797353504,
-        73
+        1797447366,
+        71
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797353504,
-          73
-        ],
-        [
-          1797353778,
-          72
-        ],
         [
           1797354097,
           70
@@ -2348,6 +2340,10 @@
         [
           1797526272,
           51
+        ],
+        [
+          1797526578,
+          52
         ]
       ],
       "hourlyPeak": [
@@ -5037,7 +5033,7 @@
         ],
         [
           1797350400,
-          72
+          73
         ]
       ],
       "dailyPeak": [
@@ -5362,6 +5358,6 @@
       ]
     }
   },
-  "peak48h": 73,
-  "peak48hAt": "2026-12-15T16:51:44.000Z"
+  "peak48h": 71,
+  "peak48hAt": "2026-12-16T18:56:06.000Z"
 }
