@@ -3,16 +3,16 @@
   "appid": "3419430",
   "steamAppid": 3419430,
   "name": "Bongo Cat",
-  "players": 209225,
+  "players": 208642,
   "allTimePeak": 222794,
   "peak24h": 211267,
   "peak24hAt": "2026-12-17T14:36:08.000Z",
-  "updatedAt": "2026-12-17T15:26:57.121Z",
+  "updatedAt": "2026-12-17T15:31:25.733Z",
   "img_url": "2026/04/bongo-cat-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-17T15:26:57.121Z",
-    "updatedAtTs": 1797521217,
+    "updatedAt": "2026-12-17T15:31:25.733Z",
+    "updatedAtTs": 1797521485,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797521217,
-        209225
+        1797521485,
+        208642
       ],
       "peak24h": [
         1797518168,
         211267
       ],
       "peak48h": [
-        1797348683,
+        1797348957,
         212911
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797348683,
-          212911
-        ],
         [
           1797348957,
           212911
@@ -2340,6 +2336,10 @@
         [
           1797521217,
           209225
+        ],
+        [
+          1797521485,
+          208642
         ]
       ],
       "hourlyPeak": [
@@ -5423,5 +5423,5 @@
     }
   },
   "peak48h": 212911,
-  "peak48hAt": "2026-12-15T15:31:23.000Z"
+  "peak48hAt": "2026-12-15T15:35:57.000Z"
 }
