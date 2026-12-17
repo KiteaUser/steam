@@ -3,16 +3,16 @@
   "appid": "803330",
   "steamAppid": 803330,
   "name": "Destroy All Humans",
-  "players": 64,
+  "players": 63,
   "allTimePeak": 12423,
   "peak24h": 80,
   "peak24hAt": "2026-12-17T00:26:08.000Z",
-  "updatedAt": "2026-12-17T23:01:37.133Z",
+  "updatedAt": "2026-12-17T23:06:11.686Z",
   "img_url": "2024/11/mixcollage-28-nov-2024-05-58-pm-3653.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-17T23:01:37.133Z",
-    "updatedAtTs": 1797548497,
+    "updatedAt": "2026-12-17T23:06:11.686Z",
+    "updatedAtTs": 1797548771,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797548497,
-        64
+        1797548771,
+        63
       ],
       "peak24h": [
         1797467168,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797375970,
-          67
-        ],
         [
           1797376266,
           67
@@ -2344,6 +2340,10 @@
         [
           1797548497,
           64
+        ],
+        [
+          1797548771,
+          63
         ]
       ],
       "hourlyPeak": [
