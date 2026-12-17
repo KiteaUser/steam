@@ -3,16 +3,16 @@
   "appid": "241540",
   "steamAppid": 241540,
   "name": "State of Decay",
-  "players": 4,
+  "players": 3,
   "allTimePeak": 10079,
   "peak24h": 14,
   "peak24hAt": "2026-12-17T18:11:20.000Z",
-  "updatedAt": "2026-12-17T20:41:04.555Z",
+  "updatedAt": "2026-12-17T20:46:01.838Z",
   "img_url": "2024/12/mixcollage-12-dec-2024-11-57-pm-1263.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-17T20:41:04.555Z",
-    "updatedAtTs": 1797540064,
+    "updatedAt": "2026-12-17T20:46:01.838Z",
+    "updatedAtTs": 1797540361,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797540064,
-        4
+        1797540361,
+        3
       ],
       "peak24h": [
         1797531080,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797367265,
-          9
-        ],
         [
           1797367562,
           9
@@ -2348,6 +2344,10 @@
         [
           1797540064,
           4
+        ],
+        [
+          1797540361,
+          3
         ]
       ],
       "hourlyPeak": [
