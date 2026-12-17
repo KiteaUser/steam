@@ -3,16 +3,16 @@
   "appid": "365450",
   "steamAppid": 365450,
   "name": "Hacknet",
-  "players": 32,
+  "players": 31,
   "allTimePeak": 127640,
   "peak24h": 32,
   "peak24hAt": "2026-12-17T14:01:30.000Z",
-  "updatedAt": "2026-12-17T14:11:26.514Z",
+  "updatedAt": "2026-12-17T14:16:34.203Z",
   "img_url": "2025/04/mixcollage-05-apr-2025-09-45-am-920.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-17T14:11:26.514Z",
-    "updatedAtTs": 1797516686,
+    "updatedAt": "2026-12-17T14:16:34.203Z",
+    "updatedAtTs": 1797516994,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797516686,
-        32
+        1797516994,
+        31
       ],
       "peak24h": [
         1797516090,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797344166,
-          21
-        ],
         [
           1797344471,
           21
@@ -2340,6 +2336,10 @@
         [
           1797516686,
           32
+        ],
+        [
+          1797516994,
+          31
         ]
       ],
       "hourlyPeak": [
