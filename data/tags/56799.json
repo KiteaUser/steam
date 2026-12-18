@@ -3,16 +3,16 @@
   "appid": "102500",
   "steamAppid": 102500,
   "name": "Kingdoms of Amalur: Reckoning",
-  "players": 19,
+  "players": 17,
   "allTimePeak": 12800,
   "peak24h": 21,
   "peak24hAt": "2026-12-18T18:11:33.000Z",
-  "updatedAt": "2026-12-18T20:56:11.191Z",
+  "updatedAt": "2026-12-18T21:01:42.400Z",
   "img_url": "2024/12/mixcollage-11-dec-2024-08-35-am-306.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-18T20:56:11.191Z",
-    "updatedAtTs": 1797627371,
+    "updatedAt": "2026-12-18T21:01:42.400Z",
+    "updatedAtTs": 1797627702,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797627371,
-        19
+        1797627702,
+        17
       ],
       "peak24h": [
         1797617493,
         21
       ],
       "peak48h": [
-        1797454895,
+        1797617493,
         21
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797454895,
-          21
-        ],
         [
           1797455174,
           17
@@ -2312,13 +2308,13 @@
         [
           1797627371,
           19
+        ],
+        [
+          1797627702,
+          17
         ]
       ],
       "hourlyPeak": [
-        [
-          1795035600,
-          24
-        ],
         [
           1795039200,
           18
@@ -5002,6 +4998,10 @@
         [
           1797451200,
           24
+        ],
+        [
+          1797454800,
+          21
         ]
       ],
       "dailyPeak": [
@@ -6007,5 +6007,5 @@
     }
   },
   "peak48h": 21,
-  "peak48hAt": "2026-12-16T21:01:35.000Z"
+  "peak48hAt": "2026-12-18T18:11:33.000Z"
 }
