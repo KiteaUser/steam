@@ -3,16 +3,16 @@
   "appid": "2647230",
   "steamAppid": 2647230,
   "name": "HoloParade",
-  "players": 1,
+  "players": 2,
   "allTimePeak": 11729,
   "peak24h": 2,
   "peak24hAt": "2026-12-18T08:16:19.000Z",
-  "updatedAt": "2026-12-18T21:46:16.555Z",
+  "updatedAt": "2026-12-18T21:51:36.044Z",
   "img_url": "2024/12/mixcollage-09-dec-2024-09-23-am-6767.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-18T21:46:16.555Z",
-    "updatedAtTs": 1797630376,
+    "updatedAt": "2026-12-18T21:51:36.044Z",
+    "updatedAtTs": 1797630696,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797630376,
-        1
+        1797630696,
+        2
       ],
       "peak24h": [
         1797581779,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797457874,
-          1
-        ],
         [
           1797458168,
           1
@@ -1012,6 +1008,10 @@
         [
           1797614480,
           1
+        ],
+        [
+          1797630696,
+          2
         ]
       ],
       "hourlyPeak": [
