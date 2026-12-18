@@ -3,16 +3,16 @@
   "appid": "903950",
   "steamAppid": 903950,
   "name": "Last Oasis",
-  "players": 35,
+  "players": 33,
   "allTimePeak": 33287,
-  "peak24h": 39,
-  "peak24hAt": "2026-12-17T16:07:00.000Z",
-  "updatedAt": "2026-12-18T16:06:11.815Z",
+  "peak24h": 37,
+  "peak24hAt": "2026-12-17T20:21:23.000Z",
+  "updatedAt": "2026-12-18T16:11:21.480Z",
   "img_url": "2025/04/last-oasis-game-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-18T16:06:11.815Z",
-    "updatedAtTs": 1797609971,
+    "updatedAt": "2026-12-18T16:11:21.480Z",
+    "updatedAtTs": 1797610281,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797609971,
-        35
+        1797610281,
+        33
       ],
       "peak24h": [
-        1797523620,
-        39
+        1797538883,
+        37
       ],
       "peak48h": [
-        1797437179,
+        1797437490,
         42
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797437179,
-          42
-        ],
         [
           1797437490,
           42
@@ -2336,6 +2332,10 @@
         [
           1797609971,
           35
+        ],
+        [
+          1797610281,
+          33
         ]
       ],
       "hourlyPeak": [
@@ -5663,5 +5663,5 @@
     }
   },
   "peak48h": 42,
-  "peak48hAt": "2026-12-16T16:06:19.000Z"
+  "peak48hAt": "2026-12-16T16:11:30.000Z"
 }
