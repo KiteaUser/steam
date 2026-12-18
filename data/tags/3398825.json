@@ -3,16 +3,16 @@
   "appid": "437220",
   "steamAppid": 437220,
   "name": "The Culling",
-  "players": 3,
+  "players": 6,
   "allTimePeak": 12995,
   "peak24h": 6,
   "peak24hAt": "2026-12-17T21:11:12.000Z",
-  "updatedAt": "2026-12-18T20:51:10.360Z",
+  "updatedAt": "2026-12-18T20:56:11.191Z",
   "img_url": "2025/01/mixcollage-31-jan-2025-10-13-am-5126.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-18T20:51:10.360Z",
-    "updatedAtTs": 1797627070,
+    "updatedAt": "2026-12-18T20:56:11.191Z",
+    "updatedAtTs": 1797627371,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797627070,
-        3
+        1797627371,
+        6
       ],
       "peak24h": [
         1797541872,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797454282,
-          1
-        ],
-        [
-          1797454559,
-          1
-        ],
         [
           1797454895,
           1
@@ -1028,6 +1020,10 @@
         [
           1797627070,
           3
+        ],
+        [
+          1797627371,
+          6
         ]
       ],
       "hourlyPeak": [
