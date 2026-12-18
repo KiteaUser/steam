@@ -3,16 +3,16 @@
   "appid": "3199170",
   "steamAppid": 3199170,
   "name": "BLOODSTRIKE",
-  "players": 2291,
+  "players": 2286,
   "allTimePeak": 7765,
   "peak24h": 4519,
   "peak24hAt": "2026-12-17T19:01:33.000Z",
-  "updatedAt": "2026-12-18T10:01:29.449Z",
+  "updatedAt": "2026-12-18T10:06:05.552Z",
   "img_url": "2024/11/mixcollage-18-nov-2024-01-06-pm-4341-1.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-18T10:01:29.449Z",
-    "updatedAtTs": 1797588089,
+    "updatedAt": "2026-12-18T10:06:05.552Z",
+    "updatedAtTs": 1797588365,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797588089,
-        2291
+        1797588365,
+        2286
       ],
       "peak24h": [
         1797534093,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797415300,
-          2723
-        ],
         [
           1797415583,
           2760
@@ -2344,6 +2340,10 @@
         [
           1797588089,
           2291
+        ],
+        [
+          1797588365,
+          2286
         ]
       ],
       "hourlyPeak": [
@@ -5029,6 +5029,10 @@
         ],
         [
           1797411600,
+          2723
+        ],
+        [
+          1797415200,
           2723
         ]
       ],

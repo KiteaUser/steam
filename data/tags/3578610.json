@@ -3,16 +3,16 @@
   "appid": "3669870",
   "steamAppid": 3669870,
   "name": "CONTROL Resonant",
-  "players": 866,
+  "players": 848,
   "allTimePeak": 42799,
   "peak24h": 1868,
   "peak24hAt": "2026-12-17T21:01:45.000Z",
-  "updatedAt": "2026-12-18T10:01:29.449Z",
+  "updatedAt": "2026-12-18T10:06:05.552Z",
   "img_url": "2025/12/control-resonant-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-18T10:01:29.449Z",
-    "updatedAtTs": 1797588089,
+    "updatedAt": "2026-12-18T10:06:05.552Z",
+    "updatedAtTs": 1797588365,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797588089,
-        866
+        1797588365,
+        848
       ],
       "peak24h": [
         1797541305,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797415300,
-          880
-        ],
         [
           1797415583,
           884
@@ -2348,6 +2344,10 @@
         [
           1797588089,
           866
+        ],
+        [
+          1797588365,
+          848
         ]
       ],
       "hourlyPeak": [
@@ -5033,6 +5033,10 @@
         ],
         [
           1797411600,
+          880
+        ],
+        [
+          1797415200,
           880
         ]
       ],
