@@ -3,16 +3,16 @@
   "appid": "230410",
   "steamAppid": 230410,
   "name": "Warframe",
-  "players": 85089,
+  "players": 85015,
   "allTimePeak": 189837,
   "peak24h": 85089,
   "peak24hAt": "2026-12-18T14:46:25.000Z",
-  "updatedAt": "2026-12-18T14:46:25.640Z",
+  "updatedAt": "2026-12-18T14:51:27.573Z",
   "img_url": "2026/02/warframe-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-18T14:46:25.640Z",
-    "updatedAtTs": 1797605185,
+    "updatedAt": "2026-12-18T14:51:27.573Z",
+    "updatedAtTs": 1797605487,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797605185,
-        85089
+        1797605487,
+        85015
       ],
       "peak24h": [
         1797605185,
         85089
       ],
       "peak48h": [
-        1797432396,
+        1797432963,
         87169
       ],
       "allTimePeak": [
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797432396,
-          87169
-        ],
-        [
-          1797432685,
-          87169
-        ],
         [
           1797432963,
           87169
@@ -2336,6 +2328,10 @@
         [
           1797605185,
           85089
+        ],
+        [
+          1797605487,
+          85015
         ]
       ],
       "hourlyPeak": [
@@ -6007,5 +6003,5 @@
     }
   },
   "peak48h": 87169,
-  "peak48hAt": "2026-12-16T14:46:36.000Z"
+  "peak48hAt": "2026-12-16T14:56:03.000Z"
 }
