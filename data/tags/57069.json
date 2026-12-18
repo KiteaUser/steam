@@ -3,16 +3,16 @@
   "appid": "234650",
   "steamAppid": 234650,
   "name": "Shadowrun Returns",
-  "players": 16,
+  "players": 14,
   "allTimePeak": 24329,
   "peak24h": 20,
   "peak24hAt": "2026-12-17T17:41:06.000Z",
-  "updatedAt": "2026-12-18T00:31:20.193Z",
+  "updatedAt": "2026-12-18T00:36:06.509Z",
   "img_url": "2024/12/mixcollage-12-dec-2024-05-38-pm-3003.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-18T00:31:20.193Z",
-    "updatedAtTs": 1797553880,
+    "updatedAt": "2026-12-18T00:36:06.509Z",
+    "updatedAtTs": 1797554166,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797553880,
-        16
+        1797554166,
+        14
       ],
       "peak24h": [
         1797529266,
         20
       ],
       "peak48h": [
-        1797381085,
+        1797381672,
         24
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797381085,
-          24
-        ],
         [
           1797381377,
           23
@@ -2348,6 +2344,10 @@
         [
           1797553880,
           16
+        ],
+        [
+          1797554166,
+          14
         ]
       ],
       "hourlyPeak": [
@@ -5037,7 +5037,7 @@
         ],
         [
           1797379200,
-          22
+          24
         ]
       ],
       "dailyPeak": [
@@ -6011,5 +6011,5 @@
     }
   },
   "peak48h": 24,
-  "peak48hAt": "2026-12-16T00:31:25.000Z"
+  "peak48hAt": "2026-12-16T00:41:12.000Z"
 }
