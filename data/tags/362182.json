@@ -3,16 +3,16 @@
   "appid": "3659280",
   "steamAppid": 3659280,
   "name": "Off The Grid",
-  "players": 6023,
+  "players": 5885,
   "allTimePeak": 15247,
   "peak24h": 10952,
   "peak24hAt": "2026-12-17T19:56:08.000Z",
-  "updatedAt": "2026-12-18T05:26:14.266Z",
+  "updatedAt": "2026-12-18T05:31:20.566Z",
   "img_url": "2024/12/mixcollage-03-dec-2024-11-30-am-2899.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-18T05:26:14.266Z",
-    "updatedAtTs": 1797571574,
+    "updatedAt": "2026-12-18T05:31:20.566Z",
+    "updatedAtTs": 1797571880,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797571574,
-        6023
+        1797571880,
+        5885
       ],
       "peak24h": [
         1797537368,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797399074,
-          6127
-        ],
         [
           1797399360,
           6127
@@ -2336,6 +2332,10 @@
         [
           1797571574,
           6023
+        ],
+        [
+          1797571880,
+          5885
         ]
       ],
       "hourlyPeak": [
