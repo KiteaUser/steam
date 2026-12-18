@@ -3,16 +3,16 @@
   "appid": "241560",
   "steamAppid": 241560,
   "name": "The Crew",
-  "players": 1,
+  "players": 2,
   "allTimePeak": 12236,
   "peak24h": 8,
   "peak24hAt": "2026-12-18T02:16:29.000Z",
-  "updatedAt": "2026-12-18T10:56:01.296Z",
+  "updatedAt": "2026-12-18T11:01:52.320Z",
   "img_url": "2024/12/mixcollage-12-dec-2024-04-51-pm-2171.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-18T10:56:01.296Z",
-    "updatedAtTs": 1797591361,
+    "updatedAt": "2026-12-18T11:01:52.320Z",
+    "updatedAtTs": 1797591712,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797591361,
-        1
+        1797591712,
+        2
       ],
       "peak24h": [
         1797560189,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797418887,
-          4
-        ],
         [
           1797419224,
           3
@@ -2328,13 +2324,13 @@
         [
           1797591361,
           1
+        ],
+        [
+          1797591712,
+          2
         ]
       ],
       "hourlyPeak": [
-        [
-          1794999600,
-          4
-        ],
         [
           1795003200,
           5
@@ -5014,6 +5010,10 @@
         [
           1797415200,
           6
+        ],
+        [
+          1797418800,
+          4
         ]
       ],
       "dailyPeak": [
