@@ -3,16 +3,16 @@
   "appid": "236870",
   "steamAppid": 236870,
   "name": "HITMAN",
-  "players": 16,
+  "players": 20,
   "allTimePeak": 51689,
   "peak24h": 44,
   "peak24hAt": "2026-12-17T16:31:49.000Z",
-  "updatedAt": "2026-12-18T05:36:10.271Z",
+  "updatedAt": "2026-12-18T05:41:25.514Z",
   "img_url": "2024/12/mixcollage-23-dec-2024-10-09-pm-8518.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-18T05:36:10.271Z",
-    "updatedAtTs": 1797572170,
+    "updatedAt": "2026-12-18T05:41:25.514Z",
+    "updatedAtTs": 1797572485,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797572170,
-        16
+        1797572485,
+        20
       ],
       "peak24h": [
         1797525109,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797399669,
-          19
-        ],
         [
           1797399974,
           19
@@ -2344,6 +2340,10 @@
         [
           1797572170,
           16
+        ],
+        [
+          1797572485,
+          20
         ]
       ],
       "hourlyPeak": [
