@@ -7,12 +7,12 @@
   "allTimePeak": 62963,
   "peak24h": 749,
   "peak24hAt": "2026-12-18T19:51:18.000Z",
-  "updatedAt": "2026-12-18T23:26:00.314Z",
+  "updatedAt": "2026-12-18T23:31:23.992Z",
   "img_url": "2022/09/stray-game.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-18T23:26:00.314Z",
-    "updatedAtTs": 1797636360,
+    "updatedAt": "2026-12-18T23:31:23.992Z",
+    "updatedAtTs": 1797636683,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,7 +23,7 @@
     },
     "summary": {
       "current": [
-        1797636360,
+        1797636683,
         535
       ],
       "peak24h": [
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797463576,
-          309
-        ],
-        [
-          1797463874,
-          309
-        ],
         [
           1797464170,
           312
@@ -2323,6 +2315,10 @@
         ],
         [
           1797636360,
+          535
+        ],
+        [
+          1797636683,
           535
         ]
       ],
