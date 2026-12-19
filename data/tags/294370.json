@@ -3,16 +3,16 @@
   "appid": "477160",
   "steamAppid": 477160,
   "name": "Human Fall Flat",
-  "players": 7245,
+  "players": 6827,
   "allTimePeak": 127517,
   "peak24h": 7245,
   "peak24hAt": "2026-12-19T12:46:11.000Z",
-  "updatedAt": "2026-12-19T12:46:11.493Z",
+  "updatedAt": "2026-12-19T12:51:11.270Z",
   "img_url": "2024/12/mixcollage-14-dec-2024-12-17-pm-9180.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-19T12:46:11.493Z",
-    "updatedAtTs": 1797684371,
+    "updatedAt": "2026-12-19T12:51:11.270Z",
+    "updatedAtTs": 1797684671,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797684371,
-        7245
+        1797684671,
+        6827
       ],
       "peak24h": [
         1797684371,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797511578,
-          1536
-        ],
         [
           1797511876,
           1477
@@ -2336,6 +2332,10 @@
         [
           1797684371,
           7245
+        ],
+        [
+          1797684671,
+          6827
         ]
       ],
       "hourlyPeak": [
@@ -5025,7 +5025,7 @@
         ],
         [
           1797508800,
-          1477
+          1536
         ]
       ],
       "dailyPeak": [

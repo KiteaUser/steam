@@ -6,13 +6,13 @@
   "players": 1,
   "allTimePeak": 27035,
   "peak24h": 1,
-  "peak24hAt": "2026-12-17T19:31:33.000Z",
-  "updatedAt": "2026-12-19T12:46:11.493Z",
+  "peak24hAt": "2026-12-19T12:51:11.000Z",
+  "updatedAt": "2026-12-19T12:51:11.270Z",
   "img_url": "2025/07/dark-matter-video-game-cover-art-tag.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-19T12:46:11.493Z",
-    "updatedAtTs": 1797684371,
+    "updatedAt": "2026-12-19T12:51:11.270Z",
+    "updatedAtTs": 1797684671,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,10 +23,13 @@
     },
     "summary": {
       "current": [
-        1797684371,
+        1797684671,
         1
       ],
-      "peak24h": null,
+      "peak24h": [
+        1797684671,
+        1
+      ],
       "peak48h": [
         1797527770,
         1
@@ -52,6 +55,10 @@
         ],
         [
           1797535893,
+          1
+        ],
+        [
+          1797684671,
           1
         ]
       ],
