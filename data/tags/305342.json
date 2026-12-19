@@ -3,16 +3,16 @@
   "appid": "207140",
   "steamAppid": 207140,
   "name": "SpeedRunners",
-  "players": 32,
+  "players": 30,
   "allTimePeak": 17212,
   "peak24h": 136,
   "peak24hAt": "2026-12-19T04:11:13.000Z",
-  "updatedAt": "2026-12-19T11:26:07.634Z",
+  "updatedAt": "2026-12-19T11:31:43.771Z",
   "img_url": "2024/11/mixcollage-28-nov-2024-12-33-am-397.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-19T11:26:07.634Z",
-    "updatedAtTs": 1797679567,
+    "updatedAt": "2026-12-19T11:31:43.771Z",
+    "updatedAtTs": 1797679903,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797679567,
-        32
+        1797679903,
+        30
       ],
       "peak24h": [
         1797653473,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797507095,
-          20
-        ],
         [
           1797507368,
           35
@@ -2324,6 +2320,10 @@
         [
           1797679567,
           32
+        ],
+        [
+          1797679903,
+          30
         ]
       ],
       "hourlyPeak": [
