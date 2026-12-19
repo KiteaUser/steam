@@ -3,16 +3,16 @@
   "appid": "408900",
   "steamAppid": 408900,
   "name": "Unfortunate Spacemen",
-  "players": 6,
+  "players": 21,
   "allTimePeak": 11823,
-  "peak24h": 12,
-  "peak24hAt": "2026-12-18T05:51:08.000Z",
-  "updatedAt": "2026-12-19T02:21:14.727Z",
+  "peak24h": 21,
+  "peak24hAt": "2026-12-19T02:26:23.000Z",
+  "updatedAt": "2026-12-19T02:26:23.566Z",
   "img_url": "2025/02/unfortunate-spacemen-tag-cover.png",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-19T02:21:14.727Z",
-    "updatedAtTs": 1797646874,
+    "updatedAt": "2026-12-19T02:26:23.566Z",
+    "updatedAtTs": 1797647183,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797646874,
-        6
+        1797647183,
+        21
       ],
       "peak24h": [
-        1797573068,
-        12
+        1797647183,
+        21
       ],
       "peak48h": [
-        1797551474,
-        14
+        1797647183,
+        21
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797474090,
-          4
-        ],
-        [
-          1797474360,
-          2
-        ],
         [
           1797474701,
           4
@@ -2320,6 +2312,10 @@
         [
           1797646874,
           6
+        ],
+        [
+          1797647183,
+          21
         ]
       ],
       "hourlyPeak": [
@@ -5758,6 +5754,6 @@
       ]
     }
   },
-  "peak48h": 14,
-  "peak48hAt": "2026-12-17T23:51:14.000Z"
+  "peak48h": 21,
+  "peak48hAt": "2026-12-19T02:26:23.000Z"
 }
