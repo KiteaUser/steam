@@ -3,16 +3,16 @@
   "appid": "301520",
   "steamAppid": 301520,
   "name": "Robocraft",
-  "players": 4,
+  "players": 6,
   "allTimePeak": 26725,
-  "peak24h": 5,
-  "peak24hAt": "2026-12-19T15:11:38.000Z",
-  "updatedAt": "2026-12-19T21:26:07.067Z",
+  "peak24h": 6,
+  "peak24hAt": "2026-12-19T21:31:43.000Z",
+  "updatedAt": "2026-12-19T21:31:43.880Z",
   "img_url": "2024/11/mixcollage-23-nov-2024-03-15-am-4688.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-19T21:26:07.067Z",
-    "updatedAtTs": 1797715567,
+    "updatedAt": "2026-12-19T21:31:43.880Z",
+    "updatedAtTs": 1797715903,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797715567,
-        4
+        1797715903,
+        6
       ],
       "peak24h": [
-        1797693098,
-        5
+        1797715903,
+        6
       ],
       "peak48h": [
-        1797610281,
-        5
+        1797715903,
+        6
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797542777,
-          3
-        ],
-        [
-          1797543078,
-          3
-        ],
         [
           1797543365,
           3
@@ -2328,6 +2320,10 @@
         [
           1797715567,
           4
+        ],
+        [
+          1797715903,
+          6
         ]
       ],
       "hourlyPeak": [
@@ -5850,6 +5846,6 @@
       ]
     }
   },
-  "peak48h": 5,
-  "peak48hAt": "2026-12-18T16:11:21.000Z"
+  "peak48h": 6,
+  "peak48hAt": "2026-12-19T21:31:43.000Z"
 }

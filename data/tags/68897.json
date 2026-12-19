@@ -3,16 +3,16 @@
   "appid": "212680",
   "steamAppid": 212680,
   "name": "FTL: Faster Than Light",
-  "players": 1000,
+  "players": 1024,
   "allTimePeak": 19301,
   "peak24h": 1024,
   "peak24hAt": "2026-12-19T21:21:22.000Z",
-  "updatedAt": "2026-12-19T21:26:07.067Z",
+  "updatedAt": "2026-12-19T21:31:43.880Z",
   "img_url": "2024/12/mixcollage-03-dec-2024-01-35-pm-6481.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-19T21:26:07.067Z",
-    "updatedAtTs": 1797715567,
+    "updatedAt": "2026-12-19T21:31:43.880Z",
+    "updatedAtTs": 1797715903,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797715567,
-        1000
+        1797715903,
+        1024
       ],
       "peak24h": [
         1797715282,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797542777,
-          897
-        ],
-        [
-          1797543078,
-          888
-        ],
         [
           1797543365,
           903
@@ -2336,6 +2328,10 @@
         [
           1797715567,
           1000
+        ],
+        [
+          1797715903,
+          1024
         ]
       ],
       "hourlyPeak": [
