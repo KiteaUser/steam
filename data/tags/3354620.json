@@ -3,16 +3,16 @@
   "appid": "224540",
   "steamAppid": 224540,
   "name": "Ace of Spades",
-  "players": 2,
+  "players": 3,
   "allTimePeak": 16309,
   "peak24h": 3,
   "peak24hAt": "2026-12-18T21:41:02.000Z",
-  "updatedAt": "2026-12-19T21:06:13.126Z",
+  "updatedAt": "2026-12-19T21:11:26.675Z",
   "img_url": "2026/01/ace-of-spades-tag-page-cover-art_upscayl_2x_ultramix_balanced.png",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-19T21:06:13.126Z",
-    "updatedAtTs": 1797714373,
+    "updatedAt": "2026-12-19T21:11:26.675Z",
+    "updatedAtTs": 1797714686,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797714373,
-        2
+        1797714686,
+        3
       ],
       "peak24h": [
         1797630062,
         3
       ],
       "peak48h": [
-        1797541872,
+        1797542182,
         4
       ],
       "allTimePeak": [
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797541576,
-          2
-        ],
-        [
-          1797541872,
-          4
-        ],
         [
           1797542182,
           4
@@ -1076,6 +1068,10 @@
         [
           1797714373,
           2
+        ],
+        [
+          1797714686,
+          3
         ]
       ],
       "hourlyPeak": [
@@ -4163,5 +4159,5 @@
     }
   },
   "peak48h": 4,
-  "peak48hAt": "2026-12-17T21:11:12.000Z"
+  "peak48hAt": "2026-12-17T21:16:22.000Z"
 }
