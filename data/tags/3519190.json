@@ -3,16 +3,16 @@
   "appid": "2119830",
   "steamAppid": 2119830,
   "name": "MISERY",
-  "players": 320,
+  "players": 330,
   "allTimePeak": 18585,
   "peak24h": 705,
   "peak24hAt": "2026-12-18T19:01:37.000Z",
-  "updatedAt": "2026-12-19T09:41:09.218Z",
+  "updatedAt": "2026-12-19T09:46:01.670Z",
   "img_url": "2025/07/misery-tag-image.jpeg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-19T09:41:09.218Z",
-    "updatedAtTs": 1797673269,
+    "updatedAt": "2026-12-19T09:46:01.670Z",
+    "updatedAtTs": 1797673561,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797673269,
-        320
+        1797673561,
+        330
       ],
       "peak24h": [
         1797620497,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797500471,
-          210
-        ],
         [
           1797500781,
           210
@@ -2332,6 +2328,10 @@
         [
           1797673269,
           320
+        ],
+        [
+          1797673561,
+          330
         ]
       ],
       "hourlyPeak": [
