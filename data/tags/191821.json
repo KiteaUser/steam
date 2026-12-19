@@ -3,16 +3,16 @@
   "appid": "1118520",
   "steamAppid": 1118520,
   "name": "Paralives",
-  "players": 630,
+  "players": 636,
   "allTimePeak": 2797,
   "peak24h": 1006,
   "peak24hAt": "2026-12-18T21:41:02.000Z",
-  "updatedAt": "2026-12-19T13:21:13.555Z",
+  "updatedAt": "2026-12-19T13:26:08.608Z",
   "img_url": "2024/08/paralives.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-19T13:21:13.555Z",
-    "updatedAtTs": 1797686473,
+    "updatedAt": "2026-12-19T13:26:08.608Z",
+    "updatedAtTs": 1797686768,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797686473,
-        630
+        1797686768,
+        636
       ],
       "peak24h": [
         1797630062,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797513688,
-          405
-        ],
         [
           1797513995,
           420
@@ -2328,6 +2324,10 @@
         [
           1797686473,
           630
+        ],
+        [
+          1797686768,
+          636
         ]
       ],
       "hourlyPeak": [
