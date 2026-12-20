@@ -3,16 +3,16 @@
   "appid": "690830",
   "steamAppid": 690830,
   "name": "Foundation",
-  "players": 941,
+  "players": 905,
   "allTimePeak": 18448,
   "peak24h": 1790,
   "peak24hAt": "2026-12-19T15:46:11.000Z",
-  "updatedAt": "2026-12-20T07:41:27.021Z",
+  "updatedAt": "2026-12-20T07:46:03.817Z",
   "img_url": "2025/03/foundation-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-20T07:41:27.021Z",
-    "updatedAtTs": 1797752487,
+    "updatedAt": "2026-12-20T07:46:03.817Z",
+    "updatedAtTs": 1797752763,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797752487,
-        941
+        1797752763,
+        905
       ],
       "peak24h": [
         1797695171,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797579692,
-          639
-        ],
         [
           1797579968,
           635
@@ -2332,6 +2328,10 @@
         [
           1797752487,
           941
+        ],
+        [
+          1797752763,
+          905
         ]
       ],
       "hourlyPeak": [
