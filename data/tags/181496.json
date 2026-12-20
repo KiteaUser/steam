@@ -3,16 +3,16 @@
   "appid": "834910",
   "steamAppid": 834910,
   "name": "ATLAS",
-  "players": 256,
+  "players": 254,
   "allTimePeak": 58939,
   "peak24h": 340,
   "peak24hAt": "2026-12-20T19:21:36.000Z",
-  "updatedAt": "2026-12-20T22:11:14.034Z",
+  "updatedAt": "2026-12-20T22:16:14.636Z",
   "img_url": "2025/06/atlas-tag-page-cover-art_upscayl_2x_ultramix_balanced.png",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-20T22:11:14.034Z",
-    "updatedAtTs": 1797804674,
+    "updatedAt": "2026-12-20T22:16:14.636Z",
+    "updatedAtTs": 1797804974,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797804674,
-        256
+        1797804974,
+        254
       ],
       "peak24h": [
         1797794496,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797631875,
-          227
-        ],
         [
           1797632178,
           225
@@ -2332,6 +2328,10 @@
         [
           1797804674,
           256
+        ],
+        [
+          1797804974,
+          254
         ]
       ],
       "hourlyPeak": [
