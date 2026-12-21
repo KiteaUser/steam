@@ -3,16 +3,16 @@
   "appid": "1229490",
   "steamAppid": 1229490,
   "name": "ULTRAKILL",
-  "players": 4079,
+  "players": 4061,
   "allTimePeak": 71785,
   "peak24h": 4358,
   "peak24hAt": "2026-12-20T19:56:04.000Z",
-  "updatedAt": "2026-12-21T19:16:13.796Z",
+  "updatedAt": "2026-12-21T19:21:15.016Z",
   "img_url": "2024/12/mixcollage-14-dec-2024-10-10-am-1485.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-21T19:16:13.796Z",
-    "updatedAtTs": 1797880573,
+    "updatedAt": "2026-12-21T19:21:15.016Z",
+    "updatedAtTs": 1797880875,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797880573,
-        4079
+        1797880875,
+        4061
       ],
       "peak24h": [
         1797796564,
         4358
       ],
       "peak48h": [
-        1797707794,
-        4562
+        1797710183,
+        4505
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797707794,
-          4562
-        ],
         [
           1797708089,
           4504
@@ -2320,6 +2316,10 @@
         [
           1797880573,
           4079
+        ],
+        [
+          1797880875,
+          4061
         ]
       ],
       "hourlyPeak": [
@@ -5634,6 +5634,6 @@
       ]
     }
   },
-  "peak48h": 4562,
-  "peak48hAt": "2026-12-19T19:16:34.000Z"
+  "peak48h": 4505,
+  "peak48hAt": "2026-12-19T19:56:23.000Z"
 }
