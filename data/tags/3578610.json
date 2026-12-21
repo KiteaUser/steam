@@ -7,12 +7,12 @@
   "allTimePeak": 42799,
   "peak24h": 2769,
   "peak24hAt": "2026-12-20T20:46:11.000Z",
-  "updatedAt": "2026-12-21T08:51:20.268Z",
+  "updatedAt": "2026-12-21T08:56:03.180Z",
   "img_url": "2025/12/control-resonant-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-21T08:51:20.268Z",
-    "updatedAtTs": 1797843080,
+    "updatedAt": "2026-12-21T08:56:03.180Z",
+    "updatedAtTs": 1797843363,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,7 +23,7 @@
     },
     "summary": {
       "current": [
-        1797843080,
+        1797843363,
         952
       ],
       "peak24h": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797670281,
-          1238
-        ],
         [
           1797670574,
           1227
@@ -2319,6 +2315,10 @@
         ],
         [
           1797843080,
+          952
+        ],
+        [
+          1797843363,
           952
         ]
       ],
@@ -5009,7 +5009,7 @@
         ],
         [
           1797667200,
-          1228
+          1238
         ]
       ],
       "dailyPeak": [
