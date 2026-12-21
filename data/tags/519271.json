@@ -3,16 +3,16 @@
   "appid": "1601580",
   "steamAppid": 1601580,
   "name": "Frostpunk 2",
-  "players": 2130,
+  "players": 2125,
   "allTimePeak": 35533,
   "peak24h": 2883,
   "peak24hAt": "2026-12-20T15:21:07.000Z",
-  "updatedAt": "2026-12-21T14:16:22.846Z",
+  "updatedAt": "2026-12-21T14:21:16.076Z",
   "img_url": "2024/12/mixcollage-04-dec-2024-01-42-am-9900.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-21T14:16:22.846Z",
-    "updatedAtTs": 1797862582,
+    "updatedAt": "2026-12-21T14:21:16.076Z",
+    "updatedAtTs": 1797862876,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797862582,
-        2130
+        1797862876,
+        2125
       ],
       "peak24h": [
         1797780067,
         2883
       ],
       "peak48h": [
-        1797689785,
-        3053
+        1797693098,
+        3034
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797689785,
-          3053
-        ],
         [
           1797690103,
           3006
@@ -2320,6 +2316,10 @@
         [
           1797862582,
           2130
+        ],
+        [
+          1797862876,
+          2125
         ]
       ],
       "hourlyPeak": [
@@ -5009,7 +5009,7 @@
         ],
         [
           1797688800,
-          3038
+          3053
         ]
       ],
       "dailyPeak": [
@@ -5442,6 +5442,6 @@
       ]
     }
   },
-  "peak48h": 3053,
-  "peak48hAt": "2026-12-19T14:16:25.000Z"
+  "peak48h": 3034,
+  "peak48hAt": "2026-12-19T15:11:38.000Z"
 }
