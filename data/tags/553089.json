@@ -3,16 +3,16 @@
   "appid": "1049590",
   "steamAppid": 1049590,
   "name": "Eternal Return",
-  "players": 13320,
+  "players": 13196,
   "allTimePeak": 52853,
   "peak24h": 14902,
   "peak24hAt": "2026-12-21T13:51:34.000Z",
-  "updatedAt": "2026-12-21T14:51:17.132Z",
+  "updatedAt": "2026-12-21T14:56:21.939Z",
   "img_url": "2024/11/mixcollage-26-nov-2024-04-50-pm-2978.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-21T14:51:17.132Z",
-    "updatedAtTs": 1797864677,
+    "updatedAt": "2026-12-21T14:56:21.939Z",
+    "updatedAtTs": 1797864981,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797864677,
-        13320
+        1797864981,
+        13196
       ],
       "peak24h": [
         1797861094,
         14902
       ],
       "peak48h": [
-        1797691881,
+        1797692487,
         15295
       ],
       "allTimePeak": [
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797691881,
-          15295
-        ],
-        [
-          1797692171,
-          15295
-        ],
         [
           1797692487,
           15295
@@ -2320,6 +2312,10 @@
         [
           1797864677,
           13320
+        ],
+        [
+          1797864981,
+          13196
         ]
       ],
       "hourlyPeak": [
@@ -5631,5 +5627,5 @@
     }
   },
   "peak48h": 15295,
-  "peak48hAt": "2026-12-19T14:51:21.000Z"
+  "peak48hAt": "2026-12-19T15:01:27.000Z"
 }
