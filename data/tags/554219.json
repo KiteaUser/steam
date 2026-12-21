@@ -3,16 +3,16 @@
   "appid": "630",
   "steamAppid": 630,
   "name": "Alien Swarm",
-  "players": 7,
+  "players": 4,
   "allTimePeak": 60467,
   "peak24h": 59,
   "peak24hAt": "2026-12-20T20:26:08.000Z",
-  "updatedAt": "2026-12-21T01:56:09.482Z",
+  "updatedAt": "2026-12-21T02:01:51.859Z",
   "img_url": "2024/11/mixcollage-19-nov-2024-02-51-am-6506.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-21T01:56:09.482Z",
-    "updatedAtTs": 1797818169,
+    "updatedAt": "2026-12-21T02:01:51.859Z",
+    "updatedAtTs": 1797818511,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797818169,
-        7
+        1797818511,
+        4
       ],
       "peak24h": [
         1797798368,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797645695,
-          46
-        ],
         [
           1797645970,
           46
@@ -2324,13 +2320,13 @@
         [
           1797818169,
           7
+        ],
+        [
+          1797818511,
+          4
         ]
       ],
       "hourlyPeak": [
-        [
-          1795226400,
-          27
-        ],
         [
           1795230000,
           22
@@ -5014,6 +5010,10 @@
         [
           1797642000,
           47
+        ],
+        [
+          1797645600,
+          46
         ]
       ],
       "dailyPeak": [
@@ -5343,7 +5343,7 @@
         ],
         [
           1795219200,
-          23
+          27
         ]
       ],
       "monthlyPeak": [
