@@ -3,16 +3,16 @@
   "appid": "1304930",
   "steamAppid": 1304930,
   "name": "The Outlast Trials",
-  "players": 13405,
+  "players": 13183,
   "allTimePeak": 147955,
-  "peak24h": 14698,
-  "peak24hAt": "2026-12-20T15:05:59.000Z",
-  "updatedAt": "2026-12-21T15:01:47.175Z",
+  "peak24h": 14435,
+  "peak24hAt": "2026-12-20T15:11:09.000Z",
+  "updatedAt": "2026-12-21T15:06:39.900Z",
   "img_url": "2024/12/mixcollage-08-dec-2024-02-15-am-8426.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-21T15:01:47.175Z",
-    "updatedAtTs": 1797865307,
+    "updatedAt": "2026-12-21T15:06:39.900Z",
+    "updatedAtTs": 1797865599,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797865307,
-        13405
+        1797865599,
+        13183
       ],
       "peak24h": [
-        1797779159,
-        14698
+        1797779469,
+        14435
       ],
       "peak48h": [
-        1797692787,
+        1797693098,
         15872
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797692787,
-          15872
-        ],
         [
           1797693098,
           15872
@@ -2316,6 +2312,10 @@
         [
           1797865307,
           13405
+        ],
+        [
+          1797865599,
+          13183
         ]
       ],
       "hourlyPeak": [
@@ -5503,5 +5503,5 @@
     }
   },
   "peak48h": 15872,
-  "peak48hAt": "2026-12-19T15:06:27.000Z"
+  "peak48hAt": "2026-12-19T15:11:38.000Z"
 }
