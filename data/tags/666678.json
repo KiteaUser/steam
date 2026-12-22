@@ -3,16 +3,16 @@
   "appid": "427410",
   "steamAppid": 427410,
   "name": "Abiotic Factor",
-  "players": 3100,
+  "players": 3016,
   "allTimePeak": 29278,
   "peak24h": 3175,
   "peak24hAt": "2026-12-22T20:21:16.000Z",
-  "updatedAt": "2026-12-22T22:01:36.919Z",
+  "updatedAt": "2026-12-22T22:06:16.113Z",
   "img_url": "2025/03/abiotic-factor-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T22:01:36.919Z",
-    "updatedAtTs": 1797976896,
+    "updatedAt": "2026-12-22T22:06:16.113Z",
+    "updatedAtTs": 1797977176,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797976896,
-        3100
+        1797977176,
+        3016
       ],
       "peak24h": [
         1797970876,
         3175
       ],
       "peak48h": [
-        1797804101,
+        1797804378,
         3763
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797804101,
-          3763
-        ],
         [
           1797804378,
           3763
@@ -2336,6 +2332,10 @@
         [
           1797976896,
           3100
+        ],
+        [
+          1797977176,
+          3016
         ]
       ],
       "hourlyPeak": [
@@ -5022,6 +5022,10 @@
         [
           1797800400,
           3958
+        ],
+        [
+          1797804000,
+          3763
         ]
       ],
       "dailyPeak": [
@@ -5475,5 +5479,5 @@
     }
   },
   "peak48h": 3763,
-  "peak48hAt": "2026-12-20T22:01:41.000Z"
+  "peak48hAt": "2026-12-20T22:06:18.000Z"
 }
