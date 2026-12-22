@@ -3,16 +3,16 @@
   "appid": "522210",
   "steamAppid": 522210,
   "name": "Serial Cleaner",
-  "players": 3,
+  "players": 6,
   "allTimePeak": 13958,
   "peak24h": 10,
   "peak24hAt": "2026-12-22T09:06:23.000Z",
-  "updatedAt": "2026-12-22T21:51:39.294Z",
+  "updatedAt": "2026-12-22T21:56:19.042Z",
   "img_url": "2025/04/mixcollage-06-apr-2025-10-19-am-5728.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T21:51:39.294Z",
-    "updatedAtTs": 1797976299,
+    "updatedAt": "2026-12-22T21:56:19.042Z",
+    "updatedAtTs": 1797976579,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797976299,
-        3
+        1797976579,
+        6
       ],
       "peak24h": [
         1797930383,
         10
       ],
       "peak48h": [
-        1797803776,
+        1797804101,
         10
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797803776,
-          10
-        ],
         [
           1797804101,
           10
@@ -2268,6 +2264,10 @@
         [
           1797976299,
           3
+        ],
+        [
+          1797976579,
+          6
         ]
       ],
       "hourlyPeak": [
@@ -4957,7 +4957,7 @@
         ],
         [
           1797800400,
-          9
+          10
         ]
       ],
       "dailyPeak": [
@@ -5779,5 +5779,5 @@
     }
   },
   "peak48h": 10,
-  "peak48hAt": "2026-12-20T21:56:16.000Z"
+  "peak48hAt": "2026-12-20T22:01:41.000Z"
 }

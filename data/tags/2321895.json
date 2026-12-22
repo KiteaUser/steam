@@ -3,16 +3,16 @@
   "appid": "2592160",
   "steamAppid": 2592160,
   "name": "Dispatch",
-  "players": 1591,
+  "players": 1585,
   "allTimePeak": 220060,
   "peak24h": 1725,
   "peak24hAt": "2026-12-21T21:56:26.000Z",
-  "updatedAt": "2026-12-22T21:51:39.294Z",
+  "updatedAt": "2026-12-22T21:56:19.042Z",
   "img_url": "2025/06/dispatch-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T21:51:39.294Z",
-    "updatedAtTs": 1797976299,
+    "updatedAt": "2026-12-22T21:56:19.042Z",
+    "updatedAtTs": 1797976579,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797976299,
-        1591
+        1797976579,
+        1585
       ],
       "peak24h": [
         1797890186,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797803776,
-          1954
-        ],
         [
           1797804101,
           1962
@@ -2332,6 +2328,10 @@
         [
           1797976299,
           1591
+        ],
+        [
+          1797976579,
+          1585
         ]
       ],
       "hourlyPeak": [
