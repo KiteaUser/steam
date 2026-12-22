@@ -3,16 +3,16 @@
   "appid": "236150",
   "steamAppid": 236150,
   "name": "Starpoint Gemini 2",
-  "players": 1,
+  "players": 2,
   "allTimePeak": 20842,
   "peak24h": 8,
   "peak24hAt": "2026-12-21T18:16:23.000Z",
-  "updatedAt": "2026-12-22T13:46:24.377Z",
+  "updatedAt": "2026-12-22T13:51:50.181Z",
   "img_url": "2024/11/mixcollage-20-nov-2024-08-48-pm-4959.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T13:46:24.377Z",
-    "updatedAtTs": 1797947184,
+    "updatedAt": "2026-12-22T13:51:50.181Z",
+    "updatedAtTs": 1797947510,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797947184,
-        1
+        1797947510,
+        2
       ],
       "peak24h": [
         1797876983,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797774676,
-          3
-        ],
         [
           1797774977,
           3
@@ -2292,6 +2288,10 @@
         [
           1797947184,
           1
+        ],
+        [
+          1797947510,
+          2
         ]
       ],
       "hourlyPeak": [
