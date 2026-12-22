@@ -7,12 +7,12 @@
   "allTimePeak": 38104,
   "peak24h": 1,
   "peak24hAt": "2026-12-20T01:31:54.000Z",
-  "updatedAt": "2026-12-22T00:46:20.466Z",
+  "updatedAt": "2026-12-22T00:51:15.532Z",
   "img_url": "2025/03/the-day-before-game-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T00:46:20.466Z",
-    "updatedAtTs": 1797900380,
+    "updatedAt": "2026-12-22T00:51:15.532Z",
+    "updatedAtTs": 1797900675,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,12 +23,12 @@
     },
     "summary": {
       "current": [
-        1797900380,
+        1797900675,
         1
       ],
       "peak24h": null,
       "peak48h": [
-        1797727589,
+        1797727876,
         1
       ],
       "allTimePeak": [
@@ -38,10 +38,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797727589,
-          1
-        ],
         [
           1797727876,
           1
@@ -71,7 +67,12 @@
           1
         ]
       ],
-      "hourlyPeak": [],
+      "hourlyPeak": [
+        [
+          1797724800,
+          1
+        ]
+      ],
       "dailyPeak": [
         [
           1791158400,
@@ -247,5 +248,5 @@
     }
   },
   "peak48h": 1,
-  "peak48hAt": "2026-12-20T00:46:29.000Z"
+  "peak48hAt": "2026-12-20T00:51:16.000Z"
 }
