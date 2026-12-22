@@ -3,16 +3,16 @@
   "appid": "3115220",
   "steamAppid": 3115220,
   "name": "Town to City",
-  "players": 185,
+  "players": 179,
   "allTimePeak": 642,
   "peak24h": 233,
   "peak24hAt": "2026-12-21T21:01:57.000Z",
-  "updatedAt": "2026-12-22T16:41:16.984Z",
+  "updatedAt": "2026-12-22T16:46:23.427Z",
   "img_url": "",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T16:41:16.984Z",
-    "updatedAtTs": 1797957676,
+    "updatedAt": "2026-12-22T16:46:23.427Z",
+    "updatedAtTs": 1797957983,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797957676,
-        185
+        1797957983,
+        179
       ],
       "peak24h": [
         1797886917,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797784878,
-          207
-        ],
         [
           1797785189,
           207
@@ -2312,6 +2308,10 @@
         [
           1797957676,
           185
+        ],
+        [
+          1797957983,
+          179
         ]
       ],
       "hourlyPeak": [
