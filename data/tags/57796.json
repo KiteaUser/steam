@@ -3,16 +3,16 @@
   "appid": "493340",
   "steamAppid": 493340,
   "name": "Planet Coaster",
-  "players": 502,
+  "players": 507,
   "allTimePeak": 21971,
   "peak24h": 528,
   "peak24hAt": "2026-12-22T15:02:28.000Z",
-  "updatedAt": "2026-12-22T15:46:24.838Z",
+  "updatedAt": "2026-12-22T15:51:29.417Z",
   "img_url": "2024/12/mixcollage-08-dec-2024-05-51-pm-4476.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T15:46:24.838Z",
-    "updatedAtTs": 1797954384,
+    "updatedAt": "2026-12-22T15:51:29.417Z",
+    "updatedAtTs": 1797954689,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797954384,
-        502
+        1797954689,
+        507
       ],
       "peak24h": [
         1797951748,
         528
       ],
       "peak48h": [
-        1797781876,
-        565
+        1797782174,
+        554
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797781876,
-          565
-        ],
         [
           1797782174,
           554
@@ -2308,6 +2304,10 @@
         [
           1797954384,
           502
+        ],
+        [
+          1797954689,
+          507
         ]
       ],
       "hourlyPeak": [
@@ -5822,6 +5822,6 @@
       ]
     }
   },
-  "peak48h": 565,
-  "peak48hAt": "2026-12-20T15:51:16.000Z"
+  "peak48h": 554,
+  "peak48hAt": "2026-12-20T15:56:14.000Z"
 }
