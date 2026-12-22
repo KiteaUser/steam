@@ -3,16 +3,16 @@
   "appid": "2000950",
   "steamAppid": 2000950,
   "name": "Call of Duty: Modern Warfare",
-  "players": 1313,
+  "players": 1259,
   "allTimePeak": 61667,
   "peak24h": 1313,
   "peak24hAt": "2026-12-22T19:56:10.000Z",
-  "updatedAt": "2026-12-22T20:01:38.790Z",
+  "updatedAt": "2026-12-22T20:06:25.331Z",
   "img_url": "2024/11/mixcollage-20-nov-2024-12-07-pm-6069.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T20:01:38.790Z",
-    "updatedAtTs": 1797969698,
+    "updatedAt": "2026-12-22T20:06:25.331Z",
+    "updatedAtTs": 1797969985,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797969698,
-        1313
+        1797969985,
+        1259
       ],
       "peak24h": [
         1797969370,
         1313
       ],
       "peak48h": [
-        1797797180,
-        1430
+        1797797497,
+        1420
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797797180,
-          1430
-        ],
         [
           1797797497,
           1420
@@ -2332,6 +2328,10 @@
         [
           1797969698,
           1313
+        ],
+        [
+          1797969985,
+          1259
         ]
       ],
       "hourlyPeak": [
@@ -5530,6 +5530,6 @@
       ]
     }
   },
-  "peak48h": 1430,
-  "peak48hAt": "2026-12-20T20:06:20.000Z"
+  "peak48h": 1420,
+  "peak48hAt": "2026-12-20T20:11:37.000Z"
 }
