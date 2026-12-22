@@ -3,16 +3,16 @@
   "appid": "1084600",
   "steamAppid": 1084600,
   "name": "My Time at Sandrock",
-  "players": 1196,
+  "players": 1228,
   "allTimePeak": 21778,
   "peak24h": 1365,
   "peak24hAt": "2026-12-21T14:31:30.000Z",
-  "updatedAt": "2026-12-22T14:26:28.046Z",
+  "updatedAt": "2026-12-22T14:31:23.395Z",
   "img_url": "2024/12/mixcollage-09-dec-2024-11-05-am-2458.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T14:26:28.046Z",
-    "updatedAtTs": 1797949588,
+    "updatedAt": "2026-12-22T14:31:23.395Z",
+    "updatedAtTs": 1797949883,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797949588,
-        1196
+        1797949883,
+        1228
       ],
       "peak24h": [
         1797863490,
         1365
       ],
       "peak48h": [
-        1797777081,
-        1436
+        1797777679,
+        1432
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797777081,
-          1436
-        ],
         [
           1797777364,
           1429
@@ -2312,6 +2308,10 @@
         [
           1797949588,
           1196
+        ],
+        [
+          1797949883,
+          1228
         ]
       ],
       "hourlyPeak": [
@@ -5001,7 +5001,7 @@
         ],
         [
           1797775200,
-          1433
+          1436
         ]
       ],
       "dailyPeak": [
@@ -5550,6 +5550,6 @@
       ]
     }
   },
-  "peak48h": 1436,
-  "peak48hAt": "2026-12-20T14:31:21.000Z"
+  "peak48h": 1432,
+  "peak48hAt": "2026-12-20T14:41:19.000Z"
 }

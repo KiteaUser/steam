@@ -3,16 +3,16 @@
   "appid": "1604270",
   "steamAppid": 1604270,
   "name": "Broken Arrow",
-  "players": 4107,
+  "players": 4133,
   "allTimePeak": 38753,
   "peak24h": 4277,
   "peak24hAt": "2026-12-22T14:16:13.000Z",
-  "updatedAt": "2026-12-22T14:26:28.046Z",
+  "updatedAt": "2026-12-22T14:31:23.395Z",
   "img_url": "2024/12/mixcollage-15-dec-2024-03-33-pm-3818.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T14:26:28.046Z",
-    "updatedAtTs": 1797949588,
+    "updatedAt": "2026-12-22T14:31:23.395Z",
+    "updatedAtTs": 1797949883,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797949588,
-        4107
+        1797949883,
+        4133
       ],
       "peak24h": [
         1797948973,
         4277
       ],
       "peak48h": [
-        1797777081,
+        1797777679,
         5017
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797777081,
-          5017
-        ],
         [
           1797777364,
           4947
@@ -2316,6 +2312,10 @@
         [
           1797949588,
           4107
+        ],
+        [
+          1797949883,
+          4133
         ]
       ],
       "hourlyPeak": [
@@ -5005,7 +5005,7 @@
         ],
         [
           1797775200,
-          4983
+          5017
         ]
       ],
       "dailyPeak": [
@@ -5407,5 +5407,5 @@
     }
   },
   "peak48h": 5017,
-  "peak48hAt": "2026-12-20T14:31:21.000Z"
+  "peak48hAt": "2026-12-20T14:41:19.000Z"
 }
