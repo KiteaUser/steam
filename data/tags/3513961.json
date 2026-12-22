@@ -5,14 +5,14 @@
   "name": "Nether",
   "players": 1,
   "allTimePeak": 10930,
-  "peak24h": 2,
-  "peak24hAt": "2026-12-21T04:26:22.000Z",
-  "updatedAt": "2026-12-22T04:26:11.051Z",
+  "peak24h": 1,
+  "peak24hAt": "2026-12-21T04:31:27.000Z",
+  "updatedAt": "2026-12-22T04:31:26.863Z",
   "img_url": "2025/07/nether.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T04:26:11.051Z",
-    "updatedAtTs": 1797913571,
+    "updatedAt": "2026-12-22T04:31:26.863Z",
+    "updatedAtTs": 1797913886,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,12 +23,12 @@
     },
     "summary": {
       "current": [
-        1797913571,
+        1797913886,
         1
       ],
       "peak24h": [
-        1797827182,
-        2
+        1797827487,
+        1
       ],
       "peak48h": [
         1797749182,
@@ -871,6 +871,10 @@
         ],
         [
           1797913571,
+          1
+        ],
+        [
+          1797913886,
           1
         ]
       ],
