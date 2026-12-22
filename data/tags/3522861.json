@@ -3,16 +3,16 @@
   "appid": "3716600",
   "steamAppid": 3716600,
   "name": "Mage Arena",
-  "players": 40,
+  "players": 42,
   "allTimePeak": 17404,
   "peak24h": 51,
   "peak24hAt": "2026-12-21T20:26:09.000Z",
-  "updatedAt": "2026-12-22T02:26:17.481Z",
+  "updatedAt": "2026-12-22T02:31:32.081Z",
   "img_url": "2025/07/mage-arena-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T02:26:17.481Z",
-    "updatedAtTs": 1797906377,
+    "updatedAt": "2026-12-22T02:31:32.081Z",
+    "updatedAtTs": 1797906692,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797906377,
-        40
+        1797906692,
+        42
       ],
       "peak24h": [
         1797884769,
         51
       ],
       "peak48h": [
-        1797733884,
-        67
+        1797734167,
+        53
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797733884,
-          67
-        ],
         [
           1797734167,
           53
@@ -2308,6 +2304,10 @@
         [
           1797906377,
           40
+        ],
+        [
+          1797906692,
+          42
         ]
       ],
       "hourlyPeak": [
@@ -5394,6 +5394,6 @@
       ]
     }
   },
-  "peak48h": 67,
-  "peak48hAt": "2026-12-20T02:31:24.000Z"
+  "peak48h": 53,
+  "peak48hAt": "2026-12-20T02:36:07.000Z"
 }
