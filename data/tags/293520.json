@@ -3,16 +3,16 @@
   "appid": "1621690",
   "steamAppid": 1621690,
   "name": "Core Keeper",
-  "players": 5056,
+  "players": 5089,
   "allTimePeak": 46465,
   "peak24h": 5145,
   "peak24hAt": "2026-12-22T13:51:50.000Z",
-  "updatedAt": "2026-12-22T14:31:23.395Z",
+  "updatedAt": "2026-12-22T14:36:59.420Z",
   "img_url": "2024/12/mixcollage-08-dec-2024-08-04-pm-5829.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T14:31:23.395Z",
-    "updatedAtTs": 1797949883,
+    "updatedAt": "2026-12-22T14:36:59.420Z",
+    "updatedAtTs": 1797950219,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797949883,
-        5056
+        1797950219,
+        5089
       ],
       "peak24h": [
         1797947510,
         5145
       ],
       "peak48h": [
-        1797777364,
-        5930
+        1797777679,
+        5835
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797777364,
-          5930
-        ],
         [
           1797777679,
           5835
@@ -2312,6 +2308,10 @@
         [
           1797949883,
           5056
+        ],
+        [
+          1797950219,
+          5089
         ]
       ],
       "hourlyPeak": [
@@ -5558,6 +5558,6 @@
       ]
     }
   },
-  "peak48h": 5930,
-  "peak48hAt": "2026-12-20T14:36:04.000Z"
+  "peak48h": 5835,
+  "peak48hAt": "2026-12-20T14:41:19.000Z"
 }

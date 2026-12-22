@@ -3,16 +3,16 @@
   "appid": "2647230",
   "steamAppid": 2647230,
   "name": "HoloParade",
-  "players": 3,
+  "players": 4,
   "allTimePeak": 11729,
-  "peak24h": 3,
-  "peak24hAt": "2026-12-22T10:01:31.000Z",
-  "updatedAt": "2026-12-22T14:31:23.395Z",
+  "peak24h": 4,
+  "peak24hAt": "2026-12-22T14:36:59.000Z",
+  "updatedAt": "2026-12-22T14:36:59.420Z",
   "img_url": "2024/12/mixcollage-09-dec-2024-09-23-am-6767.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T14:31:23.395Z",
-    "updatedAtTs": 1797949883,
+    "updatedAt": "2026-12-22T14:36:59.420Z",
+    "updatedAtTs": 1797950219,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797949883,
-        3
+        1797950219,
+        4
       ],
       "peak24h": [
-        1797933691,
-        3
+        1797950219,
+        4
       ],
       "peak48h": [
-        1797777364,
-        3
+        1797950219,
+        4
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797777364,
-          3
-        ],
         [
           1797777679,
           3
@@ -1344,6 +1340,10 @@
         [
           1797949883,
           3
+        ],
+        [
+          1797950219,
+          4
         ]
       ],
       "hourlyPeak": [
@@ -3918,6 +3918,6 @@
       ]
     }
   },
-  "peak48h": 3,
-  "peak48hAt": "2026-12-20T14:36:04.000Z"
+  "peak48h": 4,
+  "peak48hAt": "2026-12-22T14:36:59.000Z"
 }

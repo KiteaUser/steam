@@ -3,16 +3,16 @@
   "appid": "1693980",
   "steamAppid": 1693980,
   "name": "Dead Space",
-  "players": 1384,
+  "players": 1381,
   "allTimePeak": 30925,
   "peak24h": 1415,
   "peak24hAt": "2026-12-21T18:51:34.000Z",
-  "updatedAt": "2026-12-22T14:31:23.395Z",
+  "updatedAt": "2026-12-22T14:36:59.420Z",
   "img_url": "2025/02/mixcollage-25-feb-2025-11-47-am-9719.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T14:31:23.395Z",
-    "updatedAtTs": 1797949883,
+    "updatedAt": "2026-12-22T14:36:59.420Z",
+    "updatedAtTs": 1797950219,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797949883,
-        1384
+        1797950219,
+        1381
       ],
       "peak24h": [
         1797879094,
         1415
       ],
       "peak48h": [
-        1797777364,
-        1783
+        1797777976,
+        1770
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797777364,
-          1783
-        ],
         [
           1797777679,
           1762
@@ -2312,6 +2308,10 @@
         [
           1797949883,
           1384
+        ],
+        [
+          1797950219,
+          1381
         ]
       ],
       "hourlyPeak": [
@@ -5001,7 +5001,7 @@
         ],
         [
           1797775200,
-          1762
+          1783
         ]
       ],
       "dailyPeak": [
@@ -5518,6 +5518,6 @@
       ]
     }
   },
-  "peak48h": 1783,
-  "peak48hAt": "2026-12-20T14:36:04.000Z"
+  "peak48h": 1770,
+  "peak48hAt": "2026-12-20T14:46:16.000Z"
 }

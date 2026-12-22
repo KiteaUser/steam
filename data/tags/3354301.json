@@ -3,16 +3,16 @@
   "appid": "209670",
   "steamAppid": 209670,
   "name": "Cortex Command",
-  "players": 3,
+  "players": 6,
   "allTimePeak": 62839,
-  "peak24h": 5,
-  "peak24hAt": "2026-12-21T14:36:24.000Z",
-  "updatedAt": "2026-12-22T14:31:23.395Z",
+  "peak24h": 6,
+  "peak24hAt": "2026-12-22T14:36:59.000Z",
+  "updatedAt": "2026-12-22T14:36:59.420Z",
   "img_url": "2025/01/mixcollage-04-jan-2025-02-56-am-6452.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T14:31:23.395Z",
-    "updatedAtTs": 1797949883,
+    "updatedAt": "2026-12-22T14:36:59.420Z",
+    "updatedAtTs": 1797950219,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,12 +23,12 @@
     },
     "summary": {
       "current": [
-        1797949883,
-        3
+        1797950219,
+        6
       ],
       "peak24h": [
-        1797863784,
-        5
+        1797950219,
+        6
       ],
       "peak48h": [
         1797795372,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797777364,
-          3
-        ],
         [
           1797777679,
           3
@@ -2312,6 +2308,10 @@
         [
           1797949883,
           3
+        ],
+        [
+          1797950219,
+          6
         ]
       ],
       "hourlyPeak": [
