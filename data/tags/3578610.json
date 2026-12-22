@@ -3,16 +3,16 @@
   "appid": "3669870",
   "steamAppid": 3669870,
   "name": "CONTROL Resonant",
-  "players": 2138,
+  "players": 2122,
   "allTimePeak": 42799,
   "peak24h": 2206,
   "peak24hAt": "2026-12-22T21:01:41.000Z",
-  "updatedAt": "2026-12-22T22:06:16.113Z",
+  "updatedAt": "2026-12-22T22:11:18.053Z",
   "img_url": "2025/12/control-resonant-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T22:06:16.113Z",
-    "updatedAtTs": 1797977176,
+    "updatedAt": "2026-12-22T22:11:18.053Z",
+    "updatedAtTs": 1797977478,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797977176,
-        2138
+        1797977478,
+        2122
       ],
       "peak24h": [
         1797973301,
         2206
       ],
       "peak48h": [
-        1797804378,
-        2659
+        1797804974,
+        2637
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797804378,
-          2659
-        ],
-        [
-          1797804674,
-          2637
-        ],
         [
           1797804974,
           2637
@@ -2332,6 +2324,10 @@
         [
           1797977176,
           2138
+        ],
+        [
+          1797977478,
+          2122
         ]
       ],
       "hourlyPeak": [
@@ -5274,6 +5270,6 @@
       ]
     }
   },
-  "peak48h": 2659,
-  "peak48hAt": "2026-12-20T22:06:18.000Z"
+  "peak48h": 2637,
+  "peak48hAt": "2026-12-20T22:16:14.000Z"
 }
