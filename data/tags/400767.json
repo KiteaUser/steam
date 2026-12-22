@@ -3,16 +3,16 @@
   "appid": "1062090",
   "steamAppid": 1062090,
   "name": "Timberborn",
-  "players": 3352,
+  "players": 3339,
   "allTimePeak": 25234,
   "peak24h": 3751,
   "peak24hAt": "2026-12-22T20:56:11.000Z",
-  "updatedAt": "2026-12-22T22:26:20.273Z",
+  "updatedAt": "2026-12-22T22:31:34.736Z",
   "img_url": "2024/11/mixcollage-21-nov-2024-09-38-pm-8464.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T22:26:20.273Z",
-    "updatedAtTs": 1797978380,
+    "updatedAt": "2026-12-22T22:31:34.736Z",
+    "updatedAtTs": 1797978694,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797978380,
-        3352
+        1797978694,
+        3339
       ],
       "peak24h": [
         1797972971,
         3751
       ],
       "peak48h": [
-        1797805883,
-        3927
+        1797806170,
+        3823
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797805883,
-          3927
-        ],
         [
           1797806170,
           3823
@@ -2320,6 +2316,10 @@
         [
           1797978380,
           3352
+        ],
+        [
+          1797978694,
+          3339
         ]
       ],
       "hourlyPeak": [
@@ -5590,6 +5590,6 @@
       ]
     }
   },
-  "peak48h": 3927,
-  "peak48hAt": "2026-12-20T22:31:23.000Z"
+  "peak48h": 3823,
+  "peak48hAt": "2026-12-20T22:36:10.000Z"
 }

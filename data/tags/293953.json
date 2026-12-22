@@ -3,16 +3,16 @@
   "appid": "1158160",
   "steamAppid": 1158160,
   "name": "Coral Island",
-  "players": 3328,
+  "players": 3247,
   "allTimePeak": 15418,
   "peak24h": 3633,
   "peak24hAt": "2026-12-22T20:31:21.000Z",
-  "updatedAt": "2026-12-22T22:26:20.273Z",
+  "updatedAt": "2026-12-22T22:31:34.736Z",
   "img_url": "2024/12/mixcollage-04-dec-2024-07-34-am-7593.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T22:26:20.273Z",
-    "updatedAtTs": 1797978380,
+    "updatedAt": "2026-12-22T22:31:34.736Z",
+    "updatedAtTs": 1797978694,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797978380,
-        3328
+        1797978694,
+        3247
       ],
       "peak24h": [
         1797971481,
         3633
       ],
       "peak48h": [
-        1797805883,
-        4251
+        1797806477,
+        4165
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797805883,
-          4251
-        ],
         [
           1797806170,
           4158
@@ -2324,6 +2320,10 @@
         [
           1797978380,
           3328
+        ],
+        [
+          1797978694,
+          3247
         ]
       ],
       "hourlyPeak": [
@@ -5542,6 +5542,6 @@
       ]
     }
   },
-  "peak48h": 4251,
-  "peak48hAt": "2026-12-20T22:31:23.000Z"
+  "peak48h": 4165,
+  "peak48hAt": "2026-12-20T22:41:17.000Z"
 }
