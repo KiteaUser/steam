@@ -3,16 +3,16 @@
   "appid": "70",
   "steamAppid": 70,
   "name": "Half-Life",
-  "players": 1561,
+  "players": 1524,
   "allTimePeak": 33471,
   "peak24h": 1561,
   "peak24hAt": "2026-12-22T20:06:25.000Z",
-  "updatedAt": "2026-12-22T20:11:22.541Z",
+  "updatedAt": "2026-12-22T20:16:12.917Z",
   "img_url": "2024/12/mixcollage-25-dec-2024-03-04-am-925.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T20:11:22.541Z",
-    "updatedAtTs": 1797970282,
+    "updatedAt": "2026-12-22T20:16:12.917Z",
+    "updatedAtTs": 1797970572,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797970282,
-        1561
+        1797970572,
+        1524
       ],
       "peak24h": [
         1797969985,
         1561
       ],
       "peak48h": [
-        1797797497,
-        1680
+        1797797906,
+        1652
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797797497,
-          1680
-        ],
         [
           1797797906,
           1652
@@ -2336,6 +2332,10 @@
         [
           1797970282,
           1561
+        ],
+        [
+          1797970572,
+          1524
         ]
       ],
       "hourlyPeak": [
@@ -6046,6 +6046,6 @@
       ]
     }
   },
-  "peak48h": 1680,
-  "peak48hAt": "2026-12-20T20:11:37.000Z"
+  "peak48h": 1652,
+  "peak48hAt": "2026-12-20T20:18:26.000Z"
 }
