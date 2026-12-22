@@ -3,16 +3,16 @@
   "appid": "1238810",
   "steamAppid": 1238810,
   "name": "Battlefield V",
-  "players": 9321,
+  "players": 9204,
   "allTimePeak": 116104,
-  "peak24h": 9599,
-  "peak24hAt": "2026-12-21T14:11:18.000Z",
-  "updatedAt": "2026-12-22T14:06:04.662Z",
+  "peak24h": 9463,
+  "peak24hAt": "2026-12-22T13:46:24.000Z",
+  "updatedAt": "2026-12-22T14:11:27.005Z",
   "img_url": "2024/12/mixcollage-14-dec-2024-11-31-pm-1352.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T14:06:04.662Z",
-    "updatedAtTs": 1797948364,
+    "updatedAt": "2026-12-22T14:11:27.005Z",
+    "updatedAtTs": 1797948687,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797948364,
-        9321
+        1797948687,
+        9204
       ],
       "peak24h": [
-        1797862278,
-        9599
+        1797947184,
+        9463
       ],
       "peak48h": [
-        1797775578,
+        1797775888,
         10071
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797775578,
-          10071
-        ],
         [
           1797775888,
           10071
@@ -2316,6 +2312,10 @@
         [
           1797948364,
           9321
+        ],
+        [
+          1797948687,
+          9204
         ]
       ],
       "hourlyPeak": [
@@ -5647,5 +5647,5 @@
     }
   },
   "peak48h": 10071,
-  "peak48hAt": "2026-12-20T14:06:18.000Z"
+  "peak48hAt": "2026-12-20T14:11:28.000Z"
 }
