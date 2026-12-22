@@ -3,16 +3,16 @@
   "appid": "3949040",
   "steamAppid": 3949040,
   "name": "RV There Yet",
-  "players": 5526,
+  "players": 5685,
   "allTimePeak": 100002,
   "peak24h": 5911,
   "peak24hAt": "2026-12-22T20:51:26.000Z",
-  "updatedAt": "2026-12-22T21:36:15.658Z",
+  "updatedAt": "2026-12-22T21:41:20.566Z",
   "img_url": "2025/10/rv-there-yet-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T21:36:15.658Z",
-    "updatedAtTs": 1797975375,
+    "updatedAt": "2026-12-22T21:41:20.566Z",
+    "updatedAtTs": 1797975680,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797975375,
-        5526
+        1797975680,
+        5685
       ],
       "peak24h": [
         1797972686,
         5911
       ],
       "peak48h": [
-        1797802878,
-        6266
+        1797803170,
+        6053
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797802878,
-          6266
-        ],
         [
           1797803170,
           6053
@@ -2332,6 +2328,10 @@
         [
           1797975375,
           5526
+        ],
+        [
+          1797975680,
+          5685
         ]
       ],
       "hourlyPeak": [
@@ -5402,6 +5402,6 @@
       ]
     }
   },
-  "peak48h": 6266,
-  "peak48hAt": "2026-12-20T21:41:18.000Z"
+  "peak48h": 6053,
+  "peak48hAt": "2026-12-20T21:46:10.000Z"
 }
