@@ -3,16 +3,16 @@
   "appid": "400",
   "steamAppid": 400,
   "name": "Portal",
-  "players": 1164,
+  "players": 1133,
   "allTimePeak": 20672,
   "peak24h": 1164,
   "peak24hAt": "2026-12-22T18:21:18.000Z",
-  "updatedAt": "2026-12-22T18:26:09.765Z",
+  "updatedAt": "2026-12-22T18:31:40.664Z",
   "img_url": "2024/12/mixcollage-13-dec-2024-07-12-am-9516-1.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T18:26:09.765Z",
-    "updatedAtTs": 1797963969,
+    "updatedAt": "2026-12-22T18:31:40.664Z",
+    "updatedAtTs": 1797964300,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797963969,
-        1164
+        1797964300,
+        1133
       ],
       "peak24h": [
         1797963678,
         1164
       ],
       "peak48h": [
-        1797791488,
-        1262
+        1797792380,
+        1255
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797791488,
-          1262
-        ],
         [
           1797791771,
           1241
@@ -2320,6 +2316,10 @@
         [
           1797963969,
           1164
+        ],
+        [
+          1797964300,
+          1133
         ]
       ],
       "hourlyPeak": [
@@ -5009,7 +5009,7 @@
         ],
         [
           1797789600,
-          1246
+          1262
         ]
       ],
       "dailyPeak": [
@@ -6030,6 +6030,6 @@
       ]
     }
   },
-  "peak48h": 1262,
-  "peak48hAt": "2026-12-20T18:31:28.000Z"
+  "peak48h": 1255,
+  "peak48hAt": "2026-12-20T18:46:20.000Z"
 }
