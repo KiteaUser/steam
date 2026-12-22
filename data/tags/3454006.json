@@ -3,16 +3,16 @@
   "appid": "3059520",
   "steamAppid": 3059520,
   "name": "F1 25",
-  "players": 5600,
+  "players": 5537,
   "allTimePeak": 22595,
   "peak24h": 6026,
   "peak24hAt": "2026-12-22T15:16:43.000Z",
-  "updatedAt": "2026-12-22T20:26:13.837Z",
+  "updatedAt": "2026-12-22T20:31:21.902Z",
   "img_url": "2025/03/f1-25-video-game-cover-art-tag.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T20:26:13.837Z",
-    "updatedAtTs": 1797971173,
+    "updatedAt": "2026-12-22T20:31:21.902Z",
+    "updatedAtTs": 1797971481,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797971173,
-        5600
+        1797971481,
+        5537
       ],
       "peak24h": [
         1797952603,
         6026
       ],
       "peak48h": [
-        1797798680,
-        6224
+        1797798975,
+        6095
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797798680,
-          6224
-        ],
         [
           1797798975,
           6095
@@ -2328,6 +2324,10 @@
         [
           1797971173,
           5600
+        ],
+        [
+          1797971481,
+          5537
         ]
       ],
       "hourlyPeak": [
@@ -5422,6 +5422,6 @@
       ]
     }
   },
-  "peak48h": 6224,
-  "peak48hAt": "2026-12-20T20:31:20.000Z"
+  "peak48h": 6095,
+  "peak48hAt": "2026-12-20T20:36:15.000Z"
 }
