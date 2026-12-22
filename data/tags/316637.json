@@ -3,16 +3,16 @@
   "appid": "360430",
   "steamAppid": 360430,
   "name": "Mafia 3",
-  "players": 1347,
+  "players": 1337,
   "allTimePeak": 47822,
   "peak24h": 1371,
   "peak24hAt": "2026-12-21T19:41:34.000Z",
-  "updatedAt": "2026-12-22T18:51:19.643Z",
+  "updatedAt": "2026-12-22T18:56:19.924Z",
   "img_url": "2024/12/mixcollage-07-dec-2024-11-49-pm-8080.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T18:51:19.643Z",
-    "updatedAtTs": 1797965479,
+    "updatedAt": "2026-12-22T18:56:19.924Z",
+    "updatedAtTs": 1797965779,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797965479,
-        1347
+        1797965779,
+        1337
       ],
       "peak24h": [
         1797882094,
         1371
       ],
       "peak48h": [
-        1797792969,
+        1797793288,
         1591
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797792969,
-          1591
-        ],
         [
           1797793288,
           1591
@@ -2328,6 +2324,10 @@
         [
           1797965479,
           1347
+        ],
+        [
+          1797965779,
+          1337
         ]
       ],
       "hourlyPeak": [
@@ -5835,5 +5835,5 @@
     }
   },
   "peak48h": 1591,
-  "peak48hAt": "2026-12-20T18:56:09.000Z"
+  "peak48hAt": "2026-12-20T19:01:28.000Z"
 }
