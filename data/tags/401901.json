@@ -3,16 +3,16 @@
   "appid": "1366540",
   "steamAppid": 1366540,
   "name": "Dyson Sphere Program",
-  "players": 4492,
+  "players": 4530,
   "allTimePeak": 59815,
-  "peak24h": 4696,
-  "peak24hAt": "2026-12-21T14:46:11.000Z",
-  "updatedAt": "2026-12-22T14:41:21.004Z",
+  "peak24h": 4633,
+  "peak24hAt": "2026-12-22T14:01:54.000Z",
+  "updatedAt": "2026-12-22T14:46:20.640Z",
   "img_url": "2024/12/mixcollage-08-dec-2024-11-55-pm-5416.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T14:41:21.004Z",
-    "updatedAtTs": 1797950481,
+    "updatedAt": "2026-12-22T14:46:20.640Z",
+    "updatedAtTs": 1797950780,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797950481,
-        4492
+        1797950780,
+        4530
       ],
       "peak24h": [
-        1797864371,
-        4696
+        1797948114,
+        4633
       ],
       "peak48h": [
-        1797777976,
+        1797778281,
         4974
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797777976,
-          4974
-        ],
         [
           1797778281,
           4974
@@ -2312,6 +2308,10 @@
         [
           1797950481,
           4492
+        ],
+        [
+          1797950780,
+          4530
         ]
       ],
       "hourlyPeak": [
@@ -5615,5 +5615,5 @@
     }
   },
   "peak48h": 4974,
-  "peak48hAt": "2026-12-20T14:46:16.000Z"
+  "peak48hAt": "2026-12-20T14:51:21.000Z"
 }
