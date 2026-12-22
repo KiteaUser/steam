@@ -3,16 +3,16 @@
   "appid": "359320",
   "steamAppid": 359320,
   "name": "Elite Dangerous",
-  "players": 5141,
+  "players": 5122,
   "allTimePeak": 28923,
   "peak24h": 5237,
   "peak24hAt": "2026-12-22T20:21:16.000Z",
-  "updatedAt": "2026-12-22T21:21:14.658Z",
+  "updatedAt": "2026-12-22T21:26:14.482Z",
   "img_url": "2024/12/mixcollage-10-dec-2024-02-41-pm-1768.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T21:21:14.658Z",
-    "updatedAtTs": 1797974474,
+    "updatedAt": "2026-12-22T21:26:14.482Z",
+    "updatedAtTs": 1797974774,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797974474,
-        5141
+        1797974774,
+        5122
       ],
       "peak24h": [
         1797970876,
         5237
       ],
       "peak48h": [
-        1797801676,
-        5919
+        1797802276,
+        5810
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797801676,
-          5919
-        ],
-        [
-          1797801968,
-          5832
-        ],
         [
           1797802276,
           5810
@@ -2332,6 +2324,10 @@
         [
           1797974474,
           5141
+        ],
+        [
+          1797974774,
+          5122
         ]
       ],
       "hourlyPeak": [
@@ -5910,6 +5906,6 @@
       ]
     }
   },
-  "peak48h": 5919,
-  "peak48hAt": "2026-12-20T21:21:16.000Z"
+  "peak48h": 5810,
+  "peak48hAt": "2026-12-20T21:31:16.000Z"
 }

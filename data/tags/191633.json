@@ -3,16 +3,16 @@
   "appid": "1124300",
   "steamAppid": 1124300,
   "name": "HUMANKIND",
-  "players": 536,
+  "players": 540,
   "allTimePeak": 55284,
   "peak24h": 570,
   "peak24hAt": "2026-12-21T21:51:27.000Z",
-  "updatedAt": "2026-12-22T21:21:14.658Z",
+  "updatedAt": "2026-12-22T21:26:14.482Z",
   "img_url": "2024/12/mixcollage-07-dec-2024-02-46-am-9278.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T21:21:14.658Z",
-    "updatedAtTs": 1797974474,
+    "updatedAt": "2026-12-22T21:26:14.482Z",
+    "updatedAtTs": 1797974774,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797974474,
-        536
+        1797974774,
+        540
       ],
       "peak24h": [
         1797889887,
         570
       ],
       "peak48h": [
-        1797801676,
-        629
+        1797802276,
+        617
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797801676,
-          629
-        ],
-        [
-          1797801968,
-          617
-        ],
         [
           1797802276,
           617
@@ -2332,6 +2324,10 @@
         [
           1797974474,
           536
+        ],
+        [
+          1797974774,
+          540
         ]
       ],
       "hourlyPeak": [
@@ -5606,6 +5602,6 @@
       ]
     }
   },
-  "peak48h": 629,
-  "peak48hAt": "2026-12-20T21:21:16.000Z"
+  "peak48h": 617,
+  "peak48hAt": "2026-12-20T21:31:16.000Z"
 }
