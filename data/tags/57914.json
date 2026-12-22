@@ -3,16 +3,16 @@
   "appid": "438100",
   "steamAppid": 438100,
   "name": "VRChat",
-  "players": 48596,
+  "players": 48417,
   "allTimePeak": 79593,
   "peak24h": 56734,
   "peak24hAt": "2026-12-21T14:56:21.000Z",
-  "updatedAt": "2026-12-22T05:51:12.043Z",
+  "updatedAt": "2026-12-22T05:56:34.331Z",
   "img_url": "2025/02/vr-chat-tag-cover.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T05:51:12.043Z",
-    "updatedAtTs": 1797918672,
+    "updatedAt": "2026-12-22T05:56:34.331Z",
+    "updatedAtTs": 1797918994,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797918672,
-        48596
+        1797918994,
+        48417
       ],
       "peak24h": [
         1797864981,
         56734
       ],
       "peak48h": [
-        1797746165,
+        1797746510,
         63985
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797746165,
-          63985
-        ],
         [
           1797746510,
           63985
@@ -2316,6 +2312,10 @@
         [
           1797918672,
           48596
+        ],
+        [
+          1797918994,
+          48417
         ]
       ],
       "hourlyPeak": [
@@ -5811,5 +5811,5 @@
     }
   },
   "peak48h": 63985,
-  "peak48hAt": "2026-12-20T05:56:05.000Z"
+  "peak48hAt": "2026-12-20T06:01:50.000Z"
 }
