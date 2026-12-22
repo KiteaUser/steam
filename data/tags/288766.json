@@ -3,16 +3,16 @@
   "appid": "305620",
   "steamAppid": 305620,
   "name": "The Long Dark",
-  "players": 3048,
+  "players": 3000,
   "allTimePeak": 15037,
   "peak24h": 4930,
   "peak24hAt": "2026-12-22T14:56:11.000Z",
-  "updatedAt": "2026-12-22T23:46:41.195Z",
+  "updatedAt": "2026-12-22T23:51:22.102Z",
   "img_url": "2024/12/mixcollage-07-dec-2024-01-23-am-8867.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T23:46:41.195Z",
-    "updatedAtTs": 1797983201,
+    "updatedAt": "2026-12-22T23:51:22.102Z",
+    "updatedAtTs": 1797983482,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797983201,
-        3048
+        1797983482,
+        3000
       ],
       "peak24h": [
         1797951371,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797810674,
-          3387
-        ],
         [
           1797810973,
           3362
@@ -2328,6 +2324,10 @@
         [
           1797983201,
           3048
+        ],
+        [
+          1797983482,
+          3000
         ]
       ],
       "hourlyPeak": [
