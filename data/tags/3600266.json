@@ -3,16 +3,16 @@
   "appid": "1766060",
   "steamAppid": 1766060,
   "name": "HumanitZ",
-  "players": 1212,
+  "players": 1210,
   "allTimePeak": 12674,
   "peak24h": 1217,
   "peak24hAt": "2026-12-21T15:21:06.000Z",
-  "updatedAt": "2026-12-22T14:36:59.420Z",
+  "updatedAt": "2026-12-22T14:41:21.004Z",
   "img_url": "2026/02/humanitz-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T14:36:59.420Z",
-    "updatedAtTs": 1797950219,
+    "updatedAt": "2026-12-22T14:41:21.004Z",
+    "updatedAtTs": 1797950481,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797950219,
-        1212
+        1797950481,
+        1210
       ],
       "peak24h": [
         1797866466,
         1217
       ],
       "peak48h": [
-        1797777679,
-        1486
+        1797778562,
+        1477
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797777679,
-          1486
-        ],
         [
           1797777976,
           1471
@@ -2308,6 +2304,10 @@
         [
           1797950219,
           1212
+        ],
+        [
+          1797950481,
+          1210
         ]
       ],
       "hourlyPeak": [
@@ -5482,6 +5482,6 @@
       ]
     }
   },
-  "peak48h": 1486,
-  "peak48hAt": "2026-12-20T14:41:19.000Z"
+  "peak48h": 1477,
+  "peak48hAt": "2026-12-20T14:56:02.000Z"
 }

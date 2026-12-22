@@ -3,16 +3,16 @@
   "appid": "1549250",
   "steamAppid": 1549250,
   "name": "Undecember",
-  "players": 314,
+  "players": 310,
   "allTimePeak": 46103,
   "peak24h": 343,
   "peak24hAt": "2026-12-22T13:06:17.000Z",
-  "updatedAt": "2026-12-22T14:36:59.420Z",
+  "updatedAt": "2026-12-22T14:41:21.004Z",
   "img_url": "2024/11/mixcollage-22-nov-2024-01-18-am-2098.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T14:36:59.420Z",
-    "updatedAtTs": 1797950219,
+    "updatedAt": "2026-12-22T14:41:21.004Z",
+    "updatedAtTs": 1797950481,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797950219,
-        314
+        1797950481,
+        310
       ],
       "peak24h": [
         1797944777,
         343
       ],
       "peak48h": [
-        1797777679,
-        381
+        1797777976,
+        373
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797777679,
-          381
-        ],
         [
           1797777976,
           373
@@ -2312,6 +2308,10 @@
         [
           1797950219,
           314
+        ],
+        [
+          1797950481,
+          310
         ]
       ],
       "hourlyPeak": [
@@ -5530,6 +5530,6 @@
       ]
     }
   },
-  "peak48h": 381,
-  "peak48hAt": "2026-12-20T14:41:19.000Z"
+  "peak48h": 373,
+  "peak48hAt": "2026-12-20T14:46:16.000Z"
 }

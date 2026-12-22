@@ -3,16 +3,16 @@
   "appid": "666140",
   "steamAppid": 666140,
   "name": "My Time at Portia",
-  "players": 465,
+  "players": 467,
   "allTimePeak": 13299,
   "peak24h": 498,
   "peak24hAt": "2026-12-22T14:01:54.000Z",
-  "updatedAt": "2026-12-22T14:36:59.420Z",
+  "updatedAt": "2026-12-22T14:41:21.004Z",
   "img_url": "2024/12/mixcollage-13-dec-2024-10-05-am-7441.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T14:36:59.420Z",
-    "updatedAtTs": 1797950219,
+    "updatedAt": "2026-12-22T14:41:21.004Z",
+    "updatedAtTs": 1797950481,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797950219,
-        465
+        1797950481,
+        467
       ],
       "peak24h": [
         1797948114,
         498
       ],
       "peak48h": [
-        1797777679,
-        528
+        1797778281,
+        523
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797777679,
-          528
-        ],
         [
           1797777976,
           519
@@ -2312,6 +2308,10 @@
         [
           1797950219,
           465
+        ],
+        [
+          1797950481,
+          467
         ]
       ],
       "hourlyPeak": [
@@ -5786,6 +5786,6 @@
       ]
     }
   },
-  "peak48h": 528,
-  "peak48hAt": "2026-12-20T14:41:19.000Z"
+  "peak48h": 523,
+  "peak48hAt": "2026-12-20T14:51:21.000Z"
 }

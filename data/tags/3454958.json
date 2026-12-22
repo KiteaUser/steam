@@ -7,12 +7,12 @@
   "allTimePeak": 11783,
   "peak24h": 1503,
   "peak24hAt": "2026-12-22T13:21:25.000Z",
-  "updatedAt": "2026-12-22T14:36:59.420Z",
+  "updatedAt": "2026-12-22T14:41:21.004Z",
   "img_url": "2025/04/nobunaga-s-ambition-awakening-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T14:36:59.420Z",
-    "updatedAtTs": 1797950219,
+    "updatedAt": "2026-12-22T14:41:21.004Z",
+    "updatedAtTs": 1797950481,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,7 +23,7 @@
     },
     "summary": {
       "current": [
-        1797950219,
+        1797950481,
         1315
       ],
       "peak24h": [
@@ -31,8 +31,8 @@
         1503
       ],
       "peak48h": [
-        1797777679,
-        1586
+        1797857472,
+        1565
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797777679,
-          1586
-        ],
         [
           1797777976,
           1519
@@ -2311,6 +2307,10 @@
         ],
         [
           1797950219,
+          1315
+        ],
+        [
+          1797950481,
           1315
         ]
       ],
@@ -5542,6 +5542,6 @@
       ]
     }
   },
-  "peak48h": 1586,
-  "peak48hAt": "2026-12-20T14:41:19.000Z"
+  "peak48h": 1565,
+  "peak48hAt": "2026-12-21T12:51:12.000Z"
 }

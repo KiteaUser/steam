@@ -3,16 +3,16 @@
   "appid": "447040",
   "steamAppid": 447040,
   "name": "WatchDogs 2",
-  "players": 2017,
+  "players": 2016,
   "allTimePeak": 18138,
   "peak24h": 2078,
   "peak24hAt": "2026-12-22T14:11:27.000Z",
-  "updatedAt": "2026-12-22T14:36:59.420Z",
+  "updatedAt": "2026-12-22T14:41:21.004Z",
   "img_url": "2024/12/mixcollage-04-dec-2024-07-11-am-1048.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T14:36:59.420Z",
-    "updatedAtTs": 1797950219,
+    "updatedAt": "2026-12-22T14:41:21.004Z",
+    "updatedAtTs": 1797950481,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797950219,
-        2017
+        1797950481,
+        2016
       ],
       "peak24h": [
         1797948687,
         2078
       ],
       "peak48h": [
-        1797777679,
-        2400
+        1797777976,
+        2334
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797777679,
-          2400
-        ],
         [
           1797777976,
           2334
@@ -2312,6 +2308,10 @@
         [
           1797950219,
           2017
+        ],
+        [
+          1797950481,
+          2016
         ]
       ],
       "hourlyPeak": [
@@ -5814,6 +5814,6 @@
       ]
     }
   },
-  "peak48h": 2400,
-  "peak48hAt": "2026-12-20T14:41:19.000Z"
+  "peak48h": 2334,
+  "peak48hAt": "2026-12-20T14:46:16.000Z"
 }
