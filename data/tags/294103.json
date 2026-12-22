@@ -3,16 +3,16 @@
   "appid": "1084600",
   "steamAppid": 1084600,
   "name": "My Time at Sandrock",
-  "players": 1091,
+  "players": 1067,
   "allTimePeak": 21778,
   "peak24h": 1255,
   "peak24hAt": "2026-12-22T13:46:24.000Z",
-  "updatedAt": "2026-12-22T16:01:41.833Z",
+  "updatedAt": "2026-12-22T16:06:19.035Z",
   "img_url": "2024/12/mixcollage-09-dec-2024-11-05-am-2458.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T16:01:41.833Z",
-    "updatedAtTs": 1797955301,
+    "updatedAt": "2026-12-22T16:06:19.035Z",
+    "updatedAtTs": 1797955579,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797955301,
-        1091
+        1797955579,
+        1067
       ],
       "peak24h": [
         1797947184,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797782763,
-          1325
-        ],
         [
           1797783069,
           1288
@@ -2312,6 +2308,10 @@
         [
           1797955301,
           1091
+        ],
+        [
+          1797955579,
+          1067
         ]
       ],
       "hourlyPeak": [
@@ -5001,7 +5001,7 @@
         ],
         [
           1797782400,
-          1308
+          1325
         ]
       ],
       "dailyPeak": [

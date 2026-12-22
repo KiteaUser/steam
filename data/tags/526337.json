@@ -3,16 +3,16 @@
   "appid": "1206560",
   "steamAppid": 1206560,
   "name": "WorldBox - God Simulator",
-  "players": 1582,
+  "players": 1556,
   "allTimePeak": 11034,
   "peak24h": 1644,
   "peak24hAt": "2026-12-22T14:56:11.000Z",
-  "updatedAt": "2026-12-22T16:01:41.833Z",
+  "updatedAt": "2026-12-22T16:06:19.035Z",
   "img_url": "2024/12/mixcollage-01-dec-2024-11-49-am-3589.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T16:01:41.833Z",
-    "updatedAtTs": 1797955301,
+    "updatedAt": "2026-12-22T16:06:19.035Z",
+    "updatedAtTs": 1797955579,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797955301,
-        1582
+        1797955579,
+        1556
       ],
       "peak24h": [
         1797951371,
         1644
       ],
       "peak48h": [
-        1797782763,
-        1668
+        1797951371,
+        1644
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797782763,
-          1668
-        ],
         [
           1797783069,
           1641
@@ -2312,6 +2308,10 @@
         [
           1797955301,
           1582
+        ],
+        [
+          1797955579,
+          1556
         ]
       ],
       "hourlyPeak": [
@@ -5001,7 +5001,7 @@
         ],
         [
           1797782400,
-          1641
+          1668
         ]
       ],
       "dailyPeak": [
@@ -5570,6 +5570,6 @@
       ]
     }
   },
-  "peak48h": 1668,
-  "peak48hAt": "2026-12-20T16:06:03.000Z"
+  "peak48h": 1644,
+  "peak48hAt": "2026-12-22T14:56:11.000Z"
 }
