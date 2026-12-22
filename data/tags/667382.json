@@ -3,16 +3,16 @@
   "appid": "1601570",
   "steamAppid": 1601570,
   "name": "The Alters",
-  "players": 413,
+  "players": 406,
   "allTimePeak": 18120,
   "peak24h": 494,
   "peak24hAt": "2026-12-21T19:41:34.000Z",
-  "updatedAt": "2026-12-22T18:01:38.312Z",
+  "updatedAt": "2026-12-22T18:06:32.231Z",
   "img_url": "2024/12/mixcollage-13-dec-2024-10-02-am-8332.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T18:01:38.312Z",
-    "updatedAtTs": 1797962498,
+    "updatedAt": "2026-12-22T18:06:32.231Z",
+    "updatedAtTs": 1797962792,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797962498,
-        413
+        1797962792,
+        406
       ],
       "peak24h": [
         1797882094,
         494
       ],
       "peak48h": [
-        1797789986,
+        1797790292,
         542
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797789986,
-          542
-        ],
         [
           1797790292,
           542
@@ -2324,6 +2320,10 @@
         [
           1797962498,
           413
+        ],
+        [
+          1797962792,
+          406
         ]
       ],
       "hourlyPeak": [
@@ -5010,6 +5010,10 @@
         [
           1797786000,
           551
+        ],
+        [
+          1797789600,
+          542
         ]
       ],
       "dailyPeak": [
@@ -5411,5 +5415,5 @@
     }
   },
   "peak48h": 542,
-  "peak48hAt": "2026-12-20T18:06:26.000Z"
+  "peak48hAt": "2026-12-20T18:11:32.000Z"
 }

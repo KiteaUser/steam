@@ -3,16 +3,16 @@
   "appid": "4465480",
   "steamAppid": 4465480,
   "name": "Counter-Strike:Global Offensive",
-  "players": 6630,
+  "players": 6557,
   "allTimePeak": 68231,
   "peak24h": 6638,
   "peak24hAt": "2026-12-22T17:26:17.000Z",
-  "updatedAt": "2026-12-22T18:01:38.312Z",
+  "updatedAt": "2026-12-22T18:06:32.231Z",
   "img_url": "2024/12/mixcollage-25-dec-2024-07-28-am-3495.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T18:01:38.312Z",
-    "updatedAtTs": 1797962498,
+    "updatedAt": "2026-12-22T18:06:32.231Z",
+    "updatedAtTs": 1797962792,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797962498,
-        6630
+        1797962792,
+        6557
       ],
       "peak24h": [
         1797960377,
         6638
       ],
       "peak48h": [
-        1797789986,
+        1797790292,
         6767
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797789986,
-          6767
-        ],
         [
           1797790292,
           6767
@@ -2324,6 +2320,10 @@
         [
           1797962498,
           6630
+        ],
+        [
+          1797962792,
+          6557
         ]
       ],
       "hourlyPeak": [
@@ -5010,6 +5010,10 @@
         [
           1797786000,
           6941
+        ],
+        [
+          1797789600,
+          6767
         ]
       ],
       "dailyPeak": [
@@ -5363,5 +5367,5 @@
     }
   },
   "peak48h": 6767,
-  "peak48hAt": "2026-12-20T18:06:26.000Z"
+  "peak48hAt": "2026-12-20T18:11:32.000Z"
 }
