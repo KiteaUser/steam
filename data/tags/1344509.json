@@ -3,16 +3,16 @@
   "appid": "1645820",
   "steamAppid": 1645820,
   "name": "SurrounDead",
-  "players": 1008,
+  "players": 1003,
   "allTimePeak": 10762,
   "peak24h": 1038,
   "peak24hAt": "2026-12-22T19:16:42.000Z",
-  "updatedAt": "2026-12-22T21:41:20.566Z",
+  "updatedAt": "2026-12-22T21:46:31.728Z",
   "img_url": "2024/12/mixcollage-12-dec-2024-07-18-am-5609.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T21:41:20.566Z",
-    "updatedAtTs": 1797975680,
+    "updatedAt": "2026-12-22T21:46:31.728Z",
+    "updatedAtTs": 1797975991,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797975680,
-        1008
+        1797975991,
+        1003
       ],
       "peak24h": [
         1797967002,
         1038
       ],
       "peak48h": [
-        1797803170,
-        1180
+        1797803477,
+        1156
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797803170,
-          1180
-        ],
         [
           1797803477,
           1156
@@ -2324,6 +2320,10 @@
         [
           1797975680,
           1008
+        ],
+        [
+          1797975991,
+          1003
         ]
       ],
       "hourlyPeak": [
@@ -5558,6 +5558,6 @@
       ]
     }
   },
-  "peak48h": 1180,
-  "peak48hAt": "2026-12-20T21:46:10.000Z"
+  "peak48h": 1156,
+  "peak48hAt": "2026-12-20T21:51:17.000Z"
 }
