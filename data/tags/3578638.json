@@ -3,16 +3,16 @@
   "appid": "4128260",
   "steamAppid": 4128260,
   "name": "Highguard",
-  "players": 2,
+  "players": 1,
   "allTimePeak": 97249,
   "peak24h": 5,
   "peak24hAt": "2026-12-22T15:02:28.000Z",
-  "updatedAt": "2026-12-22T19:21:12.067Z",
+  "updatedAt": "2026-12-22T19:26:13.333Z",
   "img_url": "2025/12/highguard-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T19:21:12.067Z",
-    "updatedAtTs": 1797967272,
+    "updatedAt": "2026-12-22T19:26:13.333Z",
+    "updatedAtTs": 1797967573,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1797967272,
-        2
+        1797967573,
+        1
       ],
       "peak24h": [
         1797951748,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797794496,
-          3
-        ],
-        [
-          1797794766,
-          4
-        ],
         [
           1797795082,
           4
@@ -2328,6 +2320,10 @@
         [
           1797967272,
           2
+        ],
+        [
+          1797967573,
+          1
         ]
       ],
       "hourlyPeak": [
@@ -4917,7 +4913,7 @@
         ],
         [
           1797793200,
-          3
+          4
         ]
       ],
       "dailyPeak": [
