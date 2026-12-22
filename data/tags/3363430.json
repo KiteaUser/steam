@@ -3,16 +3,16 @@
   "appid": "20900",
   "steamAppid": 20900,
   "name": "The Witcher: Enhanced Edition",
-  "players": 1047,
+  "players": 999,
   "allTimePeak": 12685,
   "peak24h": 1133,
   "peak24hAt": "2026-12-22T20:16:12.000Z",
-  "updatedAt": "2026-12-22T21:06:29.411Z",
+  "updatedAt": "2026-12-22T21:11:21.729Z",
   "img_url": "2025/01/mixcollage-06-jan-2025-11-57-am-4312.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T21:06:29.411Z",
-    "updatedAtTs": 1797973589,
+    "updatedAt": "2026-12-22T21:11:21.729Z",
+    "updatedAtTs": 1797973881,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797973589,
-        1047
+        1797973881,
+        999
       ],
       "peak24h": [
         1797970572,
         1133
       ],
       "peak48h": [
-        1797801074,
-        1197
+        1797801386,
+        1171
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797801074,
-          1197
-        ],
         [
           1797801386,
           1171
@@ -2332,6 +2328,10 @@
         [
           1797973589,
           1047
+        ],
+        [
+          1797973881,
+          999
         ]
       ],
       "hourlyPeak": [
@@ -6042,6 +6042,6 @@
       ]
     }
   },
-  "peak48h": 1197,
-  "peak48hAt": "2026-12-20T21:11:14.000Z"
+  "peak48h": 1171,
+  "peak48hAt": "2026-12-20T21:16:26.000Z"
 }
