@@ -3,16 +3,16 @@
   "appid": "2457220",
   "steamAppid": 2457220,
   "name": "Avowed",
-  "players": 414,
+  "players": 408,
   "allTimePeak": 19198,
   "peak24h": 463,
   "peak24hAt": "2026-12-22T21:46:31.000Z",
-  "updatedAt": "2026-12-22T22:21:31.898Z",
+  "updatedAt": "2026-12-22T22:26:20.273Z",
   "img_url": "2025/02/avowed-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T22:21:31.898Z",
-    "updatedAtTs": 1797978091,
+    "updatedAt": "2026-12-22T22:26:20.273Z",
+    "updatedAtTs": 1797978380,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797978091,
-        414
+        1797978380,
+        408
       ],
       "peak24h": [
         1797975991,
         463
       ],
       "peak48h": [
-        1797805575,
-        545
+        1797805883,
+        538
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797805575,
-          545
-        ],
         [
           1797805883,
           538
@@ -2324,6 +2320,10 @@
         [
           1797978091,
           414
+        ],
+        [
+          1797978380,
+          408
         ]
       ],
       "hourlyPeak": [
@@ -5430,6 +5430,6 @@
       ]
     }
   },
-  "peak48h": 545,
-  "peak48hAt": "2026-12-20T22:26:15.000Z"
+  "peak48h": 538,
+  "peak48hAt": "2026-12-20T22:31:23.000Z"
 }
