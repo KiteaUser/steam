@@ -3,16 +3,16 @@
   "appid": "1086940",
   "steamAppid": 1086940,
   "name": "Baldur's Gate 3",
-  "players": 44756,
+  "players": 44386,
   "allTimePeak": 875343,
   "peak24h": 45344,
   "peak24hAt": "2026-12-22T21:01:41.000Z",
-  "updatedAt": "2026-12-22T21:31:47.673Z",
+  "updatedAt": "2026-12-22T21:36:15.658Z",
   "img_url": "2024/12/mixcollage-08-dec-2024-02-20-pm-5221.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T21:31:47.673Z",
-    "updatedAtTs": 1797975107,
+    "updatedAt": "2026-12-22T21:36:15.658Z",
+    "updatedAtTs": 1797975375,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797975107,
-        44756
+        1797975375,
+        44386
       ],
       "peak24h": [
         1797973301,
         45344
       ],
       "peak48h": [
-        1797802574,
-        53107
+        1797802878,
+        52561
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797802574,
-          53107
-        ],
         [
           1797802878,
           52561
@@ -2332,6 +2328,10 @@
         [
           1797975107,
           44756
+        ],
+        [
+          1797975375,
+          44386
         ]
       ],
       "hourlyPeak": [
@@ -5646,6 +5646,6 @@
       ]
     }
   },
-  "peak48h": 53107,
-  "peak48hAt": "2026-12-20T21:36:14.000Z"
+  "peak48h": 52561,
+  "peak48hAt": "2026-12-20T21:41:18.000Z"
 }
