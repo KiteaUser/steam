@@ -3,16 +3,16 @@
   "appid": "1928420",
   "steamAppid": 1928420,
   "name": "Farlight 84",
-  "players": 396,
+  "players": 376,
   "allTimePeak": 41396,
   "peak24h": 437,
   "peak24hAt": "2026-12-22T18:26:09.000Z",
-  "updatedAt": "2026-12-22T19:51:19.462Z",
+  "updatedAt": "2026-12-22T19:56:10.865Z",
   "img_url": "2024/12/mixcollage-08-dec-2024-08-17-am-8368.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T19:51:19.462Z",
-    "updatedAtTs": 1797969079,
+    "updatedAt": "2026-12-22T19:56:10.865Z",
+    "updatedAtTs": 1797969370,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797969079,
-        396
+        1797969370,
+        376
       ],
       "peak24h": [
         1797963969,
         437
       ],
       "peak48h": [
-        1797796564,
-        490
+        1797796891,
+        470
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797796564,
-          490
-        ],
         [
           1797796891,
           470
@@ -2328,6 +2324,10 @@
         [
           1797969079,
           396
+        ],
+        [
+          1797969370,
+          376
         ]
       ],
       "hourlyPeak": [
@@ -5522,6 +5522,6 @@
       ]
     }
   },
-  "peak48h": 490,
-  "peak48hAt": "2026-12-20T19:56:04.000Z"
+  "peak48h": 470,
+  "peak48hAt": "2026-12-20T20:01:31.000Z"
 }
