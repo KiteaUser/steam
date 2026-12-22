@@ -3,16 +3,16 @@
   "appid": "552990",
   "steamAppid": 552990,
   "name": "World of Warships",
-  "players": 8630,
+  "players": 8317,
   "allTimePeak": 411338,
   "peak24h": 12982,
   "peak24hAt": "2026-12-22T13:31:43.000Z",
-  "updatedAt": "2026-12-22T16:46:23.427Z",
+  "updatedAt": "2026-12-22T16:51:22.318Z",
   "img_url": "2024/08/world-of-warships.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T16:46:23.427Z",
-    "updatedAtTs": 1797957983,
+    "updatedAt": "2026-12-22T16:51:22.318Z",
+    "updatedAtTs": 1797958282,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797957983,
-        8630
+        1797958282,
+        8317
       ],
       "peak24h": [
         1797946303,
         12982
       ],
       "peak48h": [
-        1797785476,
-        15883
+        1797786090,
+        15845
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797785189,
-          15845
-        ],
-        [
-          1797785476,
-          15883
-        ],
         [
           1797785764,
           15561
@@ -2320,6 +2312,10 @@
         [
           1797957983,
           8630
+        ],
+        [
+          1797958282,
+          8317
         ]
       ],
       "hourlyPeak": [
@@ -5778,6 +5774,6 @@
       ]
     }
   },
-  "peak48h": 15883,
-  "peak48hAt": "2026-12-20T16:51:16.000Z"
+  "peak48h": 15845,
+  "peak48hAt": "2026-12-20T17:01:30.000Z"
 }

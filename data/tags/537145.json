@@ -3,16 +3,16 @@
   "appid": "380600",
   "steamAppid": 380600,
   "name": "Fishing Planet",
-  "players": 4300,
+  "players": 4276,
   "allTimePeak": 9926,
   "peak24h": 4341,
   "peak24hAt": "2026-12-21T17:51:13.000Z",
-  "updatedAt": "2026-12-22T16:46:23.427Z",
+  "updatedAt": "2026-12-22T16:51:22.318Z",
   "img_url": "2024/11/mixcollage-25-nov-2024-07-45-am-2040.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T16:46:23.427Z",
-    "updatedAtTs": 1797957983,
+    "updatedAt": "2026-12-22T16:51:22.318Z",
+    "updatedAtTs": 1797958282,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797957983,
-        4300
+        1797958282,
+        4276
       ],
       "peak24h": [
         1797875473,
         4341
       ],
       "peak48h": [
-        1797785189,
+        1797785764,
         5079
       ],
       "allTimePeak": [
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797785189,
-          5079
-        ],
-        [
-          1797785476,
-          5079
-        ],
         [
           1797785764,
           5079
@@ -2308,6 +2300,10 @@
         [
           1797957983,
           4300
+        ],
+        [
+          1797958282,
+          4276
         ]
       ],
       "hourlyPeak": [
@@ -5871,5 +5867,5 @@
     }
   },
   "peak48h": 5079,
-  "peak48hAt": "2026-12-20T16:46:29.000Z"
+  "peak48hAt": "2026-12-20T16:56:04.000Z"
 }
