@@ -3,16 +3,16 @@
   "appid": "3241660",
   "steamAppid": 3241660,
   "name": "REPO",
-  "players": 30661,
+  "players": 30579,
   "allTimePeak": 271571,
   "peak24h": 30795,
   "peak24hAt": "2026-12-22T14:41:21.000Z",
-  "updatedAt": "2026-12-22T14:46:20.640Z",
+  "updatedAt": "2026-12-22T14:51:21.882Z",
   "img_url": "2025/03/r-e-p-o-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T14:46:20.640Z",
-    "updatedAtTs": 1797950780,
+    "updatedAt": "2026-12-22T14:51:21.882Z",
+    "updatedAtTs": 1797951081,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797950780,
-        30661
+        1797951081,
+        30579
       ],
       "peak24h": [
         1797950481,
         30795
       ],
       "peak48h": [
-        1797778281,
-        35142
+        1797778562,
+        34262
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797778281,
-          35142
-        ],
         [
           1797778562,
           34262
@@ -2316,6 +2312,10 @@
         [
           1797950780,
           30661
+        ],
+        [
+          1797951081,
+          30579
         ]
       ],
       "hourlyPeak": [
@@ -5422,6 +5422,6 @@
       ]
     }
   },
-  "peak48h": 35142,
-  "peak48hAt": "2026-12-20T14:51:21.000Z"
+  "peak48h": 34262,
+  "peak48hAt": "2026-12-20T14:56:02.000Z"
 }

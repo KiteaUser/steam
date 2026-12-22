@@ -3,16 +3,16 @@
   "appid": "1092790",
   "steamAppid": 1092790,
   "name": "Inscryption",
-  "players": 4107,
+  "players": 4121,
   "allTimePeak": 17072,
-  "peak24h": 4314,
-  "peak24hAt": "2026-12-21T14:51:17.000Z",
-  "updatedAt": "2026-12-22T14:46:20.640Z",
+  "peak24h": 4294,
+  "peak24hAt": "2026-12-21T14:56:21.000Z",
+  "updatedAt": "2026-12-22T14:51:21.882Z",
   "img_url": "2024/12/mixcollage-08-dec-2024-01-37-am-7712.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T14:46:20.640Z",
-    "updatedAtTs": 1797950780,
+    "updatedAt": "2026-12-22T14:51:21.882Z",
+    "updatedAtTs": 1797951081,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797950780,
-        4107
+        1797951081,
+        4121
       ],
       "peak24h": [
-        1797864677,
-        4314
+        1797864981,
+        4294
       ],
       "peak48h": [
-        1797778281,
-        4573
+        1797778901,
+        4484
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797778281,
-          4573
-        ],
         [
           1797778562,
           4443
@@ -2316,6 +2312,10 @@
         [
           1797950780,
           4107
+        ],
+        [
+          1797951081,
+          4121
         ]
       ],
       "hourlyPeak": [
@@ -5582,6 +5582,6 @@
       ]
     }
   },
-  "peak48h": 4573,
-  "peak48hAt": "2026-12-20T14:51:21.000Z"
+  "peak48h": 4484,
+  "peak48hAt": "2026-12-20T15:01:41.000Z"
 }

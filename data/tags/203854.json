@@ -3,16 +3,16 @@
   "appid": "1274570",
   "steamAppid": 1274570,
   "name": "DEVOUR",
-  "players": 1533,
+  "players": 1487,
   "allTimePeak": 12331,
   "peak24h": 1533,
   "peak24hAt": "2026-12-22T14:46:20.000Z",
-  "updatedAt": "2026-12-22T14:46:20.640Z",
+  "updatedAt": "2026-12-22T14:51:21.882Z",
   "img_url": "2024/12/mixcollage-10-dec-2024-12-25-pm-1107.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T14:46:20.640Z",
-    "updatedAtTs": 1797950780,
+    "updatedAt": "2026-12-22T14:51:21.882Z",
+    "updatedAtTs": 1797951081,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797950780,
-        1533
+        1797951081,
+        1487
       ],
       "peak24h": [
         1797950780,
         1533
       ],
       "peak48h": [
-        1797778281,
-        1626
+        1797778562,
+        1621
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797778281,
-          1626
-        ],
         [
           1797778562,
           1621
@@ -2312,6 +2308,10 @@
         [
           1797950780,
           1533
+        ],
+        [
+          1797951081,
+          1487
         ]
       ],
       "hourlyPeak": [
@@ -5614,6 +5614,6 @@
       ]
     }
   },
-  "peak48h": 1626,
-  "peak48hAt": "2026-12-20T14:51:21.000Z"
+  "peak48h": 1621,
+  "peak48hAt": "2026-12-20T14:56:02.000Z"
 }

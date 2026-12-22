@@ -3,16 +3,16 @@
   "appid": "1178830",
   "steamAppid": 1178830,
   "name": "Bright Memory: Infinite",
-  "players": 32,
+  "players": 30,
   "allTimePeak": 22076,
   "peak24h": 34,
   "peak24hAt": "2026-12-22T13:51:50.000Z",
-  "updatedAt": "2026-12-22T14:46:20.640Z",
+  "updatedAt": "2026-12-22T14:51:21.882Z",
   "img_url": "2024/12/mixcollage-10-dec-2024-12-45-am-3315.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T14:46:20.640Z",
-    "updatedAtTs": 1797950780,
+    "updatedAt": "2026-12-22T14:51:21.882Z",
+    "updatedAtTs": 1797951081,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1797950780,
-        32
+        1797951081,
+        30
       ],
       "peak24h": [
         1797947510,
         34
       ],
       "peak48h": [
-        1797778281,
-        57
+        1797778562,
+        53
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797778281,
-          57
-        ],
         [
           1797778562,
           53
@@ -2312,6 +2308,10 @@
         [
           1797950780,
           32
+        ],
+        [
+          1797951081,
+          30
         ]
       ],
       "hourlyPeak": [
@@ -5001,7 +5001,7 @@
         ],
         [
           1797775200,
-          55
+          57
         ]
       ],
       "dailyPeak": [
@@ -5574,6 +5574,6 @@
       ]
     }
   },
-  "peak48h": 57,
-  "peak48hAt": "2026-12-20T14:51:21.000Z"
+  "peak48h": 53,
+  "peak48hAt": "2026-12-20T14:56:02.000Z"
 }
