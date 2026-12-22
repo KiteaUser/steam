@@ -3,16 +3,16 @@
   "appid": "2828710",
   "steamAppid": 2828710,
   "name": "Valor Mortis",
-  "players": 480,
+  "players": 500,
   "allTimePeak": 5216,
   "peak24h": 553,
   "peak24hAt": "2026-12-21T20:16:47.000Z",
-  "updatedAt": "2026-12-22T18:56:19.924Z",
+  "updatedAt": "2026-12-22T19:01:36.598Z",
   "img_url": "2025/08/valor-mortis-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-22T18:56:19.924Z",
-    "updatedAtTs": 1797965779,
+    "updatedAt": "2026-12-22T19:01:36.598Z",
+    "updatedAtTs": 1797966096,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1797965779,
-        480
+        1797966096,
+        500
       ],
       "peak24h": [
         1797884207,
         553
       ],
       "peak48h": [
-        1797793288,
+        1797793578,
         644
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797793288,
-          644
-        ],
         [
           1797793578,
           644
@@ -2324,13 +2320,13 @@
         [
           1797965779,
           480
+        ],
+        [
+          1797966096,
+          500
         ]
       ],
       "hourlyPeak": [
-        [
-          1795374000,
-          474
-        ],
         [
           1795377600,
           476
@@ -5014,6 +5010,10 @@
         [
           1797789600,
           622
+        ],
+        [
+          1797793200,
+          644
         ]
       ],
       "dailyPeak": [
@@ -5186,5 +5186,5 @@
     }
   },
   "peak48h": 644,
-  "peak48hAt": "2026-12-20T19:01:28.000Z"
+  "peak48hAt": "2026-12-20T19:06:18.000Z"
 }
