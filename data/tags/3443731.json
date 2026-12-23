@@ -3,16 +3,16 @@
   "appid": "1149620",
   "steamAppid": 1149620,
   "name": "Gas Station Simulator",
-  "players": 238,
+  "players": 260,
   "allTimePeak": 12229,
-  "peak24h": 244,
-  "peak24hAt": "2026-12-22T19:11:44.000Z",
-  "updatedAt": "2026-12-23T19:11:32.079Z",
+  "peak24h": 260,
+  "peak24hAt": "2026-12-23T19:16:44.000Z",
+  "updatedAt": "2026-12-23T19:16:44.280Z",
   "img_url": "2025/03/gas-station-simulator-tag-image.jpeg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-23T19:11:32.079Z",
-    "updatedAtTs": 1798053092,
+    "updatedAt": "2026-12-23T19:16:44.280Z",
+    "updatedAtTs": 1798053404,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798053092,
-        238
+        1798053404,
+        260
       ],
       "peak24h": [
-        1797966704,
-        244
+        1798053404,
+        260
       ],
       "peak48h": [
-        1797880573,
-        250
+        1798053404,
+        260
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797880573,
-          250
-        ],
         [
           1797880875,
           242
@@ -2344,6 +2340,10 @@
         [
           1798053092,
           238
+        ],
+        [
+          1798053404,
+          260
         ]
       ],
       "hourlyPeak": [
@@ -5618,6 +5618,6 @@
       ]
     }
   },
-  "peak48h": 250,
-  "peak48hAt": "2026-12-21T19:16:13.000Z"
+  "peak48h": 260,
+  "peak48hAt": "2026-12-23T19:16:44.000Z"
 }
