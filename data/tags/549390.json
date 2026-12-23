@@ -3,16 +3,16 @@
   "appid": "1478500",
   "steamAppid": 1478500,
   "name": "Big Walk",
-  "players": 10740,
+  "players": 10804,
   "allTimePeak": 46409,
   "peak24h": 11187,
   "peak24hAt": "2026-12-22T14:11:27.000Z",
-  "updatedAt": "2026-12-23T14:01:42.099Z",
+  "updatedAt": "2026-12-23T14:06:28.485Z",
   "img_url": "2025/07/big-walk-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-23T14:01:42.099Z",
-    "updatedAtTs": 1798034502,
+    "updatedAt": "2026-12-23T14:06:28.485Z",
+    "updatedAtTs": 1798034788,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798034502,
-        10740
+        1798034788,
+        10804
       ],
       "peak24h": [
         1797948687,
         11187
       ],
       "peak48h": [
-        1797861972,
+        1797862278,
         11861
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797861972,
-          11861
-        ],
         [
           1797862278,
           11861
@@ -2344,6 +2340,10 @@
         [
           1798034502,
           10740
+        ],
+        [
+          1798034788,
+          10804
         ]
       ],
       "hourlyPeak": [
@@ -5383,5 +5383,5 @@
     }
   },
   "peak48h": 11861,
-  "peak48hAt": "2026-12-21T14:06:12.000Z"
+  "peak48hAt": "2026-12-21T14:11:18.000Z"
 }
