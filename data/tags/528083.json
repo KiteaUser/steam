@@ -3,16 +3,16 @@
   "appid": "690830",
   "steamAppid": 690830,
   "name": "Foundation",
-  "players": 1421,
+  "players": 1431,
   "allTimePeak": 18448,
-  "peak24h": 1492,
-  "peak24hAt": "2026-12-22T20:46:19.000Z",
-  "updatedAt": "2026-12-23T20:46:12.540Z",
+  "peak24h": 1483,
+  "peak24hAt": "2026-12-23T19:26:34.000Z",
+  "updatedAt": "2026-12-23T20:51:16.311Z",
   "img_url": "2025/03/foundation-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-23T20:46:12.540Z",
-    "updatedAtTs": 1798058772,
+    "updatedAt": "2026-12-23T20:51:16.311Z",
+    "updatedAtTs": 1798059076,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798058772,
-        1421
+        1798059076,
+        1431
       ],
       "peak24h": [
-        1797972379,
-        1492
+        1798053994,
+        1483
       ],
       "peak48h": [
-        1797886005,
-        1598
+        1797886281,
+        1587
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797886005,
-          1598
-        ],
         [
           1797886281,
           1587
@@ -2348,6 +2344,10 @@
         [
           1798058772,
           1421
+        ],
+        [
+          1798059076,
+          1431
         ]
       ],
       "hourlyPeak": [
@@ -5750,6 +5750,6 @@
       ]
     }
   },
-  "peak48h": 1598,
-  "peak48hAt": "2026-12-21T20:46:45.000Z"
+  "peak48h": 1587,
+  "peak48hAt": "2026-12-21T20:51:21.000Z"
 }
