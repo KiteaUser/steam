@@ -3,16 +3,16 @@
   "appid": "8870",
   "steamAppid": 8870,
   "name": "BioShock Infinite",
-  "players": 1693,
+  "players": 1654,
   "allTimePeak": 65332,
   "peak24h": 1699,
   "peak24hAt": "2026-12-23T21:01:30.000Z",
-  "updatedAt": "2026-12-23T22:11:17.141Z",
+  "updatedAt": "2026-12-23T22:16:21.261Z",
   "img_url": "2022/09/bioshock-infinite.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-23T22:11:17.141Z",
-    "updatedAtTs": 1798063877,
+    "updatedAt": "2026-12-23T22:16:21.261Z",
+    "updatedAtTs": 1798064181,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798063877,
-        1693
+        1798064181,
+        1654
       ],
       "peak24h": [
         1798059690,
         1699
       ],
       "peak48h": [
-        1797891376,
-        1799
+        1797891679,
+        1782
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797891082,
-          1775
-        ],
-        [
-          1797891376,
-          1799
-        ],
         [
           1797891679,
           1782
@@ -2348,6 +2340,10 @@
         [
           1798063877,
           1693
+        ],
+        [
+          1798064181,
+          1654
         ]
       ],
       "hourlyPeak": [
@@ -5037,7 +5033,7 @@
         ],
         [
           1797890400,
-          1775
+          1799
         ]
       ],
       "dailyPeak": [
@@ -6030,6 +6026,6 @@
       ]
     }
   },
-  "peak48h": 1799,
-  "peak48hAt": "2026-12-21T22:16:16.000Z"
+  "peak48h": 1782,
+  "peak48hAt": "2026-12-21T22:21:19.000Z"
 }
