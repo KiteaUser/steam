@@ -3,16 +3,16 @@
   "appid": "2432860",
   "steamAppid": 2432860,
   "name": "MENACE",
-  "players": 2394,
+  "players": 2371,
   "allTimePeak": 20623,
-  "peak24h": 2504,
-  "peak24hAt": "2026-12-22T21:21:14.000Z",
-  "updatedAt": "2026-12-23T21:16:26.492Z",
+  "peak24h": 2477,
+  "peak24hAt": "2026-12-22T21:26:14.000Z",
+  "updatedAt": "2026-12-23T21:21:24.691Z",
   "img_url": "2025/12/menace-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-23T21:16:26.492Z",
-    "updatedAtTs": 1798060586,
+    "updatedAt": "2026-12-23T21:21:24.691Z",
+    "updatedAtTs": 1798060884,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798060586,
-        2394
+        1798060884,
+        2371
       ],
       "peak24h": [
-        1797974474,
-        2504
+        1797974774,
+        2477
       ],
       "peak48h": [
-        1797888080,
-        2629
+        1797888371,
+        2614
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797888080,
-          2629
-        ],
         [
           1797888371,
           2614
@@ -2344,6 +2340,10 @@
         [
           1798060586,
           2394
+        ],
+        [
+          1798060884,
+          2371
         ]
       ],
       "hourlyPeak": [
@@ -5406,6 +5406,6 @@
       ]
     }
   },
-  "peak48h": 2629,
-  "peak48hAt": "2026-12-21T21:21:20.000Z"
+  "peak48h": 2614,
+  "peak48hAt": "2026-12-21T21:26:11.000Z"
 }

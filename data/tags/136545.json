@@ -3,16 +3,16 @@
   "appid": "611500",
   "steamAppid": 611500,
   "name": "Quake Champions",
-  "players": 257,
+  "players": 255,
   "allTimePeak": 17476,
   "peak24h": 279,
   "peak24hAt": "2026-12-23T19:56:20.000Z",
-  "updatedAt": "2026-12-23T21:16:26.492Z",
+  "updatedAt": "2026-12-23T21:21:24.691Z",
   "img_url": "2024/12/mixcollage-10-dec-2024-12-27-pm-628.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-23T21:16:26.492Z",
-    "updatedAtTs": 1798060586,
+    "updatedAt": "2026-12-23T21:21:24.691Z",
+    "updatedAtTs": 1798060884,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798060586,
-        257
+        1798060884,
+        255
       ],
       "peak24h": [
         1798055780,
         279
       ],
       "peak48h": [
-        1797888080,
+        1797888371,
         286
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797888080,
-          286
-        ],
         [
           1797888371,
           286
@@ -2344,6 +2340,10 @@
         [
           1798060586,
           257
+        ],
+        [
+          1798060884,
+          255
         ]
       ],
       "hourlyPeak": [
@@ -5815,5 +5815,5 @@
     }
   },
   "peak48h": 286,
-  "peak48hAt": "2026-12-21T21:21:20.000Z"
+  "peak48hAt": "2026-12-21T21:26:11.000Z"
 }
