@@ -3,16 +3,16 @@
   "appid": "376210",
   "steamAppid": 376210,
   "name": "The Isle",
-  "players": 22872,
+  "players": 23031,
   "allTimePeak": 27965,
   "peak24h": 23262,
   "peak24hAt": "2026-12-22T19:56:10.000Z",
-  "updatedAt": "2026-12-23T19:46:30.133Z",
+  "updatedAt": "2026-12-23T19:51:46.822Z",
   "img_url": "2024/11/mixcollage-29-nov-2024-01-35-am-7350.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-23T19:46:30.133Z",
-    "updatedAtTs": 1798055190,
+    "updatedAt": "2026-12-23T19:51:46.822Z",
+    "updatedAtTs": 1798055506,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798055190,
-        22872
+        1798055506,
+        23031
       ],
       "peak24h": [
         1797969370,
         23262
       ],
       "peak48h": [
-        1797882667,
-        23673
+        1797882964,
+        23658
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797882667,
-          23673
-        ],
         [
           1797882964,
           23658
@@ -2344,6 +2340,10 @@
         [
           1798055190,
           22872
+        ],
+        [
+          1798055506,
+          23031
         ]
       ],
       "hourlyPeak": [
@@ -5898,6 +5898,6 @@
       ]
     }
   },
-  "peak48h": 23673,
-  "peak48hAt": "2026-12-21T19:51:07.000Z"
+  "peak48h": 23658,
+  "peak48hAt": "2026-12-21T19:56:04.000Z"
 }
