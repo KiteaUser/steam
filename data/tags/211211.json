@@ -3,16 +3,16 @@
   "appid": "780310",
   "steamAppid": 780310,
   "name": "The Riftbreaker",
-  "players": 1199,
+  "players": 1201,
   "allTimePeak": 21741,
   "peak24h": 1209,
   "peak24hAt": "2026-12-22T14:51:21.000Z",
-  "updatedAt": "2026-12-23T14:41:33.352Z",
+  "updatedAt": "2026-12-23T14:46:33.048Z",
   "img_url": "2024/12/mixcollage-14-dec-2024-08-04-pm-2417.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-23T14:41:33.352Z",
-    "updatedAtTs": 1798036893,
+    "updatedAt": "2026-12-23T14:46:33.048Z",
+    "updatedAtTs": 1798037193,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798036893,
-        1199
+        1798037193,
+        1201
       ],
       "peak24h": [
         1797951081,
         1209
       ],
       "peak48h": [
-        1797864371,
+        1797864677,
         1259
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797864371,
-          1259
-        ],
         [
           1797864677,
           1259
@@ -2344,6 +2340,10 @@
         [
           1798036893,
           1199
+        ],
+        [
+          1798037193,
+          1201
         ]
       ],
       "hourlyPeak": [
@@ -5615,5 +5615,5 @@
     }
   },
   "peak48h": 1259,
-  "peak48hAt": "2026-12-21T14:46:11.000Z"
+  "peak48hAt": "2026-12-21T14:51:17.000Z"
 }
