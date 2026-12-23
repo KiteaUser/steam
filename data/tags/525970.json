@@ -3,16 +3,16 @@
   "appid": "1665460",
   "steamAppid": 1665460,
   "name": "eFootball",
-  "players": 18480,
+  "players": 18336,
   "allTimePeak": 35621,
   "peak24h": 18829,
   "peak24hAt": "2026-12-22T18:11:16.000Z",
-  "updatedAt": "2026-12-23T18:01:58.121Z",
+  "updatedAt": "2026-12-23T18:06:25.421Z",
   "img_url": "2024/12/mixcollage-06-dec-2024-01-04-am-1911.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-23T18:01:58.121Z",
-    "updatedAtTs": 1798048918,
+    "updatedAt": "2026-12-23T18:06:25.421Z",
+    "updatedAtTs": 1798049185,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798048918,
-        18480
+        1798049185,
+        18336
       ],
       "peak24h": [
         1797963076,
         18829
       ],
       "peak48h": [
-        1797876369,
+        1797876685,
         19899
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797876369,
-          19899
-        ],
         [
           1797876685,
           19899
@@ -2344,6 +2340,10 @@
         [
           1798048918,
           18480
+        ],
+        [
+          1798049185,
+          18336
         ]
       ],
       "hourlyPeak": [
@@ -5615,5 +5615,5 @@
     }
   },
   "peak48h": 19899,
-  "peak48hAt": "2026-12-21T18:06:09.000Z"
+  "peak48hAt": "2026-12-21T18:11:25.000Z"
 }
