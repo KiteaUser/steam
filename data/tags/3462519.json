@@ -3,16 +3,16 @@
   "appid": "2289750",
   "steamAppid": 2289750,
   "name": "Super Fantasy Kingdom",
-  "players": 282,
+  "players": 269,
   "allTimePeak": 12672,
   "peak24h": 282,
   "peak24hAt": "2026-12-23T19:56:20.000Z",
-  "updatedAt": "2026-12-23T19:56:20.403Z",
+  "updatedAt": "2026-12-23T20:01:42.190Z",
   "img_url": "2025/04/super-fantasy-kingdom-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-23T19:56:20.403Z",
-    "updatedAtTs": 1798055780,
+    "updatedAt": "2026-12-23T20:01:42.190Z",
+    "updatedAtTs": 1798056102,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798055780,
-        282
+        1798056102,
+        269
       ],
       "peak24h": [
         1798055780,
         282
       ],
       "peak48h": [
-        1797883301,
-        289
+        1798055780,
+        282
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797883301,
-          289
-        ],
         [
           1797883581,
           280
@@ -2344,13 +2340,13 @@
         [
           1798055780,
           282
+        ],
+        [
+          1798056102,
+          269
         ]
       ],
       "hourlyPeak": [
-        [
-          1795464000,
-          461
-        ],
         [
           1795467600,
           431
@@ -5034,6 +5030,10 @@
         [
           1797879600,
           278
+        ],
+        [
+          1797883200,
+          289
         ]
       ],
       "dailyPeak": [
@@ -5422,6 +5422,6 @@
       ]
     }
   },
-  "peak48h": 289,
-  "peak48hAt": "2026-12-21T20:01:41.000Z"
+  "peak48h": 282,
+  "peak48hAt": "2026-12-23T19:56:20.000Z"
 }
