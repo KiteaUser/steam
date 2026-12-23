@@ -3,16 +3,16 @@
   "appid": "1604270",
   "steamAppid": 1604270,
   "name": "Broken Arrow",
-  "players": 4281,
+  "players": 4256,
   "allTimePeak": 38753,
   "peak24h": 4281,
   "peak24hAt": "2026-12-23T14:21:27.000Z",
-  "updatedAt": "2026-12-23T14:21:27.738Z",
+  "updatedAt": "2026-12-23T14:26:25.123Z",
   "img_url": "2024/12/mixcollage-15-dec-2024-03-33-pm-3818.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-23T14:21:27.738Z",
-    "updatedAtTs": 1798035687,
+    "updatedAt": "2026-12-23T14:26:25.123Z",
+    "updatedAtTs": 1798035985,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798035687,
-        4281
+        1798035985,
+        4256
       ],
       "peak24h": [
         1798035687,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797863167,
-          3893
-        ],
         [
           1797863490,
           3893
@@ -2344,6 +2340,10 @@
         [
           1798035687,
           4281
+        ],
+        [
+          1798035985,
+          4256
         ]
       ],
       "hourlyPeak": [
