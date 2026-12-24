@@ -3,16 +3,16 @@
   "appid": "67370",
   "steamAppid": 67370,
   "name": "The Darkness II",
-  "players": 32,
+  "players": 40,
   "allTimePeak": 12593,
-  "peak24h": 55,
-  "peak24hAt": "2026-12-23T19:11:32.000Z",
-  "updatedAt": "2026-12-24T19:11:27.191Z",
+  "peak24h": 54,
+  "peak24hAt": "2026-12-23T20:51:16.000Z",
+  "updatedAt": "2026-12-24T19:16:39.376Z",
   "img_url": "2024/12/mixcollage-10-dec-2024-12-13-am-7939.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-24T19:11:27.191Z",
-    "updatedAtTs": 1798139487,
+    "updatedAt": "2026-12-24T19:16:39.376Z",
+    "updatedAtTs": 1798139799,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,12 +23,12 @@
     },
     "summary": {
       "current": [
-        1798139487,
-        32
+        1798139799,
+        40
       ],
       "peak24h": [
-        1798053092,
-        55
+        1798059076,
+        54
       ],
       "peak48h": [
         1797977176,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797966704,
-          54
-        ],
         [
           1797967002,
           55
@@ -2348,6 +2344,10 @@
         [
           1798139487,
           32
+        ],
+        [
+          1798139799,
+          40
         ]
       ],
       "hourlyPeak": [
