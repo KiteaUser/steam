@@ -3,16 +3,16 @@
   "appid": "918570",
   "steamAppid": 918570,
   "name": "Century: Age of Ashes",
-  "players": 37,
+  "players": 32,
   "allTimePeak": 12222,
   "peak24h": 51,
   "peak24hAt": "2026-12-23T18:26:14.000Z",
-  "updatedAt": "2026-12-24T18:01:33.819Z",
+  "updatedAt": "2026-12-24T18:06:20.409Z",
   "img_url": "2024/12/mixcollage-02-dec-2024-01-20-pm-6434.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-24T18:01:33.819Z",
-    "updatedAtTs": 1798135293,
+    "updatedAt": "2026-12-24T18:06:20.409Z",
+    "updatedAtTs": 1798135580,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798135293,
-        37
+        1798135580,
+        32
       ],
       "peak24h": [
         1798050374,
         51
       ],
       "peak48h": [
-        1797962498,
+        1797962792,
         57
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797962498,
-          57
-        ],
         [
           1797962792,
           57
@@ -2340,6 +2336,10 @@
         [
           1798135293,
           37
+        ],
+        [
+          1798135580,
+          32
         ]
       ],
       "hourlyPeak": [
@@ -5026,6 +5026,10 @@
         [
           1797958800,
           57
+        ],
+        [
+          1797962400,
+          57
         ]
       ],
       "dailyPeak": [
@@ -5603,5 +5607,5 @@
     }
   },
   "peak48h": 57,
-  "peak48hAt": "2026-12-22T18:01:38.000Z"
+  "peak48hAt": "2026-12-22T18:06:32.000Z"
 }

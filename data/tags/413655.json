@@ -3,16 +3,16 @@
   "appid": "1171690",
   "steamAppid": 1171690,
   "name": "Wayfinder",
-  "players": 60,
+  "players": 66,
   "allTimePeak": 24712,
   "peak24h": 75,
   "peak24hAt": "2026-12-23T19:21:13.000Z",
-  "updatedAt": "2026-12-24T18:01:33.819Z",
+  "updatedAt": "2026-12-24T18:06:20.409Z",
   "img_url": "2025/02/mixcollage-08-feb-2025-11-34-am-1393.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-24T18:01:33.819Z",
-    "updatedAtTs": 1798135293,
+    "updatedAt": "2026-12-24T18:06:20.409Z",
+    "updatedAtTs": 1798135580,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798135293,
-        60
+        1798135580,
+        66
       ],
       "peak24h": [
         1798053673,
         75
       ],
       "peak48h": [
-        1797962498,
-        80
+        1797974177,
+        78
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797962498,
-          80
-        ],
         [
           1797962792,
           76
@@ -2340,6 +2336,10 @@
         [
           1798135293,
           60
+        ],
+        [
+          1798135580,
+          66
         ]
       ],
       "hourlyPeak": [
@@ -5026,6 +5026,10 @@
         [
           1797958800,
           82
+        ],
+        [
+          1797962400,
+          80
         ]
       ],
       "dailyPeak": [
@@ -5522,6 +5526,6 @@
       ]
     }
   },
-  "peak48h": 80,
-  "peak48hAt": "2026-12-22T18:01:38.000Z"
+  "peak48h": 78,
+  "peak48hAt": "2026-12-22T21:16:17.000Z"
 }
