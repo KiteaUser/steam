@@ -3,16 +3,16 @@
   "appid": "236150",
   "steamAppid": 236150,
   "name": "Starpoint Gemini 2",
-  "players": 7,
+  "players": 5,
   "allTimePeak": 20842,
   "peak24h": 9,
   "peak24hAt": "2026-12-24T00:31:30.000Z",
-  "updatedAt": "2026-12-24T20:26:02.943Z",
+  "updatedAt": "2026-12-24T20:31:25.661Z",
   "img_url": "2024/11/mixcollage-20-nov-2024-08-48-pm-4959.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-24T20:26:02.943Z",
-    "updatedAtTs": 1798143962,
+    "updatedAt": "2026-12-24T20:31:25.661Z",
+    "updatedAtTs": 1798144285,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798143962,
-        7
+        1798144285,
+        5
       ],
       "peak24h": [
         1798072290,
         9
       ],
       "peak48h": [
-        1797971173,
+        1798072290,
         9
       ],
       "allTimePeak": [
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797971173,
-          9
-        ],
-        [
-          1797971481,
-          8
-        ],
         [
           1797971773,
           8
@@ -2348,6 +2340,10 @@
         [
           1798143962,
           7
+        ],
+        [
+          1798144285,
+          5
         ]
       ],
       "hourlyPeak": [
@@ -5033,7 +5029,7 @@
         ],
         [
           1797969600,
-          6
+          9
         ]
       ],
       "dailyPeak": [
@@ -6027,5 +6023,5 @@
     }
   },
   "peak48h": 9,
-  "peak48hAt": "2026-12-22T20:26:13.000Z"
+  "peak48hAt": "2026-12-24T00:31:30.000Z"
 }
