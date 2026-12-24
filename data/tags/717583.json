@@ -3,16 +3,16 @@
   "appid": "2142790",
   "steamAppid": 2142790,
   "name": "Fields of Mistria",
-  "players": 3625,
+  "players": 3618,
   "allTimePeak": 39233,
   "peak24h": 3701,
   "peak24hAt": "2026-12-23T21:46:07.000Z",
-  "updatedAt": "2026-12-24T02:41:08.304Z",
+  "updatedAt": "2026-12-24T02:46:09.970Z",
   "img_url": "2024/08/fields-of-mistria-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-24T02:41:08.304Z",
-    "updatedAtTs": 1798080068,
+    "updatedAt": "2026-12-24T02:46:09.970Z",
+    "updatedAtTs": 1798080369,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798080068,
-        3625
+        1798080369,
+        3618
       ],
       "peak24h": [
         1798062367,
         3701
       ],
       "peak48h": [
-        1797907278,
-        3712
+        1798062367,
+        3701
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797907278,
-          3712
-        ],
         [
           1797907590,
           3694
@@ -2348,6 +2344,10 @@
         [
           1798080068,
           3625
+        ],
+        [
+          1798080369,
+          3618
         ]
       ],
       "hourlyPeak": [
@@ -5486,6 +5486,6 @@
       ]
     }
   },
-  "peak48h": 3712,
-  "peak48hAt": "2026-12-22T02:41:18.000Z"
+  "peak48h": 3701,
+  "peak48hAt": "2026-12-23T21:46:07.000Z"
 }
