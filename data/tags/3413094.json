@@ -3,16 +3,16 @@
   "appid": "2343650",
   "steamAppid": 2343650,
   "name": "Waven",
-  "players": 29,
+  "players": 28,
   "allTimePeak": 16084,
   "peak24h": 37,
   "peak24hAt": "2026-12-24T15:51:17.000Z",
-  "updatedAt": "2026-12-24T22:16:18.845Z",
+  "updatedAt": "2026-12-24T22:21:12.637Z",
   "img_url": "2025/02/mixcollage-23-feb-2025-11-28-pm-3312.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-24T22:16:18.845Z",
-    "updatedAtTs": 1798150578,
+    "updatedAt": "2026-12-24T22:21:12.637Z",
+    "updatedAtTs": 1798150872,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798150578,
-        29
+        1798150872,
+        28
       ],
       "peak24h": [
         1798127477,
         37
       ],
       "peak48h": [
-        1797977788,
+        1797980501,
         41
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797977788,
-          41
-        ],
         [
           1797978091,
           39
@@ -2348,6 +2344,10 @@
         [
           1798150578,
           29
+        ],
+        [
+          1798150872,
+          28
         ]
       ],
       "hourlyPeak": [
@@ -5535,5 +5535,5 @@
     }
   },
   "peak48h": 41,
-  "peak48hAt": "2026-12-22T22:16:28.000Z"
+  "peak48hAt": "2026-12-22T23:01:41.000Z"
 }
