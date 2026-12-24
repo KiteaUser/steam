@@ -3,16 +3,16 @@
   "appid": "2948190",
   "steamAppid": 2948190,
   "name": "World of Sea Battle",
-  "players": 2532,
+  "players": 2539,
   "allTimePeak": 5504,
-  "peak24h": 3002,
-  "peak24hAt": "2026-12-23T18:41:43.000Z",
-  "updatedAt": "2026-12-24T18:41:08.768Z",
+  "peak24h": 2960,
+  "peak24hAt": "2026-12-23T18:56:13.000Z",
+  "updatedAt": "2026-12-24T18:46:23.475Z",
   "img_url": "2025/09/world-of-sea-battle-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-24T18:41:08.768Z",
-    "updatedAtTs": 1798137668,
+    "updatedAt": "2026-12-24T18:46:23.475Z",
+    "updatedAtTs": 1798137983,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798137668,
-        2532
+        1798137983,
+        2539
       ],
       "peak24h": [
-        1798051303,
-        3002
+        1798052173,
+        2960
       ],
       "peak48h": [
-        1797964885,
-        3025
+        1798046486,
+        3014
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797964885,
-          3025
-        ],
-        [
-          1797965183,
-          3020
-        ],
         [
           1797965479,
           2978
@@ -2340,6 +2332,10 @@
         [
           1798137668,
           2532
+        ],
+        [
+          1798137983,
+          2539
         ]
       ],
       "hourlyPeak": [
@@ -5422,6 +5418,6 @@
       ]
     }
   },
-  "peak48h": 3025,
-  "peak48hAt": "2026-12-22T18:41:25.000Z"
+  "peak48h": 3014,
+  "peak48hAt": "2026-12-23T17:21:26.000Z"
 }
