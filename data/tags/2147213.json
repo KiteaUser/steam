@@ -3,16 +3,16 @@
   "appid": "10",
   "steamAppid": 10,
   "name": "Counter-Strike",
-  "players": 13040,
+  "players": 12989,
   "allTimePeak": 319586,
   "peak24h": 13456,
   "peak24hAt": "2026-12-23T19:56:20.000Z",
-  "updatedAt": "2026-12-24T19:36:18.766Z",
+  "updatedAt": "2026-12-24T19:41:17.340Z",
   "img_url": "2024/12/counter-strike-tag-page-cover-art-1.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-24T19:36:18.766Z",
-    "updatedAtTs": 1798140978,
+    "updatedAt": "2026-12-24T19:41:17.340Z",
+    "updatedAtTs": 1798141277,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798140978,
-        13040
+        1798141277,
+        12989
       ],
       "peak24h": [
         1798055780,
         13456
       ],
       "peak48h": [
-        1797968195,
-        13611
+        1798052495,
+        13476
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797968195,
-          13611
-        ],
         [
           1797968500,
           13459
@@ -2344,6 +2340,10 @@
         [
           1798140978,
           13040
+        ],
+        [
+          1798141277,
+          12989
         ]
       ],
       "hourlyPeak": [
@@ -6062,6 +6062,6 @@
       ]
     }
   },
-  "peak48h": 13611,
-  "peak48hAt": "2026-12-22T19:36:35.000Z"
+  "peak48h": 13476,
+  "peak48hAt": "2026-12-23T19:01:35.000Z"
 }
