@@ -3,16 +3,16 @@
   "appid": "278360",
   "steamAppid": 278360,
   "name": "A Story About My Uncle",
-  "players": 5,
+  "players": 3,
   "allTimePeak": 190590,
   "peak24h": 16,
   "peak24hAt": "2026-12-24T17:16:27.000Z",
-  "updatedAt": "2026-12-24T23:16:10.127Z",
+  "updatedAt": "2026-12-24T23:21:14.898Z",
   "img_url": "2024/12/mixcollage-29-dec-2024-09-44-am-8505.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-24T23:16:10.127Z",
-    "updatedAtTs": 1798154170,
+    "updatedAt": "2026-12-24T23:21:14.898Z",
+    "updatedAtTs": 1798154474,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798154170,
-        5
+        1798154474,
+        3
       ],
       "peak24h": [
         1798132587,
         16
       ],
       "peak48h": [
-        1797981374,
+        1797981976,
         43
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797981374,
-          43
-        ],
         [
           1797981684,
           42
@@ -2328,6 +2324,10 @@
         [
           1798154170,
           5
+        ],
+        [
+          1798154474,
+          3
         ]
       ],
       "hourlyPeak": [
@@ -5017,7 +5017,7 @@
         ],
         [
           1797980400,
-          42
+          43
         ]
       ],
       "dailyPeak": [
@@ -5963,5 +5963,5 @@
     }
   },
   "peak48h": 43,
-  "peak48hAt": "2026-12-22T23:16:14.000Z"
+  "peak48hAt": "2026-12-22T23:26:16.000Z"
 }
