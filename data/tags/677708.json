@@ -3,16 +3,16 @@
   "appid": "2943650",
   "steamAppid": 2943650,
   "name": "FragPunk",
-  "players": 343,
+  "players": 348,
   "allTimePeak": 113946,
   "peak24h": 430,
   "peak24hAt": "2026-12-23T22:06:15.000Z",
-  "updatedAt": "2026-12-24T20:46:13.291Z",
+  "updatedAt": "2026-12-24T20:51:17.341Z",
   "img_url": "2024/12/mixcollage-03-dec-2024-09-44-pm-1406.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-24T20:46:13.291Z",
-    "updatedAtTs": 1798145173,
+    "updatedAt": "2026-12-24T20:51:17.341Z",
+    "updatedAtTs": 1798145477,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798145173,
-        343
+        1798145477,
+        348
       ],
       "peak24h": [
         1798063575,
         430
       ],
       "peak48h": [
-        1797972379,
+        1797972686,
         529
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797972379,
-          529
-        ],
         [
           1797972686,
           529
@@ -2340,6 +2336,10 @@
         [
           1798145173,
           343
+        ],
+        [
+          1798145477,
+          348
         ]
       ],
       "hourlyPeak": [
@@ -5029,7 +5029,7 @@
         ],
         [
           1797969600,
-          523
+          529
         ]
       ],
       "dailyPeak": [
@@ -5451,5 +5451,5 @@
     }
   },
   "peak48h": 529,
-  "peak48hAt": "2026-12-22T20:46:19.000Z"
+  "peak48hAt": "2026-12-22T20:51:26.000Z"
 }
