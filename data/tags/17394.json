@@ -6,13 +6,13 @@
   "players": 10,
   "allTimePeak": 13397,
   "peak24h": 10,
-  "peak24hAt": "2026-12-23T03:11:22.000Z",
-  "updatedAt": "2026-12-24T03:07:09.544Z",
+  "peak24hAt": "2026-12-23T03:16:19.000Z",
+  "updatedAt": "2026-12-24T03:11:23.980Z",
   "img_url": "",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-24T03:07:09.544Z",
-    "updatedAtTs": 1798081629,
+    "updatedAt": "2026-12-24T03:11:23.980Z",
+    "updatedAtTs": 1798081883,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,11 +23,11 @@
     },
     "summary": {
       "current": [
-        1798081629,
+        1798081883,
         10
       ],
       "peak24h": [
-        1797995482,
+        1797995779,
         10
       ],
       "peak48h": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797909081,
-          1
-        ],
         [
           1797909393,
           3
@@ -2259,6 +2255,10 @@
         ],
         [
           1798081629,
+          10
+        ],
+        [
+          1798081883,
           10
         ]
       ],

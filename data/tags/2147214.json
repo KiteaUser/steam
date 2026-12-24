@@ -3,16 +3,16 @@
   "appid": "80",
   "steamAppid": 80,
   "name": "Counter-Strike: Condition Zero",
-  "players": 300,
+  "players": 288,
   "allTimePeak": 32748,
   "peak24h": 565,
   "peak24hAt": "2026-12-23T17:16:20.000Z",
-  "updatedAt": "2026-12-24T03:07:09.544Z",
+  "updatedAt": "2026-12-24T03:11:23.980Z",
   "img_url": "2024/12/counter-strike-condition-zero-tag-page-cover-art-1.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-24T03:07:09.544Z",
-    "updatedAtTs": 1798081629,
+    "updatedAt": "2026-12-24T03:11:23.980Z",
+    "updatedAtTs": 1798081883,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798081629,
-        300
+        1798081883,
+        288
       ],
       "peak24h": [
         1798046180,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797909081,
-          260
-        ],
         [
           1797909393,
           267
@@ -2344,6 +2340,10 @@
         [
           1798081629,
           300
+        ],
+        [
+          1798081883,
+          288
         ]
       ],
       "hourlyPeak": [
