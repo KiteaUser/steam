@@ -3,16 +3,16 @@
   "appid": "1816670",
   "steamAppid": 1816670,
   "name": "GUNDAM EVOLUTION",
-  "players": 1,
+  "players": 2,
   "allTimePeak": 56911,
   "peak24h": 3,
   "peak24hAt": "2026-12-23T06:51:41.000Z",
-  "updatedAt": "2026-12-24T04:56:04.375Z",
+  "updatedAt": "2026-12-24T05:01:33.343Z",
   "img_url": "2024/12/mixcollage-04-dec-2024-02-59-pm-1564.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-24T04:56:04.375Z",
-    "updatedAtTs": 1798088164,
+    "updatedAt": "2026-12-24T05:01:33.343Z",
+    "updatedAtTs": 1798088493,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798088164,
-        1
+        1798088493,
+        2
       ],
       "peak24h": [
         1798008701,
         3
       ],
       "peak48h": [
-        1797915376,
+        1797915972,
         4
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797915376,
-          4
-        ],
         [
           1797915697,
           3
@@ -1096,13 +1092,13 @@
         [
           1798088164,
           1
+        ],
+        [
+          1798088493,
+          2
         ]
       ],
       "hourlyPeak": [
-        [
-          1795496400,
-          8
-        ],
         [
           1795500000,
           7
@@ -3117,7 +3113,7 @@
         ],
         [
           1797912000,
-          3
+          4
         ]
       ],
       "dailyPeak": [
@@ -3459,7 +3455,7 @@
         ],
         [
           1795478400,
-          6
+          8
         ]
       ],
       "monthlyPeak": [
@@ -3659,5 +3655,5 @@
     }
   },
   "peak48h": 4,
-  "peak48hAt": "2026-12-22T04:56:16.000Z"
+  "peak48hAt": "2026-12-22T05:06:12.000Z"
 }
