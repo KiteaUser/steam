@@ -5,14 +5,14 @@
   "name": "DREDGE",
   "players": 700,
   "allTimePeak": 12686,
-  "peak24h": 809,
-  "peak24hAt": "2026-12-23T23:01:47.000Z",
-  "updatedAt": "2026-12-24T23:01:43.954Z",
+  "peak24h": 808,
+  "peak24hAt": "2026-12-23T23:11:15.000Z",
+  "updatedAt": "2026-12-24T23:06:25.603Z",
   "img_url": "2024/12/mixcollage-11-dec-2024-01-23-am-8944.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-24T23:01:43.954Z",
-    "updatedAtTs": 1798153303,
+    "updatedAt": "2026-12-24T23:06:25.603Z",
+    "updatedAtTs": 1798153585,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,12 +23,12 @@
     },
     "summary": {
       "current": [
-        1798153303,
+        1798153585,
         700
       ],
       "peak24h": [
-        1798066907,
-        809
+        1798067475,
+        808
       ],
       "peak48h": [
         1798056988,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797980771,
-          760
-        ],
         [
           1797981070,
           760
@@ -2343,6 +2339,10 @@
         ],
         [
           1798153303,
+          700
+        ],
+        [
+          1798153585,
           700
         ]
       ],
