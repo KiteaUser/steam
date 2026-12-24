@@ -3,16 +3,16 @@
   "appid": "3146520",
   "steamAppid": 3146520,
   "name": "WEBFISHING",
-  "players": 257,
+  "players": 254,
   "allTimePeak": 24085,
   "peak24h": 266,
   "peak24hAt": "2026-12-23T04:46:19.000Z",
-  "updatedAt": "2026-12-24T04:26:46.883Z",
+  "updatedAt": "2026-12-24T04:31:33.270Z",
   "img_url": "2024/10/webfishing-tag-image.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-24T04:26:46.883Z",
-    "updatedAtTs": 1798086406,
+    "updatedAt": "2026-12-24T04:31:33.270Z",
+    "updatedAtTs": 1798086693,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798086406,
-        257
+        1798086693,
+        254
       ],
       "peak24h": [
         1798001179,
         266
       ],
       "peak48h": [
-        1797913886,
-        302
+        1797914166,
+        300
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797913886,
-          302
-        ],
         [
           1797914166,
           300
@@ -2344,6 +2340,10 @@
         [
           1798086406,
           257
+        ],
+        [
+          1798086693,
+          254
         ]
       ],
       "hourlyPeak": [
@@ -5033,7 +5033,7 @@
         ],
         [
           1797912000,
-          300
+          302
         ]
       ],
       "dailyPeak": [
@@ -5474,6 +5474,6 @@
       ]
     }
   },
-  "peak48h": 302,
-  "peak48hAt": "2026-12-22T04:31:26.000Z"
+  "peak48h": 300,
+  "peak48hAt": "2026-12-22T04:36:06.000Z"
 }
