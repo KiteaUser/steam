@@ -3,16 +3,16 @@
   "appid": "924980",
   "steamAppid": 924980,
   "name": "Trials of Mana",
-  "players": 52,
+  "players": 56,
   "allTimePeak": 11998,
-  "peak24h": 55,
-  "peak24hAt": "2026-12-24T11:46:14.000Z",
-  "updatedAt": "2026-12-24T13:31:25.119Z",
+  "peak24h": 56,
+  "peak24hAt": "2026-12-24T13:36:07.000Z",
+  "updatedAt": "2026-12-24T13:36:07.769Z",
   "img_url": "2024/12/mixcollage-26-dec-2024-03-56-am-5950.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-24T13:31:25.119Z",
-    "updatedAtTs": 1798119085,
+    "updatedAt": "2026-12-24T13:36:07.769Z",
+    "updatedAtTs": 1798119367,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798119085,
-        52
+        1798119367,
+        56
       ],
       "peak24h": [
-        1798112774,
-        55
+        1798119367,
+        56
       ],
       "peak48h": [
-        1797946303,
-        63
+        1797946583,
+        61
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797946303,
-          63
-        ],
         [
           1797946583,
           61
@@ -2340,6 +2336,10 @@
         [
           1798119085,
           52
+        ],
+        [
+          1798119367,
+          56
         ]
       ],
       "hourlyPeak": [
@@ -5686,6 +5686,6 @@
       ]
     }
   },
-  "peak48h": 63,
-  "peak48hAt": "2026-12-22T13:31:43.000Z"
+  "peak48h": 61,
+  "peak48hAt": "2026-12-22T13:36:23.000Z"
 }
