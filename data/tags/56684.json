@@ -3,16 +3,16 @@
   "appid": "42910",
   "steamAppid": 42910,
   "name": "Magicka",
-  "players": 44,
+  "players": 36,
   "allTimePeak": 11727,
   "peak24h": 50,
   "peak24hAt": "2026-12-24T16:36:07.000Z",
-  "updatedAt": "2026-12-24T21:46:10.374Z",
+  "updatedAt": "2026-12-24T21:51:13.333Z",
   "img_url": "2024/12/mixcollage-12-dec-2024-12-00-pm-8966.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-24T21:46:10.374Z",
-    "updatedAtTs": 1798148770,
+    "updatedAt": "2026-12-24T21:51:13.333Z",
+    "updatedAtTs": 1798149073,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798148770,
-        44
+        1798149073,
+        36
       ],
       "peak24h": [
         1798130167,
         50
       ],
       "peak48h": [
-        1797975991,
-        56
+        1798130167,
+        50
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797975991,
-          56
-        ],
         [
           1797976299,
           46
@@ -2348,6 +2344,10 @@
         [
           1798148770,
           44
+        ],
+        [
+          1798149073,
+          36
         ]
       ],
       "hourlyPeak": [
@@ -5037,7 +5037,7 @@
         ],
         [
           1797973200,
-          54
+          56
         ]
       ],
       "dailyPeak": [
@@ -6066,6 +6066,6 @@
       ]
     }
   },
-  "peak48h": 56,
-  "peak48hAt": "2026-12-22T21:46:31.000Z"
+  "peak48h": 50,
+  "peak48hAt": "2026-12-24T16:36:07.000Z"
 }
