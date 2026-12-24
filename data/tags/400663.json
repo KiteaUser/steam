@@ -3,16 +3,16 @@
   "appid": "304240",
   "steamAppid": 304240,
   "name": "Resident Evil",
-  "players": 537,
+  "players": 553,
   "allTimePeak": 4388,
   "peak24h": 573,
   "peak24hAt": "2026-12-24T19:31:20.000Z",
-  "updatedAt": "2026-12-24T21:51:13.333Z",
+  "updatedAt": "2026-12-24T21:56:23.395Z",
   "img_url": "sharedimages/2024/12/resident-evil-1-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-24T21:51:13.333Z",
-    "updatedAtTs": 1798149073,
+    "updatedAt": "2026-12-24T21:56:23.395Z",
+    "updatedAtTs": 1798149383,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798149073,
-        537
+        1798149383,
+        553
       ],
       "peak24h": [
         1798140680,
         573
       ],
       "peak48h": [
-        1797976579,
+        1797976896,
         631
       ],
       "allTimePeak": [
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797976299,
-          618
-        ],
-        [
-          1797976579,
-          631
-        ],
         [
           1797976896,
           631
@@ -2348,6 +2340,10 @@
         [
           1798149073,
           537
+        ],
+        [
+          1798149383,
+          553
         ]
       ],
       "hourlyPeak": [
@@ -5037,7 +5033,7 @@
         ],
         [
           1797973200,
-          608
+          631
         ]
       ],
       "dailyPeak": [
@@ -5967,5 +5963,5 @@
     }
   },
   "peak48h": 631,
-  "peak48hAt": "2026-12-22T21:56:19.000Z"
+  "peak48hAt": "2026-12-22T22:01:36.000Z"
 }
