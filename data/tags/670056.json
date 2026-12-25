@@ -3,16 +3,16 @@
   "appid": "39120",
   "steamAppid": 39120,
   "name": "RIFT",
-  "players": 136,
+  "players": 139,
   "allTimePeak": 15546,
   "peak24h": 146,
   "peak24hAt": "2026-12-25T20:06:13.000Z",
-  "updatedAt": "2026-12-25T22:36:06.343Z",
+  "updatedAt": "2026-12-25T22:42:26.641Z",
   "img_url": "2024/11/mixcollage-25-nov-2024-09-29-pm-4534.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-25T22:36:06.343Z",
-    "updatedAtTs": 1798238166,
+    "updatedAt": "2026-12-25T22:42:26.641Z",
+    "updatedAtTs": 1798238546,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798238166,
-        136
+        1798238546,
+        139
       ],
       "peak24h": [
         1798229173,
         146
       ],
       "peak48h": [
-        1798065370,
-        147
+        1798229173,
+        146
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798065370,
-          147
-        ],
-        [
-          1798065680,
-          142
-        ],
         [
           1798065988,
           142
@@ -2340,6 +2332,10 @@
         [
           1798238166,
           136
+        ],
+        [
+          1798238546,
+          139
         ]
       ],
       "hourlyPeak": [
@@ -6062,6 +6058,6 @@
       ]
     }
   },
-  "peak48h": 147,
-  "peak48hAt": "2026-12-23T22:36:10.000Z"
+  "peak48h": 146,
+  "peak48hAt": "2026-12-25T20:06:13.000Z"
 }
