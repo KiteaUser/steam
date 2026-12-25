@@ -3,16 +3,16 @@
   "appid": "1167630",
   "steamAppid": 1167630,
   "name": "Teardown",
-  "players": 1927,
+  "players": 1900,
   "allTimePeak": 15172,
   "peak24h": 3595,
   "peak24hAt": "2026-12-24T18:06:20.000Z",
-  "updatedAt": "2026-12-25T09:41:25.025Z",
+  "updatedAt": "2026-12-25T09:46:23.512Z",
   "img_url": "2024/12/mixcollage-04-dec-2024-02-22-am-8016.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-25T09:41:25.025Z",
-    "updatedAtTs": 1798191685,
+    "updatedAt": "2026-12-25T09:46:23.512Z",
+    "updatedAtTs": 1798191983,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798191685,
-        1927
+        1798191983,
+        1900
       ],
       "peak24h": [
         1798135580,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798019164,
-          1828
-        ],
         [
           1798019480,
           1848
@@ -2344,6 +2340,10 @@
         [
           1798191685,
           1927
+        ],
+        [
+          1798191983,
+          1900
         ]
       ],
       "hourlyPeak": [
@@ -5033,7 +5033,7 @@
         ],
         [
           1798016400,
-          1748
+          1828
         ]
       ],
       "dailyPeak": [
