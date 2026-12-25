@@ -3,16 +3,16 @@
   "appid": "775500",
   "steamAppid": 775500,
   "name": "SCARLET NEXUS",
-  "players": 84,
+  "players": 80,
   "allTimePeak": 14516,
   "peak24h": 84,
   "peak24hAt": "2026-12-25T15:21:11.000Z",
-  "updatedAt": "2026-12-25T15:21:11.391Z",
+  "updatedAt": "2026-12-25T15:26:05.799Z",
   "img_url": "2024/12/mixcollage-04-dec-2024-07-47-am-2055.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-25T15:21:11.391Z",
-    "updatedAtTs": 1798212071,
+    "updatedAt": "2026-12-25T15:26:05.799Z",
+    "updatedAtTs": 1798212365,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798212071,
-        84
+        1798212365,
+        80
       ],
       "peak24h": [
         1798212071,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798039284,
-          64
-        ],
         [
           1798039570,
           64
@@ -2340,6 +2336,10 @@
         [
           1798212071,
           84
+        ],
+        [
+          1798212365,
+          80
         ]
       ],
       "hourlyPeak": [
@@ -5029,7 +5029,7 @@
         ],
         [
           1798038000,
-          60
+          64
         ]
       ],
       "dailyPeak": [
