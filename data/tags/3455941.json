@@ -3,16 +3,16 @@
   "appid": "638070",
   "steamAppid": 638070,
   "name": "Murderous Pursuits",
-  "players": 1,
+  "players": 2,
   "allTimePeak": 149224,
   "peak24h": 13,
   "peak24hAt": "2026-12-25T15:11:21.000Z",
-  "updatedAt": "2026-12-25T16:56:10.301Z",
+  "updatedAt": "2026-12-25T17:02:04.881Z",
   "img_url": "2025/08/murderous-pursuits-tag-page-cover-art_upscayl_2x_ultramix_balanced.png",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-25T16:56:10.301Z",
-    "updatedAtTs": 1798217770,
+    "updatedAt": "2026-12-25T17:02:04.881Z",
+    "updatedAtTs": 1798218124,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798217770,
-        1
+        1798218124,
+        2
       ],
       "peak24h": [
         1798211481,
         13
       ],
       "peak48h": [
-        1798045301,
-        37
+        1798045581,
+        23
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798045301,
-          37
-        ],
         [
           1798045581,
           23
@@ -2172,13 +2168,13 @@
         [
           1798217770,
           1
+        ],
+        [
+          1798218124,
+          2
         ]
       ],
       "hourlyPeak": [
-        [
-          1795626000,
-          1
-        ],
         [
           1795629600,
           1
@@ -4538,6 +4534,10 @@
         [
           1798041600,
           38
+        ],
+        [
+          1798045200,
+          37
         ]
       ],
       "dailyPeak": [
@@ -5306,6 +5306,6 @@
       ]
     }
   },
-  "peak48h": 37,
-  "peak48hAt": "2026-12-23T17:01:41.000Z"
+  "peak48h": 23,
+  "peak48hAt": "2026-12-23T17:06:21.000Z"
 }
