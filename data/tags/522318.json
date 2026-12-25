@@ -3,16 +3,16 @@
   "appid": "1104280",
   "steamAppid": 1104280,
   "name": "The Slormancer",
-  "players": 103,
+  "players": 105,
   "allTimePeak": 10989,
-  "peak24h": 103,
-  "peak24hAt": "2026-12-25T12:46:17.000Z",
-  "updatedAt": "2026-12-25T12:51:15.606Z",
+  "peak24h": 105,
+  "peak24hAt": "2026-12-25T12:56:21.000Z",
+  "updatedAt": "2026-12-25T12:56:21.774Z",
   "img_url": "2024/11/mixcollage-29-nov-2024-10-37-am-5229.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-25T12:51:15.606Z",
-    "updatedAtTs": 1798203075,
+    "updatedAt": "2026-12-25T12:56:21.774Z",
+    "updatedAtTs": 1798203381,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798203075,
-        103
+        1798203381,
+        105
       ],
       "peak24h": [
-        1798202777,
-        103
+        1798203381,
+        105
       ],
       "peak48h": [
-        1798031163,
-        103
+        1798203381,
+        105
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798030279,
-          93
-        ],
-        [
-          1798030563,
-          95
-        ],
         [
           1798030919,
           95
@@ -2348,6 +2340,10 @@
         [
           1798203075,
           103
+        ],
+        [
+          1798203381,
+          105
         ]
       ],
       "hourlyPeak": [
@@ -5650,6 +5646,6 @@
       ]
     }
   },
-  "peak48h": 103,
-  "peak48hAt": "2026-12-23T13:06:03.000Z"
+  "peak48h": 105,
+  "peak48hAt": "2026-12-25T12:56:21.000Z"
 }
