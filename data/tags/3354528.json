@@ -3,16 +3,16 @@
   "appid": "96000",
   "steamAppid": 96000,
   "name": "The Tiny Bang Story",
-  "players": 18,
+  "players": 20,
   "allTimePeak": 164840,
-  "peak24h": 19,
-  "peak24hAt": "2026-12-25T14:31:33.000Z",
-  "updatedAt": "2026-12-25T14:56:01.564Z",
+  "peak24h": 20,
+  "peak24hAt": "2026-12-25T15:01:39.000Z",
+  "updatedAt": "2026-12-25T15:01:39.032Z",
   "img_url": "2024/12/mixcollage-31-dec-2024-08-31-pm-9013.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-25T14:56:01.564Z",
-    "updatedAtTs": 1798210561,
+    "updatedAt": "2026-12-25T15:01:39.032Z",
+    "updatedAtTs": 1798210899,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798210561,
-        18
+        1798210899,
+        20
       ],
       "peak24h": [
-        1798209093,
-        19
+        1798210899,
+        20
       ],
       "peak48h": [
-        1798209093,
-        19
+        1798210899,
+        20
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798037782,
-          15
-        ],
         [
           1798038122,
           14
@@ -2348,13 +2344,13 @@
         [
           1798210561,
           18
+        ],
+        [
+          1798210899,
+          20
         ]
       ],
       "hourlyPeak": [
-        [
-          1795618800,
-          11
-        ],
         [
           1795622400,
           12
@@ -6066,6 +6062,6 @@
       ]
     }
   },
-  "peak48h": 19,
-  "peak48hAt": "2026-12-25T14:31:33.000Z"
+  "peak48h": 20,
+  "peak48hAt": "2026-12-25T15:01:39.000Z"
 }
