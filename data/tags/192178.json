@@ -3,16 +3,16 @@
   "appid": "1522820",
   "steamAppid": 1522820,
   "name": "Orcs Must Die 3",
-  "players": 160,
+  "players": 158,
   "allTimePeak": 13210,
   "peak24h": 162,
   "peak24hAt": "2026-12-24T14:51:12.000Z",
-  "updatedAt": "2026-12-25T13:46:09.092Z",
+  "updatedAt": "2026-12-25T13:51:07.144Z",
   "img_url": "2024/12/mixcollage-16-dec-2024-08-58-pm-9024.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-25T13:46:09.092Z",
-    "updatedAtTs": 1798206369,
+    "updatedAt": "2026-12-25T13:51:07.144Z",
+    "updatedAtTs": 1798206667,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798206369,
-        160
+        1798206667,
+        158
       ],
       "peak24h": [
         1798123872,
         162
       ],
       "peak48h": [
-        1798033581,
+        1798033879,
         180
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798033581,
-          180
-        ],
         [
           1798033879,
           180
@@ -2348,6 +2344,10 @@
         [
           1798206369,
           160
+        ],
+        [
+          1798206667,
+          158
         ]
       ],
       "hourlyPeak": [
@@ -5639,5 +5639,5 @@
     }
   },
   "peak48h": 180,
-  "peak48hAt": "2026-12-23T13:46:21.000Z"
+  "peak48hAt": "2026-12-23T13:51:19.000Z"
 }
