@@ -3,16 +3,16 @@
   "appid": "560380",
   "steamAppid": 560380,
   "name": "MapleStory 2",
-  "players": 1,
+  "players": 2,
   "allTimePeak": 42467,
   "peak24h": 2,
   "peak24hAt": "2026-12-24T05:26:09.000Z",
-  "updatedAt": "2026-12-25T04:26:23.962Z",
+  "updatedAt": "2026-12-25T04:31:38.344Z",
   "img_url": "",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-25T04:26:23.962Z",
-    "updatedAtTs": 1798172783,
+    "updatedAt": "2026-12-25T04:31:38.344Z",
+    "updatedAtTs": 1798173098,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798172783,
-        1
+        1798173098,
+        2
       ],
       "peak24h": [
         1798089969,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798000295,
-          1
-        ],
         [
           1798000568,
           1
@@ -1252,6 +1248,10 @@
         [
           1798172783,
           1
+        ],
+        [
+          1798173098,
+          2
         ]
       ],
       "hourlyPeak": [
