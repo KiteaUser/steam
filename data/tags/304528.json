@@ -3,16 +3,16 @@
   "appid": "1290000",
   "steamAppid": 1290000,
   "name": "PowerWash Simulator",
-  "players": 1000,
+  "players": 1029,
   "allTimePeak": 14178,
   "peak24h": 1163,
   "peak24hAt": "2026-12-24T22:06:10.000Z",
-  "updatedAt": "2026-12-25T15:11:21.597Z",
+  "updatedAt": "2026-12-25T15:16:20.341Z",
   "img_url": "2024/12/mixcollage-07-dec-2024-08-13-pm-6573.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-25T15:11:21.597Z",
-    "updatedAtTs": 1798211481,
+    "updatedAt": "2026-12-25T15:16:20.341Z",
+    "updatedAtTs": 1798211780,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798211481,
-        1000
+        1798211780,
+        1029
       ],
       "peak24h": [
         1798149970,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798038686,
-          971
-        ],
-        [
-          1798038979,
-          988
-        ],
         [
           1798039284,
           988
@@ -2348,6 +2340,10 @@
         [
           1798211481,
           1000
+        ],
+        [
+          1798211780,
+          1029
         ]
       ],
       "hourlyPeak": [
