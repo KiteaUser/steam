@@ -3,16 +3,16 @@
   "appid": "222880",
   "steamAppid": 222880,
   "name": "Insurgency",
-  "players": 278,
+  "players": 259,
   "allTimePeak": 121575,
   "peak24h": 278,
   "peak24hAt": "2026-12-25T19:51:11.000Z",
-  "updatedAt": "2026-12-25T19:51:11.200Z",
+  "updatedAt": "2026-12-25T19:56:05.875Z",
   "img_url": "2025/01/mixcollage-05-jan-2025-04-16-am-6534.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-25T19:51:11.200Z",
-    "updatedAtTs": 1798228271,
+    "updatedAt": "2026-12-25T19:56:05.875Z",
+    "updatedAtTs": 1798228565,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798228271,
-        278
+        1798228565,
+        259
       ],
       "peak24h": [
         1798228271,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798055506,
-          253
-        ],
         [
           1798055780,
           257
@@ -2348,6 +2344,10 @@
         [
           1798228271,
           278
+        ],
+        [
+          1798228565,
+          259
         ]
       ],
       "hourlyPeak": [
