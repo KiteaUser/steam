@@ -3,16 +3,16 @@
   "appid": "1789480",
   "steamAppid": 1789480,
   "name": "Marauders",
-  "players": 6,
+  "players": 7,
   "allTimePeak": 14332,
   "peak24h": 8,
   "peak24hAt": "2026-12-24T05:26:09.000Z",
-  "updatedAt": "2026-12-25T02:31:31.853Z",
+  "updatedAt": "2026-12-25T02:36:12.170Z",
   "img_url": "2024/12/mixcollage-12-dec-2024-05-36-pm-7216.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-25T02:31:31.853Z",
-    "updatedAtTs": 1798165891,
+    "updatedAt": "2026-12-25T02:36:12.170Z",
+    "updatedAtTs": 1798166172,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798165891,
-        6
+        1798166172,
+        7
       ],
       "peak24h": [
         1798089969,
         8
       ],
       "peak48h": [
-        1797993372,
+        1797998502,
         14
       ],
       "allTimePeak": [
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797993109,
-          13
-        ],
-        [
-          1797993372,
-          14
-        ],
         [
           1797993687,
           11
@@ -2332,6 +2324,10 @@
         [
           1798165891,
           6
+        ],
+        [
+          1798166172,
+          7
         ]
       ],
       "hourlyPeak": [
@@ -5021,7 +5017,7 @@
         ],
         [
           1797991200,
-          9
+          14
         ]
       ],
       "dailyPeak": [
@@ -5563,5 +5559,5 @@
     }
   },
   "peak48h": 14,
-  "peak48hAt": "2026-12-23T02:36:12.000Z"
+  "peak48hAt": "2026-12-23T04:01:42.000Z"
 }
