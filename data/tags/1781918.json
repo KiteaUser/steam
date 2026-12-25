@@ -3,16 +3,16 @@
   "appid": "2768430",
   "steamAppid": 2768430,
   "name": "ATLYSS",
-  "players": 337,
+  "players": 331,
   "allTimePeak": 10803,
   "peak24h": 380,
   "peak24hAt": "2026-12-24T04:41:25.000Z",
-  "updatedAt": "2026-12-25T04:16:21.273Z",
+  "updatedAt": "2026-12-25T04:21:22.403Z",
   "img_url": "2025/02/mixcollage-02-feb-2025-07-07-pm-6016.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-25T04:16:21.273Z",
-    "updatedAtTs": 1798172181,
+    "updatedAt": "2026-12-25T04:21:22.403Z",
+    "updatedAtTs": 1798172482,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798172181,
-        337
+        1798172482,
+        331
       ],
       "peak24h": [
         1798087285,
         380
       ],
       "peak48h": [
-        1797999679,
-        433
+        1797999965,
+        432
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1797999679,
-          433
-        ],
         [
           1797999965,
           432
@@ -2344,6 +2340,10 @@
         [
           1798172181,
           337
+        ],
+        [
+          1798172482,
+          331
         ]
       ],
       "hourlyPeak": [
@@ -5474,6 +5474,6 @@
       ]
     }
   },
-  "peak48h": 433,
-  "peak48hAt": "2026-12-23T04:21:19.000Z"
+  "peak48h": 432,
+  "peak48hAt": "2026-12-23T04:26:05.000Z"
 }
