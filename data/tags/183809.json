@@ -3,16 +3,16 @@
   "appid": "1680880",
   "steamAppid": 1680880,
   "name": "Forspoken",
-  "players": 23,
+  "players": 26,
   "allTimePeak": 12579,
   "peak24h": 34,
   "peak24hAt": "2026-12-25T17:26:10.000Z",
-  "updatedAt": "2026-12-25T20:41:11.213Z",
+  "updatedAt": "2026-12-25T20:46:15.697Z",
   "img_url": "2024/12/mixcollage-07-dec-2024-07-07-am-8430.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-25T20:41:11.213Z",
-    "updatedAtTs": 1798231271,
+    "updatedAt": "2026-12-25T20:46:15.697Z",
+    "updatedAtTs": 1798231575,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798231271,
-        23
+        1798231575,
+        26
       ],
       "peak24h": [
         1798219570,
         34
       ],
       "peak48h": [
-        1798058486,
-        35
+        1798060280,
+        34
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798058486,
-          35
-        ],
-        [
-          1798058772,
-          31
-        ],
         [
           1798059076,
           31
@@ -2348,6 +2340,10 @@
         [
           1798231271,
           23
+        ],
+        [
+          1798231575,
+          26
         ]
       ],
       "hourlyPeak": [
@@ -5566,6 +5562,6 @@
       ]
     }
   },
-  "peak48h": 35,
-  "peak48hAt": "2026-12-23T20:41:26.000Z"
+  "peak48h": 34,
+  "peak48hAt": "2026-12-23T21:11:20.000Z"
 }
