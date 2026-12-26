@@ -7,12 +7,12 @@
   "allTimePeak": 21727,
   "peak24h": 96,
   "peak24hAt": "2026-12-26T14:46:18.000Z",
-  "updatedAt": "2026-12-26T23:26:13.240Z",
+  "updatedAt": "2026-12-26T23:31:40.352Z",
   "img_url": "2025/01/fatal-bullet.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-26T23:26:13.240Z",
-    "updatedAtTs": 1798327573,
+    "updatedAt": "2026-12-26T23:31:40.352Z",
+    "updatedAtTs": 1798327900,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,7 +23,7 @@
     },
     "summary": {
       "current": [
-        1798327573,
+        1798327900,
         55
       ],
       "peak24h": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798155080,
-          51
-        ],
         [
           1798155379,
           58
@@ -2343,6 +2339,10 @@
         ],
         [
           1798327573,
+          55
+        ],
+        [
+          1798327900,
           55
         ]
       ],

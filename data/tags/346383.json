@@ -3,16 +3,16 @@
   "appid": "301520",
   "steamAppid": 301520,
   "name": "Robocraft",
-  "players": 5,
+  "players": 6,
   "allTimePeak": 26725,
   "peak24h": 8,
   "peak24hAt": "2026-12-26T15:06:04.000Z",
-  "updatedAt": "2026-12-26T23:26:13.240Z",
+  "updatedAt": "2026-12-26T23:31:40.352Z",
   "img_url": "2024/11/mixcollage-23-nov-2024-03-15-am-4688.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-26T23:26:13.240Z",
-    "updatedAtTs": 1798327573,
+    "updatedAt": "2026-12-26T23:31:40.352Z",
+    "updatedAtTs": 1798327900,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798327573,
-        5
+        1798327900,
+        6
       ],
       "peak24h": [
         1798297564,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798155080,
-          2
-        ],
         [
           1798155379,
           2
@@ -2344,6 +2340,10 @@
         [
           1798327573,
           5
+        ],
+        [
+          1798327900,
+          6
         ]
       ],
       "hourlyPeak": [
