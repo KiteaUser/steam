@@ -3,16 +3,16 @@
   "appid": "308040",
   "steamAppid": 308040,
   "name": "Back to Bed",
-  "players": 4,
+  "players": 6,
   "allTimePeak": 30771,
-  "peak24h": 5,
-  "peak24hAt": "2026-12-25T22:06:30.000Z",
-  "updatedAt": "2026-12-26T22:06:08.544Z",
+  "peak24h": 6,
+  "peak24hAt": "2026-12-26T22:11:13.000Z",
+  "updatedAt": "2026-12-26T22:11:13.586Z",
   "img_url": "2024/11/mixcollage-21-nov-2024-02-43-am-9267.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-26T22:06:08.544Z",
-    "updatedAtTs": 1798322768,
+    "updatedAt": "2026-12-26T22:11:13.586Z",
+    "updatedAtTs": 1798323073,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798322768,
-        4
+        1798323073,
+        6
       ],
       "peak24h": [
-        1798236390,
-        5
+        1798323073,
+        6
       ],
       "peak48h": [
-        1798150288,
-        5
+        1798323073,
+        6
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798149970,
-          2
-        ],
         [
           1798150288,
           5
@@ -2348,6 +2344,10 @@
         [
           1798322768,
           4
+        ],
+        [
+          1798323073,
+          6
         ]
       ],
       "hourlyPeak": [
@@ -5966,6 +5966,6 @@
       ]
     }
   },
-  "peak48h": 5,
-  "peak48hAt": "2026-12-24T22:11:28.000Z"
+  "peak48h": 6,
+  "peak48hAt": "2026-12-26T22:11:13.000Z"
 }
