@@ -3,16 +3,16 @@
   "appid": "1631270",
   "steamAppid": 1631270,
   "name": "StarRupture",
-  "players": 987,
+  "players": 974,
   "allTimePeak": 42864,
   "peak24h": 1547,
   "peak24hAt": "2026-12-25T21:46:18.000Z",
-  "updatedAt": "2026-12-26T03:11:20.358Z",
+  "updatedAt": "2026-12-26T03:16:26.329Z",
   "img_url": "2025/01/starrupture-cover.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-26T03:11:20.358Z",
-    "updatedAtTs": 1798254680,
+    "updatedAt": "2026-12-26T03:16:26.329Z",
+    "updatedAtTs": 1798254986,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798254680,
-        987
+        1798254986,
+        974
       ],
       "peak24h": [
         1798235178,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798081883,
-          833
-        ],
-        [
-          1798082184,
-          833
-        ],
         [
           1798082472,
           835
@@ -2344,6 +2336,10 @@
         [
           1798254680,
           987
+        ],
+        [
+          1798254986,
+          974
         ]
       ],
       "hourlyPeak": [
