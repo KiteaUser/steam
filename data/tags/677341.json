@@ -3,16 +3,16 @@
   "appid": "292000",
   "steamAppid": 292000,
   "name": "No More Room in Hell 2",
-  "players": 1128,
+  "players": 1125,
   "allTimePeak": 16326,
   "peak24h": 1517,
   "peak24hAt": "2026-12-26T05:36:08.000Z",
-  "updatedAt": "2026-12-26T19:01:46.669Z",
+  "updatedAt": "2026-12-26T19:06:10.423Z",
   "img_url": "2024/12/mixcollage-05-dec-2024-01-24-am-5588.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-26T19:01:46.669Z",
-    "updatedAtTs": 1798311706,
+    "updatedAt": "2026-12-26T19:06:10.423Z",
+    "updatedAtTs": 1798311970,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798311706,
-        1128
+        1798311970,
+        1125
       ],
       "peak24h": [
         1798263368,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798138913,
-          839
-        ],
         [
           1798139182,
           839
@@ -2348,6 +2344,10 @@
         [
           1798311706,
           1128
+        ],
+        [
+          1798311970,
+          1125
         ]
       ],
       "hourlyPeak": [
@@ -5033,6 +5033,10 @@
         ],
         [
           1798135200,
+          839
+        ],
+        [
+          1798138800,
           839
         ]
       ],
