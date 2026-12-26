@@ -3,16 +3,16 @@
   "appid": "31280",
   "steamAppid": 31280,
   "name": "Poker Night at the Inventory 2010 Original Version",
-  "players": 5,
+  "players": 3,
   "allTimePeak": 10146,
   "peak24h": 10,
   "peak24hAt": "2026-12-25T22:01:37.000Z",
-  "updatedAt": "2026-12-26T04:11:15.098Z",
+  "updatedAt": "2026-12-26T04:16:38.248Z",
   "img_url": "2026/03/poker-night-at-the-inventory-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-26T04:11:15.098Z",
-    "updatedAtTs": 1798258275,
+    "updatedAt": "2026-12-26T04:16:38.248Z",
+    "updatedAtTs": 1798258598,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798258275,
-        5
+        1798258598,
+        3
       ],
       "peak24h": [
         1798236097,
         10
       ],
       "peak48h": [
-        1798085772,
+        1798148475,
         10
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798085772,
-          10
-        ],
         [
           1798086076,
           7
@@ -2336,6 +2332,10 @@
         [
           1798258275,
           5
+        ],
+        [
+          1798258598,
+          3
         ]
       ],
       "hourlyPeak": [
@@ -6063,5 +6063,5 @@
     }
   },
   "peak48h": 10,
-  "peak48hAt": "2026-12-24T04:16:12.000Z"
+  "peak48hAt": "2026-12-24T21:41:15.000Z"
 }
