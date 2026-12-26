@@ -3,16 +3,16 @@
   "appid": "262280",
   "steamAppid": 262280,
   "name": "Dungeons 2",
-  "players": 31,
+  "players": 33,
   "allTimePeak": 11705,
-  "peak24h": 32,
-  "peak24hAt": "2026-12-26T14:41:08.000Z",
-  "updatedAt": "2026-12-26T14:46:18.311Z",
+  "peak24h": 33,
+  "peak24hAt": "2026-12-26T14:51:31.000Z",
+  "updatedAt": "2026-12-26T14:51:31.304Z",
   "img_url": "2025/04/mixcollage-02-apr-2025-08-49-am-3329.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-26T14:46:18.311Z",
-    "updatedAtTs": 1798296378,
+    "updatedAt": "2026-12-26T14:51:31.304Z",
+    "updatedAtTs": 1798296691,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798296378,
-        31
+        1798296691,
+        33
       ],
       "peak24h": [
-        1798296068,
-        32
+        1798296691,
+        33
       ],
       "peak48h": [
-        1798296068,
-        32
+        1798296691,
+        33
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798123872,
-          19
-        ],
         [
           1798124164,
           18
@@ -2344,6 +2340,10 @@
         [
           1798296378,
           31
+        ],
+        [
+          1798296691,
+          33
         ]
       ],
       "hourlyPeak": [
@@ -5033,7 +5033,7 @@
         ],
         [
           1798120800,
-          17
+          19
         ]
       ],
       "dailyPeak": [
@@ -5938,6 +5938,6 @@
       ]
     }
   },
-  "peak48h": 32,
-  "peak48hAt": "2026-12-26T14:41:08.000Z"
+  "peak48h": 33,
+  "peak48hAt": "2026-12-26T14:51:31.000Z"
 }
