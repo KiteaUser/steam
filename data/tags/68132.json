@@ -7,12 +7,12 @@
   "allTimePeak": 11823,
   "peak24h": 19,
   "peak24hAt": "2026-12-26T01:01:46.000Z",
-  "updatedAt": "2026-12-26T17:01:38.318Z",
+  "updatedAt": "2026-12-26T17:06:08.934Z",
   "img_url": "2025/02/unfortunate-spacemen-tag-cover.png",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-26T17:01:38.318Z",
-    "updatedAtTs": 1798304498,
+    "updatedAt": "2026-12-26T17:06:08.934Z",
+    "updatedAtTs": 1798304768,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,7 +23,7 @@
     },
     "summary": {
       "current": [
-        1798304498,
+        1798304768,
         5
       ],
       "peak24h": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798131699,
-          5
-        ],
         [
           1798131971,
           3
@@ -1831,6 +1827,10 @@
         ],
         [
           1798304498,
+          5
+        ],
+        [
+          1798304768,
           5
         ]
       ],
@@ -4458,6 +4458,10 @@
         [
           1798128000,
           7
+        ],
+        [
+          1798131600,
+          5
         ]
       ],
       "dailyPeak": [
