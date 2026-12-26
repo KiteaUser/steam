@@ -3,16 +3,16 @@
   "appid": "513710",
   "steamAppid": 513710,
   "name": "SCUM",
-  "players": 4242,
+  "players": 4280,
   "allTimePeak": 68322,
   "peak24h": 11083,
   "peak24hAt": "2026-12-25T14:41:29.000Z",
-  "updatedAt": "2026-12-26T01:46:13.289Z",
+  "updatedAt": "2026-12-26T01:51:09.093Z",
   "img_url": "2025/02/scum-tag-page.png",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-26T01:46:13.289Z",
-    "updatedAtTs": 1798249573,
+    "updatedAt": "2026-12-26T01:51:09.093Z",
+    "updatedAtTs": 1798249869,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798249573,
-        4242
+        1798249869,
+        4280
       ],
       "peak24h": [
         1798209689,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798076780,
-          3823
-        ],
         [
           1798077089,
           3823
@@ -2348,6 +2344,10 @@
         [
           1798249573,
           4242
+        ],
+        [
+          1798249869,
+          4280
         ]
       ],
       "hourlyPeak": [
