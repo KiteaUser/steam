@@ -3,16 +3,16 @@
   "appid": "42700",
   "steamAppid": 42700,
   "name": "Call of Duty: Black Ops",
-  "players": 550,
+  "players": 576,
   "allTimePeak": 63343,
-  "peak24h": 574,
-  "peak24hAt": "2026-12-25T20:46:15.000Z",
-  "updatedAt": "2026-12-26T19:46:15.346Z",
+  "peak24h": 576,
+  "peak24hAt": "2026-12-26T19:51:19.000Z",
+  "updatedAt": "2026-12-26T19:51:19.495Z",
   "img_url": "2024/12/mixcollage-11-dec-2024-03-11-am-2415.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-26T19:46:15.346Z",
-    "updatedAtTs": 1798314375,
+    "updatedAt": "2026-12-26T19:51:19.495Z",
+    "updatedAtTs": 1798314679,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798314375,
-        550
+        1798314679,
+        576
       ],
       "peak24h": [
-        1798231575,
-        574
+        1798314679,
+        576
       ],
       "peak48h": [
-        1798231575,
-        574
+        1798314679,
+        576
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798141576,
-          466
-        ],
         [
           1798141890,
           471
@@ -2348,6 +2344,10 @@
         [
           1798314375,
           550
+        ],
+        [
+          1798314679,
+          576
         ]
       ],
       "hourlyPeak": [
@@ -6074,6 +6074,6 @@
       ]
     }
   },
-  "peak48h": 574,
-  "peak48hAt": "2026-12-25T20:46:15.000Z"
+  "peak48h": 576,
+  "peak48hAt": "2026-12-26T19:51:19.000Z"
 }
