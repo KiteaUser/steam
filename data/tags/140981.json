@@ -3,16 +3,16 @@
   "appid": "979690",
   "steamAppid": 979690,
   "name": "The Ascent",
-  "players": 124,
+  "players": 128,
   "allTimePeak": 14013,
-  "peak24h": 126,
-  "peak24hAt": "2026-12-27T18:16:25.000Z",
-  "updatedAt": "2026-12-27T19:26:00.442Z",
+  "peak24h": 128,
+  "peak24hAt": "2026-12-27T19:31:27.000Z",
+  "updatedAt": "2026-12-27T19:31:27.864Z",
   "img_url": "2024/12/mixcollage-10-dec-2024-10-13-am-7970.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-27T19:26:00.442Z",
-    "updatedAtTs": 1798399560,
+    "updatedAt": "2026-12-27T19:31:27.864Z",
+    "updatedAtTs": 1798399887,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798399560,
-        124
+        1798399887,
+        128
       ],
       "peak24h": [
-        1798395385,
-        126
+        1798399887,
+        128
       ],
       "peak48h": [
-        1798234283,
-        126
+        1798399887,
+        128
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798226763,
-          98
-        ],
         [
           1798227094,
           98
@@ -2348,6 +2344,10 @@
         [
           1798399560,
           124
+        ],
+        [
+          1798399887,
+          128
         ]
       ],
       "hourlyPeak": [
@@ -5646,6 +5646,6 @@
       ]
     }
   },
-  "peak48h": 126,
-  "peak48hAt": "2026-12-25T21:31:23.000Z"
+  "peak48h": 128,
+  "peak48hAt": "2026-12-27T19:31:27.000Z"
 }

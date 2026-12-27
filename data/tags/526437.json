@@ -3,16 +3,16 @@
   "appid": "233130",
   "steamAppid": 233130,
   "name": "Shadow Warrior",
-  "players": 30,
+  "players": 31,
   "allTimePeak": 25890,
-  "peak24h": 40,
-  "peak24hAt": "2026-12-26T19:26:11.000Z",
-  "updatedAt": "2026-12-27T19:26:00.442Z",
+  "peak24h": 37,
+  "peak24hAt": "2026-12-26T19:36:08.000Z",
+  "updatedAt": "2026-12-27T19:31:27.864Z",
   "img_url": "2024/12/mixcollage-18-dec-2024-11-38-am-5388.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-27T19:26:00.442Z",
-    "updatedAtTs": 1798399560,
+    "updatedAt": "2026-12-27T19:31:27.864Z",
+    "updatedAtTs": 1798399887,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,12 +23,12 @@
     },
     "summary": {
       "current": [
-        1798399560,
-        30
+        1798399887,
+        31
       ],
       "peak24h": [
-        1798313171,
-        40
+        1798313768,
+        37
       ],
       "peak48h": [
         1798313171,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798226763,
-          33
-        ],
         [
           1798227094,
           33
@@ -2348,6 +2344,10 @@
         [
           1798399560,
           30
+        ],
+        [
+          1798399887,
+          31
         ]
       ],
       "hourlyPeak": [
