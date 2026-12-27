@@ -3,16 +3,16 @@
   "appid": "2881650",
   "steamAppid": 2881650,
   "name": "Content Warning",
-  "players": 1002,
+  "players": 1059,
   "allTimePeak": 204439,
   "peak24h": 1433,
   "peak24hAt": "2026-12-26T21:41:19.000Z",
-  "updatedAt": "2026-12-27T00:16:15.004Z",
+  "updatedAt": "2026-12-27T00:21:23.635Z",
   "img_url": "2024/12/mixcollage-06-dec-2024-11-48-pm-7296.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-27T00:16:15.004Z",
-    "updatedAtTs": 1798330575,
+    "updatedAt": "2026-12-27T00:21:23.635Z",
+    "updatedAtTs": 1798330883,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798330575,
-        1002
+        1798330883,
+        1059
       ],
       "peak24h": [
         1798321279,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798157778,
-          505
-        ],
-        [
-          1798158074,
-          505
-        ],
         [
           1798158368,
           524
@@ -2348,6 +2340,10 @@
         [
           1798330575,
           1002
+        ],
+        [
+          1798330883,
+          1059
         ]
       ],
       "hourlyPeak": [
