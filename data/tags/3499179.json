@@ -3,16 +3,16 @@
   "appid": "1966410",
   "steamAppid": 1966410,
   "name": "Aphelion",
-  "players": 6,
+  "players": 7,
   "allTimePeak": 120,
   "peak24h": 8,
   "peak24hAt": "2026-12-27T18:51:10.000Z",
-  "updatedAt": "2026-12-27T20:56:00.940Z",
+  "updatedAt": "2026-12-27T21:01:38.371Z",
   "img_url": "2026/02/aphelion-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-27T20:56:00.940Z",
-    "updatedAtTs": 1798404960,
+    "updatedAt": "2026-12-27T21:01:38.371Z",
+    "updatedAtTs": 1798405298,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798404960,
-        6
+        1798405298,
+        7
       ],
       "peak24h": [
         1798397470,
         8
       ],
       "peak48h": [
-        1798232162,
+        1798232766,
         10
       ],
       "allTimePeak": [
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798232162,
-          10
-        ],
-        [
-          1798232497,
-          10
-        ],
         [
           1798232766,
           10
@@ -2252,13 +2244,13 @@
         [
           1798404960,
           6
+        ],
+        [
+          1798405298,
+          7
         ]
       ],
       "hourlyPeak": [
-        [
-          1795813200,
-          2
-        ],
         [
           1795816800,
           3
@@ -4558,6 +4550,10 @@
         [
           1798228800,
           10
+        ],
+        [
+          1798232400,
+          10
         ]
       ],
       "dailyPeak": [
@@ -4939,5 +4935,5 @@
     }
   },
   "peak48h": 10,
-  "peak48hAt": "2026-12-25T20:56:02.000Z"
+  "peak48hAt": "2026-12-25T21:06:06.000Z"
 }
