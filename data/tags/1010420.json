@@ -3,16 +3,16 @@
   "appid": "2791440",
   "steamAppid": 2791440,
   "name": "Brighter Shores",
-  "players": 50,
+  "players": 58,
   "allTimePeak": 21272,
   "peak24h": 120,
   "peak24hAt": "2026-12-26T21:56:12.000Z",
-  "updatedAt": "2026-12-27T07:56:00.737Z",
+  "updatedAt": "2026-12-27T08:01:47.623Z",
   "img_url": "2024/10/brighter-shores-tag-image.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-27T07:56:00.737Z",
-    "updatedAtTs": 1798358160,
+    "updatedAt": "2026-12-27T08:01:47.623Z",
+    "updatedAtTs": 1798358507,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798358160,
-        50
+        1798358507,
+        58
       ],
       "peak24h": [
         1798322172,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798185376,
-          76
-        ],
-        [
-          1798185703,
-          78
-        ],
         [
           1798185975,
           70
@@ -2348,13 +2340,13 @@
         [
           1798358160,
           50
+        ],
+        [
+          1798358507,
+          58
         ]
       ],
       "hourlyPeak": [
-        [
-          1795766400,
-          77
-        ],
         [
           1795770000,
           70
@@ -5038,6 +5030,10 @@
         [
           1798182000,
           79
+        ],
+        [
+          1798185600,
+          78
         ]
       ],
       "dailyPeak": [
