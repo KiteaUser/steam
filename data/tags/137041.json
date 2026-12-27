@@ -3,16 +3,16 @@
   "appid": "234140",
   "steamAppid": 234140,
   "name": "Mad Max",
-  "players": 981,
+  "players": 1000,
   "allTimePeak": 33356,
   "peak24h": 1293,
   "peak24hAt": "2026-12-26T18:31:43.000Z",
-  "updatedAt": "2026-12-27T12:41:18.519Z",
+  "updatedAt": "2026-12-27T12:46:30.638Z",
   "img_url": "2024/12/mixcollage-08-dec-2024-08-05-pm-2609.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-27T12:41:18.519Z",
-    "updatedAtTs": 1798375278,
+    "updatedAt": "2026-12-27T12:46:30.638Z",
+    "updatedAtTs": 1798375590,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798375278,
-        981
+        1798375590,
+        1000
       ],
       "peak24h": [
         1798309903,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798202777,
-          841
-        ],
         [
           1798203075,
           847
@@ -2344,6 +2340,10 @@
         [
           1798375278,
           981
+        ],
+        [
+          1798375590,
+          1000
         ]
       ],
       "hourlyPeak": [
