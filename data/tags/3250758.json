@@ -6,13 +6,13 @@
   "players": 8,
   "allTimePeak": 21026,
   "peak24h": 8,
-  "peak24hAt": "2026-12-26T21:06:14.000Z",
-  "updatedAt": "2026-12-27T21:01:38.371Z",
+  "peak24hAt": "2026-12-27T12:06:15.000Z",
+  "updatedAt": "2026-12-27T21:06:30.806Z",
   "img_url": "2024/12/mixcollage-29-dec-2024-08-44-am-349.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-27T21:01:38.371Z",
-    "updatedAtTs": 1798405298,
+    "updatedAt": "2026-12-27T21:06:30.806Z",
+    "updatedAtTs": 1798405590,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,11 +23,11 @@
     },
     "summary": {
       "current": [
-        1798405298,
+        1798405590,
         8
       ],
       "peak24h": [
-        1798319174,
+        1798373175,
         8
       ],
       "peak48h": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798232766,
-          1
-        ],
         [
           1798233080,
           1
@@ -2275,6 +2271,10 @@
         ],
         [
           1798405298,
+          8
+        ],
+        [
+          1798405590,
           8
         ]
       ],
