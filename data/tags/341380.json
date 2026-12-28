@@ -3,16 +3,16 @@
   "appid": "308040",
   "steamAppid": 308040,
   "name": "Back to Bed",
-  "players": 1,
+  "players": 2,
   "allTimePeak": 30771,
   "peak24h": 9,
   "peak24hAt": "2026-12-27T22:36:10.000Z",
-  "updatedAt": "2026-12-28T13:56:23.540Z",
+  "updatedAt": "2026-12-28T14:01:47.535Z",
   "img_url": "2024/11/mixcollage-21-nov-2024-02-43-am-9267.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-28T13:56:23.540Z",
-    "updatedAtTs": 1798466183,
+    "updatedAt": "2026-12-28T14:01:47.535Z",
+    "updatedAtTs": 1798466507,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798466183,
-        1
+        1798466507,
+        2
       ],
       "peak24h": [
         1798410970,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798293699,
-          3
-        ],
         [
           1798293964,
           3
@@ -2328,13 +2324,13 @@
         [
           1798466183,
           1
+        ],
+        [
+          1798466507,
+          2
         ]
       ],
       "hourlyPeak": [
-        [
-          1795874400,
-          3
-        ],
         [
           1795878000,
           3
@@ -5005,6 +5001,10 @@
         ],
         [
           1798290000,
+          3
+        ],
+        [
+          1798293600,
           3
         ]
       ],
