@@ -3,16 +3,16 @@
   "appid": "602960",
   "steamAppid": 602960,
   "name": "Barotrauma",
-  "players": 6055,
+  "players": 6050,
   "allTimePeak": 19655,
   "peak24h": 7223,
   "peak24hAt": "2026-12-27T19:21:11.000Z",
-  "updatedAt": "2026-12-28T16:51:23.677Z",
+  "updatedAt": "2026-12-28T16:56:15.521Z",
   "img_url": "2024/12/mixcollage-04-dec-2024-03-33-pm-5989.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-28T16:51:23.677Z",
-    "updatedAtTs": 1798476683,
+    "updatedAt": "2026-12-28T16:56:15.521Z",
+    "updatedAtTs": 1798476975,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798476683,
-        6055
+        1798476975,
+        6050
       ],
       "peak24h": [
         1798399271,
         7223
       ],
       "peak48h": [
-        1798304165,
-        7842
+        1798304498,
+        7786
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798304165,
-          7842
-        ],
         [
           1798304498,
           7786
@@ -2340,6 +2336,10 @@
         [
           1798476683,
           6055
+        ],
+        [
+          1798476975,
+          6050
         ]
       ],
       "hourlyPeak": [
@@ -5742,6 +5742,6 @@
       ]
     }
   },
-  "peak48h": 7842,
-  "peak48hAt": "2026-12-26T16:56:05.000Z"
+  "peak48h": 7786,
+  "peak48hAt": "2026-12-26T17:01:38.000Z"
 }

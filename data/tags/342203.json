@@ -3,16 +3,16 @@
   "appid": "489520",
   "steamAppid": 489520,
   "name": "Minion Masters",
-  "players": 254,
+  "players": 269,
   "allTimePeak": 10329,
   "peak24h": 281,
   "peak24hAt": "2026-12-28T16:21:23.000Z",
-  "updatedAt": "2026-12-28T16:51:23.677Z",
+  "updatedAt": "2026-12-28T16:56:15.521Z",
   "img_url": "2024/11/mixcollage-21-nov-2024-09-00-am-2774.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-28T16:51:23.677Z",
-    "updatedAtTs": 1798476683,
+    "updatedAt": "2026-12-28T16:56:15.521Z",
+    "updatedAtTs": 1798476975,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798476683,
-        254
+        1798476975,
+        269
       ],
       "peak24h": [
         1798474883,
         281
       ],
       "peak48h": [
-        1798304165,
+        1798304498,
         291
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798304165,
-          291
-        ],
         [
           1798304498,
           291
@@ -2340,6 +2336,10 @@
         [
           1798476683,
           254
+        ],
+        [
+          1798476975,
+          269
         ]
       ],
       "hourlyPeak": [
@@ -5871,5 +5871,5 @@
     }
   },
   "peak48h": 291,
-  "peak48hAt": "2026-12-26T16:56:05.000Z"
+  "peak48hAt": "2026-12-26T17:01:38.000Z"
 }
