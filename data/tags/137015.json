@@ -3,16 +3,16 @@
   "appid": "1217060",
   "steamAppid": 1217060,
   "name": "Gunfire Reborn",
-  "players": 2428,
+  "players": 2282,
   "allTimePeak": 35263,
   "peak24h": 2750,
   "peak24hAt": "2026-12-28T14:41:23.000Z",
-  "updatedAt": "2026-12-28T15:36:05.923Z",
+  "updatedAt": "2026-12-28T15:41:22.871Z",
   "img_url": "2024/12/mixcollage-11-dec-2024-11-42-am-198.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-28T15:36:05.923Z",
-    "updatedAtTs": 1798472165,
+    "updatedAt": "2026-12-28T15:41:22.871Z",
+    "updatedAtTs": 1798472482,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798472165,
-        2428
+        1798472482,
+        2282
       ],
       "peak24h": [
         1798468883,
         2750
       ],
       "peak48h": [
-        1798299377,
+        1798379765,
         3194
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798299377,
-          3194
-        ],
         [
           1798299685,
           3132
@@ -2344,6 +2340,10 @@
         [
           1798472165,
           2428
+        ],
+        [
+          1798472482,
+          2282
         ]
       ],
       "hourlyPeak": [
@@ -5703,5 +5703,5 @@
     }
   },
   "peak48h": 3194,
-  "peak48hAt": "2026-12-26T15:36:17.000Z"
+  "peak48hAt": "2026-12-27T13:56:05.000Z"
 }
