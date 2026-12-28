@@ -3,16 +3,16 @@
   "appid": "1426210",
   "steamAppid": 1426210,
   "name": "It Takes Two",
-  "players": 36006,
+  "players": 35536,
   "allTimePeak": 71039,
   "peak24h": 41141,
   "peak24hAt": "2026-12-27T14:31:26.000Z",
-  "updatedAt": "2026-12-28T14:26:10.796Z",
+  "updatedAt": "2026-12-28T14:31:26.786Z",
   "img_url": "2024/12/mixcollage-05-dec-2024-06-01-am-5031.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-28T14:26:10.796Z",
-    "updatedAtTs": 1798467970,
+    "updatedAt": "2026-12-28T14:31:26.786Z",
+    "updatedAtTs": 1798468286,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798467970,
-        36006
+        1798468286,
+        35536
       ],
       "peak24h": [
         1798381886,
         41141
       ],
       "peak48h": [
-        1798295177,
-        52318
+        1798295492,
+        52241
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798295177,
-          52318
-        ],
         [
           1798295492,
           52241
@@ -2336,6 +2332,10 @@
         [
           1798467970,
           36006
+        ],
+        [
+          1798468286,
+          35536
         ]
       ],
       "hourlyPeak": [
@@ -5654,6 +5654,6 @@
       ]
     }
   },
-  "peak48h": 52318,
-  "peak48hAt": "2026-12-26T14:26:17.000Z"
+  "peak48h": 52241,
+  "peak48hAt": "2026-12-26T14:31:32.000Z"
 }
