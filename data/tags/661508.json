@@ -3,16 +3,16 @@
   "appid": "2015270",
   "steamAppid": 2015270,
   "name": "Rotwood",
-  "players": 100,
+  "players": 95,
   "allTimePeak": 28595,
   "peak24h": 111,
   "peak24hAt": "2026-12-27T19:26:00.000Z",
-  "updatedAt": "2026-12-28T14:41:23.297Z",
+  "updatedAt": "2026-12-28T14:46:18.594Z",
   "img_url": "2026/03/rotwood-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-28T14:41:23.297Z",
-    "updatedAtTs": 1798468883,
+    "updatedAt": "2026-12-28T14:46:18.594Z",
+    "updatedAtTs": 1798469178,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798468883,
-        100
+        1798469178,
+        95
       ],
       "peak24h": [
         1798399560,
         111
       ],
       "peak48h": [
-        1798296378,
+        1798399560,
         111
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798296378,
-          111
-        ],
         [
           1798296691,
           107
@@ -2340,6 +2336,10 @@
         [
           1798468883,
           100
+        ],
+        [
+          1798469178,
+          95
         ]
       ],
       "hourlyPeak": [
@@ -5511,5 +5511,5 @@
     }
   },
   "peak48h": 111,
-  "peak48hAt": "2026-12-26T14:46:18.000Z"
+  "peak48hAt": "2026-12-27T19:26:00.000Z"
 }
