@@ -3,16 +3,16 @@
   "appid": "1139900",
   "steamAppid": 1139900,
   "name": "Ghostrunner",
-  "players": 300,
+  "players": 278,
   "allTimePeak": 11294,
   "peak24h": 352,
   "peak24hAt": "2026-12-28T14:31:26.000Z",
-  "updatedAt": "2026-12-28T15:11:24.705Z",
+  "updatedAt": "2026-12-28T15:16:32.436Z",
   "img_url": "2024/12/mixcollage-11-dec-2024-03-01-am-5075.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-28T15:11:24.705Z",
-    "updatedAtTs": 1798470684,
+    "updatedAt": "2026-12-28T15:16:32.436Z",
+    "updatedAtTs": 1798470992,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798470684,
-        300
+        1798470992,
+        278
       ],
       "peak24h": [
         1798468286,
         352
       ],
       "peak48h": [
-        1798298177,
-        410
+        1798298475,
+        408
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798298177,
-          410
-        ],
         [
           1798298475,
           408
@@ -2340,6 +2336,10 @@
         [
           1798470684,
           300
+        ],
+        [
+          1798470992,
+          278
         ]
       ],
       "hourlyPeak": [
@@ -5678,6 +5678,6 @@
       ]
     }
   },
-  "peak48h": 410,
-  "peak48hAt": "2026-12-26T15:16:17.000Z"
+  "peak48h": 408,
+  "peak48hAt": "2026-12-26T15:21:15.000Z"
 }
