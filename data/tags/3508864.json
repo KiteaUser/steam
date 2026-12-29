@@ -3,16 +3,16 @@
   "appid": "1335830",
   "steamAppid": 1335830,
   "name": "Len's Island",
-  "players": 154,
+  "players": 155,
   "allTimePeak": 15912,
   "peak24h": 182,
   "peak24hAt": "2026-12-28T19:16:25.000Z",
-  "updatedAt": "2026-12-29T15:16:22.985Z",
+  "updatedAt": "2026-12-29T15:21:15.039Z",
   "img_url": "2025/06/len-s-island-tag-image.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-29T15:16:22.985Z",
-    "updatedAtTs": 1798557382,
+    "updatedAt": "2026-12-29T15:21:15.039Z",
+    "updatedAtTs": 1798557675,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798557382,
-        154
+        1798557675,
+        155
       ],
       "peak24h": [
         1798485385,
         182
       ],
       "peak48h": [
-        1798384870,
-        233
+        1798385181,
+        227
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798384586,
-          227
-        ],
-        [
-          1798384870,
-          233
-        ],
         [
           1798385181,
           227
@@ -2324,6 +2316,10 @@
         [
           1798557382,
           154
+        ],
+        [
+          1798557675,
+          155
         ]
       ],
       "hourlyPeak": [
@@ -5013,7 +5009,7 @@
         ],
         [
           1798383600,
-          216
+          233
         ]
       ],
       "dailyPeak": [
@@ -5614,6 +5610,6 @@
       ]
     }
   },
-  "peak48h": 233,
-  "peak48hAt": "2026-12-27T15:21:10.000Z"
+  "peak48h": 227,
+  "peak48hAt": "2026-12-27T15:26:21.000Z"
 }

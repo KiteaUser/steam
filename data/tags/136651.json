@@ -3,16 +3,16 @@
   "appid": "601150",
   "steamAppid": 601150,
   "name": "Devil May Cry 5",
-  "players": 1364,
+  "players": 1330,
   "allTimePeak": 88894,
   "peak24h": 1461,
   "peak24hAt": "2026-12-29T14:31:35.000Z",
-  "updatedAt": "2026-12-29T15:16:22.985Z",
+  "updatedAt": "2026-12-29T15:21:15.039Z",
   "img_url": "2025/02/devil-may-cry-5-cover.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-29T15:16:22.985Z",
-    "updatedAtTs": 1798557382,
+    "updatedAt": "2026-12-29T15:21:15.039Z",
+    "updatedAtTs": 1798557675,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798557382,
-        1364
+        1798557675,
+        1330
       ],
       "peak24h": [
         1798554695,
         1461
       ],
       "peak48h": [
-        1798384586,
-        1462
+        1798554695,
+        1461
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798384586,
-          1462
-        ],
-        [
-          1798384870,
-          1462
-        ],
         [
           1798385181,
           1441
@@ -2324,6 +2316,10 @@
         [
           1798557382,
           1364
+        ],
+        [
+          1798557675,
+          1330
         ]
       ],
       "hourlyPeak": [
@@ -5742,6 +5738,6 @@
       ]
     }
   },
-  "peak48h": 1462,
-  "peak48hAt": "2026-12-27T15:16:26.000Z"
+  "peak48h": 1461,
+  "peak48hAt": "2026-12-29T14:31:35.000Z"
 }
