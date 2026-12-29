@@ -3,16 +3,16 @@
   "appid": "2285150",
   "steamAppid": 2285150,
   "name": "The Front",
-  "players": 77,
+  "players": 73,
   "allTimePeak": 19585,
   "peak24h": 77,
   "peak24hAt": "2026-12-28T18:11:30.000Z",
-  "updatedAt": "2026-12-29T16:36:16.525Z",
+  "updatedAt": "2026-12-29T16:41:32.830Z",
   "img_url": "2024/11/mixcollage-28-nov-2024-09-13-pm-3792.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-29T16:36:16.525Z",
-    "updatedAtTs": 1798562176,
+    "updatedAt": "2026-12-29T16:41:32.830Z",
+    "updatedAtTs": 1798562492,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798562176,
-        77
+        1798562492,
+        73
       ],
       "peak24h": [
         1798481490,
         77
       ],
       "peak48h": [
-        1798389679,
+        1798390902,
         81
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798389679,
-          81
-        ],
         [
           1798389982,
           79
@@ -2320,6 +2316,10 @@
         [
           1798562176,
           77
+        ],
+        [
+          1798562492,
+          73
         ]
       ],
       "hourlyPeak": [
@@ -5519,5 +5519,5 @@
     }
   },
   "peak48h": 81,
-  "peak48hAt": "2026-12-27T16:41:19.000Z"
+  "peak48hAt": "2026-12-27T17:01:42.000Z"
 }
