@@ -3,16 +3,16 @@
   "appid": "2646460",
   "steamAppid": 2646460,
   "name": "Soulmask",
-  "players": 1587,
+  "players": 1571,
   "allTimePeak": 46833,
   "peak24h": 1728,
-  "peak24hAt": "2026-12-28T17:01:44.000Z",
-  "updatedAt": "2026-12-29T17:01:44.656Z",
+  "peak24hAt": "2026-12-28T17:11:14.000Z",
+  "updatedAt": "2026-12-29T17:06:23.727Z",
   "img_url": "2024/12/mixcollage-07-dec-2024-02-13-am-4424.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-29T17:01:44.656Z",
-    "updatedAtTs": 1798563704,
+    "updatedAt": "2026-12-29T17:06:23.727Z",
+    "updatedAtTs": 1798563983,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798563704,
-        1587
+        1798563983,
+        1571
       ],
       "peak24h": [
-        1798477304,
+        1798477874,
         1728
       ],
       "peak48h": [
-        1798391176,
+        1798391474,
         1970
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798391176,
-          1970
-        ],
         [
           1798391474,
           1970
@@ -2320,6 +2316,10 @@
         [
           1798563704,
           1587
+        ],
+        [
+          1798563983,
+          1571
         ]
       ],
       "hourlyPeak": [
@@ -5487,5 +5487,5 @@
     }
   },
   "peak48h": 1970,
-  "peak48hAt": "2026-12-27T17:06:16.000Z"
+  "peak48hAt": "2026-12-27T17:11:14.000Z"
 }
