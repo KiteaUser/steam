@@ -3,16 +3,16 @@
   "appid": "57900",
   "steamAppid": 57900,
   "name": "Duke Nukem Forever",
-  "players": 35,
+  "players": 31,
   "allTimePeak": 13321,
   "peak24h": 49,
   "peak24hAt": "2026-12-28T22:57:24.000Z",
-  "updatedAt": "2026-12-29T22:11:09.380Z",
+  "updatedAt": "2026-12-29T22:16:15.088Z",
   "img_url": "2024/12/mixcollage-13-dec-2024-08-20-pm-3198.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-29T22:11:09.380Z",
-    "updatedAtTs": 1798582269,
+    "updatedAt": "2026-12-29T22:16:15.088Z",
+    "updatedAtTs": 1798582575,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798582269,
-        35
+        1798582575,
+        31
       ],
       "peak24h": [
         1798498644,
         49
       ],
       "peak48h": [
-        1798409501,
-        51
+        1798493771,
+        50
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798409501,
-          51
-        ],
         [
           1798409778,
           48
@@ -2324,6 +2320,10 @@
         [
           1798582269,
           35
+        ],
+        [
+          1798582575,
+          31
         ]
       ],
       "hourlyPeak": [
@@ -6062,6 +6062,6 @@
       ]
     }
   },
-  "peak48h": 51,
-  "peak48hAt": "2026-12-27T22:11:41.000Z"
+  "peak48h": 50,
+  "peak48hAt": "2026-12-28T21:36:11.000Z"
 }

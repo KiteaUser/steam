@@ -3,16 +3,16 @@
   "appid": "2670630",
   "steamAppid": 2670630,
   "name": "Supermarket Simulator",
-  "players": 3235,
+  "players": 3172,
   "allTimePeak": 51363,
   "peak24h": 3529,
   "peak24hAt": "2026-12-29T19:16:41.000Z",
-  "updatedAt": "2026-12-29T22:11:09.380Z",
+  "updatedAt": "2026-12-29T22:16:15.088Z",
   "img_url": "2024/12/mixcollage-12-dec-2024-05-37-pm-5728.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-29T22:11:09.380Z",
-    "updatedAtTs": 1798582269,
+    "updatedAt": "2026-12-29T22:16:15.088Z",
+    "updatedAtTs": 1798582575,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798582269,
-        3235
+        1798582575,
+        3172
       ],
       "peak24h": [
         1798571801,
         3529
       ],
       "peak48h": [
-        1798409501,
+        1798410069,
         3618
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798409501,
-          3618
-        ],
         [
           1798409778,
           3600
@@ -2324,6 +2320,10 @@
         [
           1798582269,
           3235
+        ],
+        [
+          1798582575,
+          3172
         ]
       ],
       "hourlyPeak": [
@@ -5507,5 +5507,5 @@
     }
   },
   "peak48h": 3618,
-  "peak48hAt": "2026-12-27T22:11:41.000Z"
+  "peak48hAt": "2026-12-27T22:21:09.000Z"
 }
