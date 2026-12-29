@@ -3,16 +3,16 @@
   "appid": "1044720",
   "steamAppid": 1044720,
   "name": "Farthest Frontier",
-  "players": 2506,
+  "players": 2535,
   "allTimePeak": 24910,
   "peak24h": 2624,
   "peak24hAt": "2026-12-29T15:41:13.000Z",
-  "updatedAt": "2026-12-29T17:06:23.727Z",
+  "updatedAt": "2026-12-29T17:11:19.842Z",
   "img_url": "2025/02/farthest-frontier-cover-1.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-29T17:06:23.727Z",
-    "updatedAtTs": 1798563983,
+    "updatedAt": "2026-12-29T17:11:19.842Z",
+    "updatedAtTs": 1798564279,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798563983,
-        2506
+        1798564279,
+        2535
       ],
       "peak24h": [
         1798558873,
         2624
       ],
       "peak48h": [
-        1798391474,
-        2853
+        1798392373,
+        2801
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798391474,
-          2853
-        ],
         [
           1798391774,
           2789
@@ -2320,6 +2316,10 @@
         [
           1798563983,
           2506
+        ],
+        [
+          1798564279,
+          2535
         ]
       ],
       "hourlyPeak": [
@@ -5009,7 +5009,7 @@
         ],
         [
           1798390800,
-          2847
+          2853
         ]
       ],
       "dailyPeak": [
@@ -5574,6 +5574,6 @@
       ]
     }
   },
-  "peak48h": 2853,
-  "peak48hAt": "2026-12-27T17:11:14.000Z"
+  "peak48h": 2801,
+  "peak48hAt": "2026-12-27T17:26:13.000Z"
 }
