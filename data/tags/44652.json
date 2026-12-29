@@ -3,16 +3,16 @@
   "appid": "972660",
   "steamAppid": 972660,
   "name": "Spiritfarer",
-  "players": 1627,
+  "players": 1629,
   "allTimePeak": 11726,
   "peak24h": 1755,
   "peak24hAt": "2026-12-28T14:11:38.000Z",
-  "updatedAt": "2026-12-29T14:06:16.249Z",
+  "updatedAt": "2026-12-29T14:11:21.577Z",
   "img_url": "2024/12/mixcollage-11-dec-2024-03-21-am-8419.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-29T14:06:16.249Z",
-    "updatedAtTs": 1798553176,
+    "updatedAt": "2026-12-29T14:11:21.577Z",
+    "updatedAtTs": 1798553481,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798553176,
-        1627
+        1798553481,
+        1629
       ],
       "peak24h": [
         1798467098,
         1755
       ],
       "peak48h": [
-        1798380672,
+        1798380978,
         1822
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798380672,
-          1822
-        ],
         [
           1798380978,
           1822
@@ -2320,6 +2316,10 @@
         [
           1798553176,
           1627
+        ],
+        [
+          1798553481,
+          1629
         ]
       ],
       "hourlyPeak": [
@@ -5009,7 +5009,7 @@
         ],
         [
           1798380000,
-          1819
+          1822
         ]
       ],
       "dailyPeak": [
@@ -5671,5 +5671,5 @@
     }
   },
   "peak48h": 1822,
-  "peak48hAt": "2026-12-27T14:11:12.000Z"
+  "peak48hAt": "2026-12-27T14:16:18.000Z"
 }

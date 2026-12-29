@@ -3,16 +3,16 @@
   "appid": "493520",
   "steamAppid": 493520,
   "name": "GTFO",
-  "players": 956,
+  "players": 959,
   "allTimePeak": 18813,
   "peak24h": 1047,
   "peak24hAt": "2026-12-28T14:21:21.000Z",
-  "updatedAt": "2026-12-29T14:06:16.249Z",
+  "updatedAt": "2026-12-29T14:11:21.577Z",
   "img_url": "2024/12/mixcollage-14-dec-2024-01-02-am-4846.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-29T14:06:16.249Z",
-    "updatedAtTs": 1798553176,
+    "updatedAt": "2026-12-29T14:11:21.577Z",
+    "updatedAtTs": 1798553481,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798553176,
-        956
+        1798553481,
+        959
       ],
       "peak24h": [
         1798467681,
         1047
       ],
       "peak48h": [
-        1798380672,
+        1798380978,
         1179
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798380672,
-          1179
-        ],
         [
           1798380978,
           1179
@@ -2320,6 +2316,10 @@
         [
           1798553176,
           956
+        ],
+        [
+          1798553481,
+          959
         ]
       ],
       "hourlyPeak": [
@@ -5719,5 +5719,5 @@
     }
   },
   "peak48h": 1179,
-  "peak48hAt": "2026-12-27T14:11:12.000Z"
+  "peak48hAt": "2026-12-27T14:16:18.000Z"
 }
