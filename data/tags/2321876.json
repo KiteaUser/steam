@@ -3,16 +3,16 @@
   "appid": "2138720",
   "steamAppid": 2138720,
   "name": "REMATCH",
-  "players": 4107,
+  "players": 4091,
   "allTimePeak": 92841,
   "peak24h": 4263,
   "peak24hAt": "2026-12-29T22:01:35.000Z",
-  "updatedAt": "2026-12-29T22:26:10.140Z",
+  "updatedAt": "2026-12-29T22:31:34.258Z",
   "img_url": "2025/04/rematch-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-29T22:26:10.140Z",
-    "updatedAtTs": 1798583170,
+    "updatedAt": "2026-12-29T22:31:34.258Z",
+    "updatedAtTs": 1798583494,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798583170,
-        4107
+        1798583494,
+        4091
       ],
       "peak24h": [
         1798581695,
         4263
       ],
       "peak48h": [
-        1798410375,
-        4437
+        1798411275,
+        4405
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798410375,
-          4437
-        ],
-        [
-          1798410687,
-          4437
-        ],
         [
           1798410970,
           4404
@@ -2324,6 +2316,10 @@
         [
           1798583170,
           4107
+        ],
+        [
+          1798583494,
+          4091
         ]
       ],
       "hourlyPeak": [
@@ -5013,7 +5009,7 @@
         ],
         [
           1798408800,
-          4431
+          4437
         ]
       ],
       "dailyPeak": [
@@ -5442,6 +5438,6 @@
       ]
     }
   },
-  "peak48h": 4437,
-  "peak48hAt": "2026-12-27T22:26:15.000Z"
+  "peak48h": 4405,
+  "peak48hAt": "2026-12-27T22:41:15.000Z"
 }
