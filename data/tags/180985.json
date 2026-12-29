@@ -3,16 +3,16 @@
   "appid": "975370",
   "steamAppid": 975370,
   "name": "Dwarf Fortress",
-  "players": 867,
+  "players": 861,
   "allTimePeak": 28340,
   "peak24h": 903,
   "peak24hAt": "2026-12-29T20:56:10.000Z",
-  "updatedAt": "2026-12-29T23:06:13.821Z",
+  "updatedAt": "2026-12-29T23:11:19.553Z",
   "img_url": "2024/12/mixcollage-12-dec-2024-12-19-am-7512.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-29T23:06:13.821Z",
-    "updatedAtTs": 1798585573,
+    "updatedAt": "2026-12-29T23:11:19.553Z",
+    "updatedAtTs": 1798585879,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798585573,
-        867
+        1798585879,
+        861
       ],
       "peak24h": [
         1798577770,
         903
       ],
       "peak48h": [
-        1798412774,
-        905
+        1798577770,
+        903
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798412774,
-          905
-        ],
-        [
-          1798413071,
-          905
-        ],
         [
           1798413379,
           884
@@ -2324,6 +2316,10 @@
         [
           1798585573,
           867
+        ],
+        [
+          1798585879,
+          861
         ]
       ],
       "hourlyPeak": [
@@ -5562,6 +5558,6 @@
       ]
     }
   },
-  "peak48h": 905,
-  "peak48hAt": "2026-12-27T23:06:14.000Z"
+  "peak48h": 903,
+  "peak48hAt": "2026-12-29T20:56:10.000Z"
 }
