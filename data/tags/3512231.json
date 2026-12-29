@@ -3,16 +3,16 @@
   "appid": "3282300",
   "steamAppid": 3282300,
   "name": "Mistfall Hunter",
-  "players": 221,
+  "players": 219,
   "allTimePeak": 44472,
   "peak24h": 241,
   "peak24hAt": "2026-12-28T14:51:24.000Z",
-  "updatedAt": "2026-12-29T14:42:09.155Z",
+  "updatedAt": "2026-12-29T14:46:39.664Z",
   "img_url": "2025/07/mistfall-hunter-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-29T14:42:09.155Z",
-    "updatedAtTs": 1798555329,
+    "updatedAt": "2026-12-29T14:46:39.664Z",
+    "updatedAtTs": 1798555599,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798555329,
-        221
+        1798555599,
+        219
       ],
       "peak24h": [
         1798469484,
         241
       ],
       "peak48h": [
-        1798382773,
+        1798383070,
         272
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798382773,
-          272
-        ],
         [
           1798383070,
           272
@@ -2320,6 +2316,10 @@
         [
           1798555329,
           221
+        ],
+        [
+          1798555599,
+          219
         ]
       ],
       "hourlyPeak": [
@@ -5009,7 +5009,7 @@
         ],
         [
           1798380000,
-          269
+          272
         ]
       ],
       "dailyPeak": [
@@ -5383,5 +5383,5 @@
     }
   },
   "peak48h": 272,
-  "peak48hAt": "2026-12-27T14:46:13.000Z"
+  "peak48hAt": "2026-12-27T14:51:10.000Z"
 }
