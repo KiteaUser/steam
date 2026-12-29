@@ -3,16 +3,16 @@
   "appid": "526870",
   "steamAppid": 526870,
   "name": "Satisfactory",
-  "players": 26270,
+  "players": 26150,
   "allTimePeak": 186158,
   "peak24h": 27275,
   "peak24hAt": "2026-12-29T21:06:38.000Z",
-  "updatedAt": "2026-12-29T22:06:07.610Z",
+  "updatedAt": "2026-12-29T22:11:09.380Z",
   "img_url": "2025/11/satisfactory-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-29T22:06:07.610Z",
-    "updatedAtTs": 1798581967,
+    "updatedAt": "2026-12-29T22:11:09.380Z",
+    "updatedAtTs": 1798582269,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798581967,
-        26270
+        1798582269,
+        26150
       ],
       "peak24h": [
         1798578398,
         27275
       ],
       "peak48h": [
-        1798409174,
-        27453
+        1798578398,
+        27275
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798409174,
-          27453
-        ],
         [
           1798409501,
           27046
@@ -2324,6 +2320,10 @@
         [
           1798581967,
           26270
+        ],
+        [
+          1798582269,
+          26150
         ]
       ],
       "hourlyPeak": [
@@ -5013,7 +5013,7 @@
         ],
         [
           1798408800,
-          27336
+          27453
         ]
       ],
       "dailyPeak": [
@@ -5682,6 +5682,6 @@
       ]
     }
   },
-  "peak48h": 27453,
-  "peak48hAt": "2026-12-27T22:06:14.000Z"
+  "peak48h": 27275,
+  "peak48hAt": "2026-12-29T21:06:38.000Z"
 }
