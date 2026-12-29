@@ -7,12 +7,12 @@
   "allTimePeak": 24308,
   "peak24h": 2458,
   "peak24hAt": "2026-12-29T14:16:11.000Z",
-  "updatedAt": "2026-12-29T15:56:24.007Z",
+  "updatedAt": "2026-12-29T16:01:37.030Z",
   "img_url": "2025/08/transport-fever-2-tag-page-cover-art_upscayl_2x_ultramix_balanced.png",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-29T15:56:24.007Z",
-    "updatedAtTs": 1798559784,
+    "updatedAt": "2026-12-29T16:01:37.030Z",
+    "updatedAtTs": 1798560097,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,7 +23,7 @@
     },
     "summary": {
       "current": [
-        1798559784,
+        1798560097,
         2337
       ],
       "peak24h": [
@@ -31,8 +31,8 @@
         2458
       ],
       "peak48h": [
-        1798387297,
-        2595
+        1798387567,
+        2559
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798387297,
-          2595
-        ],
         [
           1798387567,
           2559
@@ -2320,13 +2316,13 @@
         [
           1798559784,
           2337
+        ],
+        [
+          1798560097,
+          2337
         ]
       ],
       "hourlyPeak": [
-        [
-          1795968000,
-          2848
-        ],
         [
           1795971600,
           2640
@@ -5010,6 +5006,10 @@
         [
           1798383600,
           2743
+        ],
+        [
+          1798387200,
+          2595
         ]
       ],
       "dailyPeak": [
@@ -5702,6 +5702,6 @@
       ]
     }
   },
-  "peak48h": 2595,
-  "peak48hAt": "2026-12-27T16:01:37.000Z"
+  "peak48h": 2559,
+  "peak48hAt": "2026-12-27T16:06:07.000Z"
 }
