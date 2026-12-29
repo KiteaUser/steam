@@ -3,16 +3,16 @@
   "appid": "240760",
   "steamAppid": 240760,
   "name": "Wasteland 2",
-  "players": 8,
+  "players": 10,
   "allTimePeak": 18856,
   "peak24h": 13,
   "peak24hAt": "2026-12-28T21:56:02.000Z",
-  "updatedAt": "2026-12-29T20:56:10.028Z",
+  "updatedAt": "2026-12-29T21:01:38.735Z",
   "img_url": "2025/04/wasteland-2-tag-page-cover-art_upscayl_2x_ultramix_balanced.png",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-29T20:56:10.028Z",
-    "updatedAtTs": 1798577770,
+    "updatedAt": "2026-12-29T21:01:38.735Z",
+    "updatedAtTs": 1798578098,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798577770,
-        8
+        1798578098,
+        10
       ],
       "peak24h": [
         1798494962,
         13
       ],
       "peak48h": [
-        1798405298,
+        1798405590,
         13
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798405298,
-          13
-        ],
         [
           1798405590,
           13
@@ -2320,13 +2316,13 @@
         [
           1798577770,
           8
+        ],
+        [
+          1798578098,
+          10
         ]
       ],
       "hourlyPeak": [
-        [
-          1795986000,
-          11
-        ],
         [
           1795989600,
           8
@@ -5006,6 +5002,10 @@
         [
           1798401600,
           17
+        ],
+        [
+          1798405200,
+          13
         ]
       ],
       "dailyPeak": [
@@ -5987,5 +5987,5 @@
     }
   },
   "peak48h": 13,
-  "peak48hAt": "2026-12-27T21:01:38.000Z"
+  "peak48hAt": "2026-12-27T21:06:30.000Z"
 }
