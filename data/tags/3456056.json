@@ -3,16 +3,16 @@
   "appid": "503560",
   "steamAppid": 503560,
   "name": "911 Operator",
-  "players": 90,
+  "players": 95,
   "allTimePeak": 10019,
   "peak24h": 116,
   "peak24hAt": "2026-12-29T15:26:08.000Z",
-  "updatedAt": "2026-12-29T16:11:22.825Z",
+  "updatedAt": "2026-12-29T16:16:29.522Z",
   "img_url": "2025/08/911-operator-tag-page-cover-art_upscayl_2x_ultramix_balanced.png",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-29T16:11:22.825Z",
-    "updatedAtTs": 1798560682,
+    "updatedAt": "2026-12-29T16:16:29.522Z",
+    "updatedAtTs": 1798560989,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798560682,
-        90
+        1798560989,
+        95
       ],
       "peak24h": [
         1798557968,
         116
       ],
       "peak48h": [
-        1798388178,
+        1798388469,
         121
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798388178,
-          121
-        ],
         [
           1798388469,
           121
@@ -2320,6 +2316,10 @@
         [
           1798560682,
           90
+        ],
+        [
+          1798560989,
+          95
         ]
       ],
       "hourlyPeak": [
@@ -5009,7 +5009,7 @@
         ],
         [
           1798387200,
-          119
+          121
         ]
       ],
       "dailyPeak": [
@@ -5863,5 +5863,5 @@
     }
   },
   "peak48h": 121,
-  "peak48hAt": "2026-12-27T16:16:18.000Z"
+  "peak48hAt": "2026-12-27T16:21:09.000Z"
 }
