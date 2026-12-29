@@ -3,16 +3,16 @@
   "appid": "233860",
   "steamAppid": 233860,
   "name": "Kenshi",
-  "players": 6096,
+  "players": 6102,
   "allTimePeak": 11654,
   "peak24h": 6104,
   "peak24hAt": "2026-12-29T20:21:23.000Z",
-  "updatedAt": "2026-12-29T20:46:29.847Z",
+  "updatedAt": "2026-12-29T20:51:22.513Z",
   "img_url": "2024/11/mixcollage-20-nov-2024-12-30-am-2450.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-29T20:46:29.847Z",
-    "updatedAtTs": 1798577189,
+    "updatedAt": "2026-12-29T20:51:22.513Z",
+    "updatedAtTs": 1798577482,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798577189,
-        6096
+        1798577482,
+        6102
       ],
       "peak24h": [
         1798575683,
         6104
       ],
       "peak48h": [
-        1798404676,
+        1798404960,
         6458
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798404676,
-          6458
-        ],
         [
           1798404960,
           6458
@@ -2320,6 +2316,10 @@
         [
           1798577189,
           6096
+        ],
+        [
+          1798577482,
+          6102
         ]
       ],
       "hourlyPeak": [
@@ -6027,5 +6027,5 @@
     }
   },
   "peak48h": 6458,
-  "peak48hAt": "2026-12-27T20:51:16.000Z"
+  "peak48hAt": "2026-12-27T20:56:00.000Z"
 }
