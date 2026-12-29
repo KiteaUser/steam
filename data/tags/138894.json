@@ -3,16 +3,16 @@
   "appid": "860510",
   "steamAppid": 860510,
   "name": "Little Nightmares II",
-  "players": 347,
+  "players": 343,
   "allTimePeak": 10563,
   "peak24h": 453,
   "peak24hAt": "2026-12-29T13:36:09.000Z",
-  "updatedAt": "2026-12-29T15:51:40.918Z",
+  "updatedAt": "2026-12-29T15:56:24.007Z",
   "img_url": "2022/10/little-nightmares-2.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-29T15:51:40.918Z",
-    "updatedAtTs": 1798559500,
+    "updatedAt": "2026-12-29T15:56:24.007Z",
+    "updatedAtTs": 1798559784,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798559500,
-        347
+        1798559784,
+        343
       ],
       "peak24h": [
         1798551369,
         453
       ],
       "peak48h": [
-        1798386968,
-        463
+        1798551369,
+        453
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798386968,
-          463
-        ],
         [
           1798387297,
           446
@@ -2320,6 +2316,10 @@
         [
           1798559500,
           347
+        ],
+        [
+          1798559784,
+          343
         ]
       ],
       "hourlyPeak": [
@@ -5646,6 +5646,6 @@
       ]
     }
   },
-  "peak48h": 463,
-  "peak48hAt": "2026-12-27T15:56:08.000Z"
+  "peak48h": 453,
+  "peak48hAt": "2026-12-29T13:36:09.000Z"
 }

@@ -3,16 +3,16 @@
   "appid": "234630",
   "steamAppid": 234630,
   "name": "Project CARS",
-  "players": 43,
+  "players": 44,
   "allTimePeak": 10688,
   "peak24h": 63,
   "peak24hAt": "2026-12-28T16:46:34.000Z",
-  "updatedAt": "2026-12-29T15:51:40.918Z",
+  "updatedAt": "2026-12-29T15:56:24.007Z",
   "img_url": "2024/12/mixcollage-10-dec-2024-01-09-am-2014.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-29T15:51:40.918Z",
-    "updatedAtTs": 1798559500,
+    "updatedAt": "2026-12-29T15:56:24.007Z",
+    "updatedAtTs": 1798559784,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798559500,
-        43
+        1798559784,
+        44
       ],
       "peak24h": [
         1798476394,
         63
       ],
       "peak48h": [
-        1798386968,
+        1798387297,
         67
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798386968,
-          67
-        ],
         [
           1798387297,
           67
@@ -2320,6 +2316,10 @@
         [
           1798559500,
           43
+        ],
+        [
+          1798559784,
+          44
         ]
       ],
       "hourlyPeak": [
@@ -5009,7 +5009,7 @@
         ],
         [
           1798383600,
-          62
+          67
         ]
       ],
       "dailyPeak": [
@@ -6027,5 +6027,5 @@
     }
   },
   "peak48h": 67,
-  "peak48hAt": "2026-12-27T15:56:08.000Z"
+  "peak48hAt": "2026-12-27T16:01:37.000Z"
 }

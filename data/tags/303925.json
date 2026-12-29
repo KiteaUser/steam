@@ -3,16 +3,16 @@
   "appid": "239160",
   "steamAppid": 239160,
   "name": "Thief",
-  "players": 99,
+  "players": 103,
   "allTimePeak": 18352,
   "peak24h": 145,
   "peak24hAt": "2026-12-28T21:36:11.000Z",
-  "updatedAt": "2026-12-29T15:51:40.918Z",
+  "updatedAt": "2026-12-29T15:56:24.007Z",
   "img_url": "2024/12/mixcollage-07-dec-2024-08-14-pm-6135-1.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-29T15:51:40.918Z",
-    "updatedAtTs": 1798559500,
+    "updatedAt": "2026-12-29T15:56:24.007Z",
+    "updatedAtTs": 1798559784,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798559500,
-        99
+        1798559784,
+        103
       ],
       "peak24h": [
         1798493771,
         145
       ],
       "peak48h": [
-        1798386968,
+        1798387297,
         151
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798386968,
-          151
-        ],
         [
           1798387297,
           151
@@ -2320,6 +2316,10 @@
         [
           1798559500,
           99
+        ],
+        [
+          1798559784,
+          103
         ]
       ],
       "hourlyPeak": [
@@ -5983,5 +5983,5 @@
     }
   },
   "peak48h": 151,
-  "peak48hAt": "2026-12-27T15:56:08.000Z"
+  "peak48hAt": "2026-12-27T16:01:37.000Z"
 }

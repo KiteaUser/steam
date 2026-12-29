@@ -3,16 +3,16 @@
   "appid": "204450",
   "steamAppid": 204450,
   "name": "Call of Juarez Gunslinger",
-  "players": 768,
+  "players": 760,
   "allTimePeak": 11902,
   "peak24h": 891,
   "peak24hAt": "2026-12-28T17:46:22.000Z",
-  "updatedAt": "2026-12-29T15:51:40.918Z",
+  "updatedAt": "2026-12-29T15:56:24.007Z",
   "img_url": "2024/12/mixcollage-09-dec-2024-09-33-am-8093.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-29T15:51:40.918Z",
-    "updatedAtTs": 1798559500,
+    "updatedAt": "2026-12-29T15:56:24.007Z",
+    "updatedAtTs": 1798559784,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798559500,
-        768
+        1798559784,
+        760
       ],
       "peak24h": [
         1798479982,
         891
       ],
       "peak48h": [
-        1798386968,
+        1798387297,
         1009
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798386968,
-          1009
-        ],
         [
           1798387297,
           1009
@@ -2320,6 +2316,10 @@
         [
           1798559500,
           768
+        ],
+        [
+          1798559784,
+          760
         ]
       ],
       "hourlyPeak": [
@@ -6019,5 +6019,5 @@
     }
   },
   "peak48h": 1009,
-  "peak48hAt": "2026-12-27T15:56:08.000Z"
+  "peak48hAt": "2026-12-27T16:01:37.000Z"
 }
