@@ -3,16 +3,16 @@
   "appid": "548570",
   "steamAppid": 548570,
   "name": "RAGE 2",
-  "players": 75,
+  "players": 78,
   "allTimePeak": 13673,
   "peak24h": 85,
   "peak24hAt": "2026-12-28T20:01:40.000Z",
-  "updatedAt": "2026-12-29T19:36:29.218Z",
+  "updatedAt": "2026-12-29T19:41:40.606Z",
   "img_url": "2024/12/mixcollage-11-dec-2024-02-27-am-2988.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-29T19:36:29.218Z",
-    "updatedAtTs": 1798572989,
+    "updatedAt": "2026-12-29T19:41:40.606Z",
+    "updatedAtTs": 1798573300,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798572989,
-        75
+        1798573300,
+        78
       ],
       "peak24h": [
         1798488100,
         85
       ],
       "peak48h": [
-        1798400490,
+        1798400794,
         95
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798400490,
-          95
-        ],
         [
           1798400794,
           95
@@ -2320,6 +2316,10 @@
         [
           1798572989,
           75
+        ],
+        [
+          1798573300,
+          78
         ]
       ],
       "hourlyPeak": [
@@ -5731,5 +5731,5 @@
     }
   },
   "peak48h": 95,
-  "peak48hAt": "2026-12-27T19:41:30.000Z"
+  "peak48hAt": "2026-12-27T19:46:34.000Z"
 }
