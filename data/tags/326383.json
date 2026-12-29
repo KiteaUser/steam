@@ -3,16 +3,16 @@
   "appid": "758330b",
   "steamAppid": 758330,
   "name": "Shenmue 2",
-  "players": 42,
+  "players": 45,
   "allTimePeak": 1554,
-  "peak24h": 42,
-  "peak24hAt": "2026-12-28T23:11:20.000Z",
-  "updatedAt": "2026-12-29T23:11:19.553Z",
+  "peak24h": 45,
+  "peak24hAt": "2026-12-29T23:16:20.000Z",
+  "updatedAt": "2026-12-29T23:16:20.037Z",
   "img_url": "2024/12/shenmue-2-cover.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-29T23:11:19.553Z",
-    "updatedAtTs": 1798585879,
+    "updatedAt": "2026-12-29T23:16:20.037Z",
+    "updatedAtTs": 1798586180,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798585879,
-        42
+        1798586180,
+        45
       ],
       "peak24h": [
-        1798499480,
-        42
+        1798586180,
+        45
       ],
       "peak48h": [
-        1798413379,
+        1798413967,
         49
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798413379,
-          49
-        ],
         [
           1798413669,
           48
@@ -2320,6 +2316,10 @@
         [
           1798585879,
           42
+        ],
+        [
+          1798586180,
+          45
         ]
       ],
       "hourlyPeak": [
@@ -5009,7 +5009,7 @@
         ],
         [
           1798412400,
-          48
+          49
         ]
       ],
       "dailyPeak": [
@@ -5391,5 +5391,5 @@
     }
   },
   "peak48h": 49,
-  "peak48hAt": "2026-12-27T23:16:19.000Z"
+  "peak48hAt": "2026-12-27T23:26:07.000Z"
 }
