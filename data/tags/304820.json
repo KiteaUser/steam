@@ -3,16 +3,16 @@
   "appid": "774171",
   "steamAppid": 774171,
   "name": "Muse Dash",
-  "players": 1330,
+  "players": 1246,
   "allTimePeak": 11478,
   "peak24h": 1402,
   "peak24hAt": "2026-12-28T14:41:23.000Z",
-  "updatedAt": "2026-12-29T14:31:35.064Z",
+  "updatedAt": "2026-12-29T14:36:36.225Z",
   "img_url": "2024/11/mixcollage-22-nov-2024-11-50-am-9505.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-29T14:31:35.064Z",
-    "updatedAtTs": 1798554695,
+    "updatedAt": "2026-12-29T14:36:36.225Z",
+    "updatedAtTs": 1798554996,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798554695,
-        1330
+        1798554996,
+        1246
       ],
       "peak24h": [
         1798468883,
         1402
       ],
       "peak48h": [
-        1798382166,
+        1798382476,
         1408
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798382166,
-          1408
-        ],
         [
           1798382476,
           1408
@@ -2320,6 +2316,10 @@
         [
           1798554695,
           1330
+        ],
+        [
+          1798554996,
+          1246
         ]
       ],
       "hourlyPeak": [
@@ -5391,5 +5391,5 @@
     }
   },
   "peak48h": 1408,
-  "peak48hAt": "2026-12-27T14:36:06.000Z"
+  "peak48hAt": "2026-12-27T14:41:16.000Z"
 }
