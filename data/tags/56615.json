@@ -3,16 +3,16 @@
   "appid": "67370",
   "steamAppid": 67370,
   "name": "The Darkness II",
-  "players": 42,
+  "players": 41,
   "allTimePeak": 12593,
   "peak24h": 54,
   "peak24hAt": "2026-12-28T22:41:21.000Z",
-  "updatedAt": "2026-12-29T19:06:04.414Z",
+  "updatedAt": "2026-12-29T19:11:29.561Z",
   "img_url": "2024/12/mixcollage-10-dec-2024-12-13-am-7939.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-29T19:06:04.414Z",
-    "updatedAtTs": 1798571164,
+    "updatedAt": "2026-12-29T19:11:29.561Z",
+    "updatedAtTs": 1798571489,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798571164,
-        42
+        1798571489,
+        41
       ],
       "peak24h": [
         1798497681,
         54
       ],
       "peak48h": [
-        1798398370,
+        1798398975,
         67
       ],
       "allTimePeak": [
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798398370,
-          67
-        ],
-        [
-          1798398674,
-          67
-        ],
         [
           1798398975,
           67
@@ -2324,6 +2316,10 @@
         [
           1798571164,
           42
+        ],
+        [
+          1798571489,
+          41
         ]
       ],
       "hourlyPeak": [
@@ -5013,7 +5009,7 @@
         ],
         [
           1798398000,
-          66
+          67
         ]
       ],
       "dailyPeak": [
@@ -6063,5 +6059,5 @@
     }
   },
   "peak48h": 67,
-  "peak48hAt": "2026-12-27T19:06:10.000Z"
+  "peak48hAt": "2026-12-27T19:16:15.000Z"
 }
