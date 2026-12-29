@@ -3,16 +3,16 @@
   "appid": "1465460",
   "steamAppid": 1465460,
   "name": "Infection Free Zone",
-  "players": 980,
+  "players": 984,
   "allTimePeak": 19380,
   "peak24h": 1017,
   "peak24hAt": "2026-12-28T15:56:11.000Z",
-  "updatedAt": "2026-12-29T15:31:46.365Z",
+  "updatedAt": "2026-12-29T15:36:23.892Z",
   "img_url": "2024/12/mixcollage-03-dec-2024-08-48-pm-2658.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-29T15:31:46.365Z",
-    "updatedAtTs": 1798558306,
+    "updatedAt": "2026-12-29T15:36:23.892Z",
+    "updatedAtTs": 1798558583,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798558306,
-        980
+        1798558583,
+        984
       ],
       "peak24h": [
         1798473371,
         1017
       ],
       "peak48h": [
-        1798385783,
-        1197
+        1798386075,
+        1173
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798385783,
-          1197
-        ],
         [
           1798386075,
           1173
@@ -2320,6 +2316,10 @@
         [
           1798558306,
           980
+        ],
+        [
+          1798558583,
+          984
         ]
       ],
       "hourlyPeak": [
@@ -5494,6 +5494,6 @@
       ]
     }
   },
-  "peak48h": 1197,
-  "peak48hAt": "2026-12-27T15:36:23.000Z"
+  "peak48h": 1173,
+  "peak48hAt": "2026-12-27T15:41:15.000Z"
 }
