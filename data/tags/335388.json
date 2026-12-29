@@ -3,16 +3,16 @@
   "appid": "15700",
   "steamAppid": 15700,
   "name": "Oddworld: Abe's Oddysee",
-  "players": 6,
+  "players": 10,
   "allTimePeak": 45049,
   "peak24h": 27,
   "peak24hAt": "2026-12-28T20:01:40.000Z",
-  "updatedAt": "2026-12-29T10:31:34.083Z",
+  "updatedAt": "2026-12-29T10:36:10.382Z",
   "img_url": "2024/11/mixcollage-26-nov-2024-04-43-pm-3317.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-29T10:31:34.083Z",
-    "updatedAtTs": 1798540294,
+    "updatedAt": "2026-12-29T10:36:10.382Z",
+    "updatedAtTs": 1798540570,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798540294,
-        6
+        1798540570,
+        10
       ],
       "peak24h": [
         1798488100,
         27
       ],
       "peak48h": [
-        1798367769,
+        1798368071,
         52
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798367769,
-          52
-        ],
         [
           1798368071,
           52
@@ -2316,6 +2312,10 @@
         [
           1798540294,
           6
+        ],
+        [
+          1798540570,
+          10
         ]
       ],
       "hourlyPeak": [
@@ -6055,5 +6055,5 @@
     }
   },
   "peak48h": 52,
-  "peak48hAt": "2026-12-27T10:36:09.000Z"
+  "peak48hAt": "2026-12-27T10:41:11.000Z"
 }
