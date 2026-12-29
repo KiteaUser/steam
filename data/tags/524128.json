@@ -3,16 +3,16 @@
   "appid": "2080690",
   "steamAppid": 2080690,
   "name": "Sunkenland",
-  "players": 1073,
+  "players": 1074,
   "allTimePeak": 26154,
-  "peak24h": 1118,
-  "peak24hAt": "2026-12-28T19:16:25.000Z",
-  "updatedAt": "2026-12-29T19:11:29.561Z",
+  "peak24h": 1112,
+  "peak24hAt": "2026-12-28T19:21:15.000Z",
+  "updatedAt": "2026-12-29T19:16:41.841Z",
   "img_url": "2024/11/mixcollage-27-nov-2024-09-28-pm-3558-1.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-29T19:11:29.561Z",
-    "updatedAtTs": 1798571489,
+    "updatedAt": "2026-12-29T19:16:41.841Z",
+    "updatedAtTs": 1798571801,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798571489,
-        1073
+        1798571801,
+        1074
       ],
       "peak24h": [
-        1798485385,
-        1118
+        1798485675,
+        1112
       ],
       "peak48h": [
-        1798398975,
-        1237
+        1798399271,
+        1232
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798398975,
-          1237
-        ],
         [
           1798399271,
           1232
@@ -2320,6 +2316,10 @@
         [
           1798571489,
           1073
+        ],
+        [
+          1798571801,
+          1074
         ]
       ],
       "hourlyPeak": [
@@ -5526,6 +5526,6 @@
       ]
     }
   },
-  "peak48h": 1237,
-  "peak48hAt": "2026-12-27T19:16:15.000Z"
+  "peak48h": 1232,
+  "peak48hAt": "2026-12-27T19:21:11.000Z"
 }

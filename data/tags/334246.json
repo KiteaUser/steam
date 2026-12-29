@@ -3,16 +3,16 @@
   "appid": "201790",
   "steamAppid": 201790,
   "name": "Orcs Must Die 2",
-  "players": 64,
+  "players": 55,
   "allTimePeak": 16119,
   "peak24h": 73,
   "peak24hAt": "2026-12-28T20:21:23.000Z",
-  "updatedAt": "2026-12-29T19:11:29.561Z",
+  "updatedAt": "2026-12-29T19:16:41.841Z",
   "img_url": "2024/12/mixcollage-07-dec-2024-06-43-pm-3089.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-29T19:11:29.561Z",
-    "updatedAtTs": 1798571489,
+    "updatedAt": "2026-12-29T19:16:41.841Z",
+    "updatedAtTs": 1798571801,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798571489,
-        64
+        1798571801,
+        55
       ],
       "peak24h": [
         1798489283,
         73
       ],
       "peak48h": [
-        1798398975,
+        1798399271,
         75
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798398975,
-          75
-        ],
         [
           1798399271,
           75
@@ -2320,6 +2316,10 @@
         [
           1798571489,
           64
+        ],
+        [
+          1798571801,
+          55
         ]
       ],
       "hourlyPeak": [
@@ -6059,5 +6059,5 @@
     }
   },
   "peak48h": 75,
-  "peak48hAt": "2026-12-27T19:16:15.000Z"
+  "peak48hAt": "2026-12-27T19:21:11.000Z"
 }

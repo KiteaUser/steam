@@ -3,16 +3,16 @@
   "appid": "222880",
   "steamAppid": 222880,
   "name": "Insurgency",
-  "players": 260,
+  "players": 257,
   "allTimePeak": 121575,
   "peak24h": 282,
   "peak24hAt": "2026-12-29T18:16:35.000Z",
-  "updatedAt": "2026-12-29T19:11:29.561Z",
+  "updatedAt": "2026-12-29T19:16:41.841Z",
   "img_url": "2025/01/mixcollage-05-jan-2025-04-16-am-6534.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-29T19:11:29.561Z",
-    "updatedAtTs": 1798571489,
+    "updatedAt": "2026-12-29T19:16:41.841Z",
+    "updatedAtTs": 1798571801,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798571489,
-        260
+        1798571801,
+        257
       ],
       "peak24h": [
         1798568195,
         282
       ],
       "peak48h": [
-        1798398975,
+        1798399271,
         314
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798398975,
-          314
-        ],
         [
           1798399271,
           314
@@ -2320,6 +2316,10 @@
         [
           1798571489,
           260
+        ],
+        [
+          1798571801,
+          257
         ]
       ],
       "hourlyPeak": [
@@ -5009,7 +5009,7 @@
         ],
         [
           1798398000,
-          308
+          314
         ]
       ],
       "dailyPeak": [
@@ -6047,5 +6047,5 @@
     }
   },
   "peak48h": 314,
-  "peak48hAt": "2026-12-27T19:16:15.000Z"
+  "peak48hAt": "2026-12-27T19:21:11.000Z"
 }
