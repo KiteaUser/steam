@@ -7,12 +7,12 @@
   "allTimePeak": 85961,
   "peak24h": 1670,
   "peak24hAt": "2026-12-29T15:26:08.000Z",
-  "updatedAt": "2026-12-29T15:46:48.188Z",
+  "updatedAt": "2026-12-29T15:51:40.918Z",
   "img_url": "2024/10/metaphor-refantazio-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-29T15:46:48.188Z",
-    "updatedAtTs": 1798559208,
+    "updatedAt": "2026-12-29T15:51:40.918Z",
+    "updatedAtTs": 1798559500,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,7 +23,7 @@
     },
     "summary": {
       "current": [
-        1798559208,
+        1798559500,
         1626
       ],
       "peak24h": [
@@ -31,8 +31,8 @@
         1670
       ],
       "peak48h": [
-        1798386679,
-        1819
+        1798386968,
+        1802
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798386679,
-          1819
-        ],
         [
           1798386968,
           1802
@@ -2319,6 +2315,10 @@
         ],
         [
           1798559208,
+          1626
+        ],
+        [
+          1798559500,
           1626
         ]
       ],
@@ -5470,6 +5470,6 @@
       ]
     }
   },
-  "peak48h": 1819,
-  "peak48hAt": "2026-12-27T15:51:19.000Z"
+  "peak48h": 1802,
+  "peak48hAt": "2026-12-27T15:56:08.000Z"
 }

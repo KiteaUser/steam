@@ -3,16 +3,16 @@
   "appid": "518790",
   "steamAppid": 518790,
   "name": "theHunter: Call of the Wild",
-  "players": 8122,
+  "players": 8024,
   "allTimePeak": 25235,
   "peak24h": 8498,
   "peak24hAt": "2026-12-28T20:21:23.000Z",
-  "updatedAt": "2026-12-29T15:46:48.188Z",
+  "updatedAt": "2026-12-29T15:51:40.918Z",
   "img_url": "2024/12/mixcollage-07-dec-2024-01-01-am-1278.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-29T15:46:48.188Z",
-    "updatedAtTs": 1798559208,
+    "updatedAt": "2026-12-29T15:51:40.918Z",
+    "updatedAtTs": 1798559500,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798559208,
-        8122
+        1798559500,
+        8024
       ],
       "peak24h": [
         1798489283,
         8498
       ],
       "peak48h": [
-        1798386679,
+        1798386968,
         9285
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798386679,
-          9285
-        ],
         [
           1798386968,
           9285
@@ -2320,6 +2316,10 @@
         [
           1798559208,
           8122
+        ],
+        [
+          1798559500,
+          8024
         ]
       ],
       "hourlyPeak": [
@@ -5851,5 +5851,5 @@
     }
   },
   "peak48h": 9285,
-  "peak48hAt": "2026-12-27T15:51:19.000Z"
+  "peak48hAt": "2026-12-27T15:56:08.000Z"
 }
