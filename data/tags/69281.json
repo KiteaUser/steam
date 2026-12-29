@@ -3,16 +3,16 @@
   "appid": "920210",
   "steamAppid": 920210,
   "name": "LEGO Star Wars: The Skywalker Saga",
-  "players": 1203,
+  "players": 1178,
   "allTimePeak": 82517,
   "peak24h": 1254,
   "peak24hAt": "2026-12-29T19:46:17.000Z",
-  "updatedAt": "2026-12-29T21:26:05.193Z",
+  "updatedAt": "2026-12-29T21:31:27.664Z",
   "img_url": "2024/12/mixcollage-07-dec-2024-07-16-am-9929.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-29T21:26:05.193Z",
-    "updatedAtTs": 1798579565,
+    "updatedAt": "2026-12-29T21:31:27.664Z",
+    "updatedAtTs": 1798579887,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798579565,
-        1203
+        1798579887,
+        1178
       ],
       "peak24h": [
         1798573577,
         1254
       ],
       "peak48h": [
-        1798406766,
+        1798573577,
         1254
       ],
       "allTimePeak": [
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798406766,
-          1254
-        ],
-        [
-          1798407087,
-          1254
-        ],
         [
           1798407390,
           1228
@@ -2324,6 +2316,10 @@
         [
           1798579565,
           1203
+        ],
+        [
+          1798579887,
+          1178
         ]
       ],
       "hourlyPeak": [
@@ -5595,5 +5591,5 @@
     }
   },
   "peak48h": 1254,
-  "peak48hAt": "2026-12-27T21:26:06.000Z"
+  "peak48hAt": "2026-12-29T19:46:17.000Z"
 }
