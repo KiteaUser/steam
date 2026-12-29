@@ -3,16 +3,16 @@
   "appid": "342940",
   "steamAppid": 342940,
   "name": "Project: Gorgon",
-  "players": 290,
+  "players": 279,
   "allTimePeak": 4126,
   "peak24h": 342,
   "peak24hAt": "2026-12-28T20:16:23.000Z",
-  "updatedAt": "2026-12-29T19:46:17.445Z",
+  "updatedAt": "2026-12-29T19:51:23.641Z",
   "img_url": "2025/02/mixcollage-24-feb-2025-12-19-am-6125.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-29T19:46:17.445Z",
-    "updatedAtTs": 1798573577,
+    "updatedAt": "2026-12-29T19:51:23.641Z",
+    "updatedAtTs": 1798573883,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798573577,
-        290
+        1798573883,
+        279
       ],
       "peak24h": [
         1798488983,
         342
       ],
       "peak48h": [
-        1798400794,
-        410
+        1798402283,
+        404
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798400794,
-          410
-        ],
-        [
-          1798401080,
-          396
-        ],
         [
           1798401368,
           397
@@ -2324,6 +2316,10 @@
         [
           1798573577,
           290
+        ],
+        [
+          1798573883,
+          279
         ]
       ],
       "hourlyPeak": [
@@ -5790,6 +5786,6 @@
       ]
     }
   },
-  "peak48h": 410,
-  "peak48hAt": "2026-12-27T19:46:34.000Z"
+  "peak48h": 404,
+  "peak48hAt": "2026-12-27T20:11:23.000Z"
 }
