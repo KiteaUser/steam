@@ -6,13 +6,13 @@
   "players": 65,
   "allTimePeak": 12156,
   "peak24h": 73,
-  "peak24hAt": "2026-12-28T20:41:19.000Z",
-  "updatedAt": "2026-12-29T20:36:09.555Z",
+  "peak24hAt": "2026-12-28T20:46:39.000Z",
+  "updatedAt": "2026-12-29T20:41:22.770Z",
   "img_url": "2025/02/awesomenauts-tag-cover.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-29T20:36:09.555Z",
-    "updatedAtTs": 1798576569,
+    "updatedAt": "2026-12-29T20:41:22.770Z",
+    "updatedAtTs": 1798576882,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798576569,
+        1798576882,
         65
       ],
       "peak24h": [
-        1798490479,
+        1798490799,
         73
       ],
       "peak48h": [
-        1798404071,
-        93
+        1798404369,
+        91
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798404071,
-          93
-        ],
         [
           1798404369,
           91
@@ -2319,6 +2315,10 @@
         ],
         [
           1798576569,
+          65
+        ],
+        [
+          1798576882,
           65
         ]
       ],
@@ -6054,6 +6054,6 @@
       ]
     }
   },
-  "peak48h": 93,
-  "peak48hAt": "2026-12-27T20:41:11.000Z"
+  "peak48h": 91,
+  "peak48hAt": "2026-12-27T20:46:09.000Z"
 }
