@@ -3,16 +3,16 @@
   "appid": "1966900",
   "steamAppid": 1966900,
   "name": "20 Minutes Till Dawn",
-  "players": 80,
+  "players": 78,
   "allTimePeak": 12953,
   "peak24h": 87,
   "peak24hAt": "2026-12-28T23:46:18.000Z",
-  "updatedAt": "2026-12-29T14:46:39.664Z",
+  "updatedAt": "2026-12-29T14:51:17.213Z",
   "img_url": "2024/11/mixcollage-30-nov-2024-08-35-am-7739.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-29T14:46:39.664Z",
-    "updatedAtTs": 1798555599,
+    "updatedAt": "2026-12-29T14:51:17.213Z",
+    "updatedAtTs": 1798555877,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798555599,
-        80
+        1798555877,
+        78
       ],
       "peak24h": [
         1798501578,
         87
       ],
       "peak48h": [
-        1798383070,
+        1798383362,
         91
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798383070,
-          91
-        ],
         [
           1798383362,
           91
@@ -2320,6 +2316,10 @@
         [
           1798555599,
           80
+        ],
+        [
+          1798555877,
+          78
         ]
       ],
       "hourlyPeak": [
@@ -5583,5 +5583,5 @@
     }
   },
   "peak48h": 91,
-  "peak48hAt": "2026-12-27T14:51:10.000Z"
+  "peak48hAt": "2026-12-27T14:56:02.000Z"
 }
