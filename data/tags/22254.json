@@ -3,16 +3,16 @@
   "appid": "1149460",
   "steamAppid": 1149460,
   "name": "Icarus",
-  "players": 22020,
+  "players": 21756,
   "allTimePeak": 52501,
   "peak24h": 22678,
   "peak24hAt": "2026-12-29T20:31:51.000Z",
-  "updatedAt": "2026-12-29T21:41:24.315Z",
+  "updatedAt": "2026-12-29T21:46:36.491Z",
   "img_url": "2024/11/mixcollage-20-nov-2024-11-12-am-1999.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-29T21:41:24.315Z",
-    "updatedAtTs": 1798580484,
+    "updatedAt": "2026-12-29T21:46:36.491Z",
+    "updatedAtTs": 1798580796,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798580484,
-        22020
+        1798580796,
+        21756
       ],
       "peak24h": [
         1798576311,
         22678
       ],
       "peak48h": [
-        1798407966,
-        24101
+        1798408282,
+        23996
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798407966,
-          24101
-        ],
         [
           1798408282,
           23996
@@ -2320,6 +2316,10 @@
         [
           1798580484,
           22020
+        ],
+        [
+          1798580796,
+          21756
         ]
       ],
       "hourlyPeak": [
@@ -5606,6 +5606,6 @@
       ]
     }
   },
-  "peak48h": 24101,
-  "peak48hAt": "2026-12-27T21:46:06.000Z"
+  "peak48h": 23996,
+  "peak48hAt": "2026-12-27T21:51:22.000Z"
 }
