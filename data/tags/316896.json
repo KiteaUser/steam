@@ -3,16 +3,16 @@
   "appid": "760160",
   "steamAppid": 760160,
   "name": "Vampire: The Masquerade - Bloodhunt",
-  "players": 1,
+  "players": 2,
   "allTimePeak": 29475,
   "peak24h": 6,
   "peak24hAt": "2026-12-30T19:01:36.000Z",
-  "updatedAt": "2026-12-30T21:51:12.900Z",
+  "updatedAt": "2026-12-30T21:56:04.737Z",
   "img_url": "2024/11/mixcollage-22-nov-2024-02-18-am-3879.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-30T21:51:12.900Z",
-    "updatedAtTs": 1798667472,
+    "updatedAt": "2026-12-30T21:56:04.737Z",
+    "updatedAtTs": 1798667764,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798667472,
-        1
+        1798667764,
+        2
       ],
       "peak24h": [
         1798657296,
         6
       ],
       "peak48h": [
-        1798494694,
+        1798523474,
         7
       ],
       "allTimePeak": [
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798494694,
-          7
-        ],
-        [
-          1798494962,
-          4
-        ],
         [
           1798495289,
           4
@@ -2092,6 +2084,10 @@
         [
           1798667472,
           1
+        ],
+        [
+          1798667764,
+          2
         ]
       ],
       "hourlyPeak": [
@@ -5367,5 +5363,5 @@
     }
   },
   "peak48h": 7,
-  "peak48hAt": "2026-12-28T21:51:34.000Z"
+  "peak48hAt": "2026-12-29T05:51:14.000Z"
 }
