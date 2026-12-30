@@ -3,16 +3,16 @@
   "appid": "291480",
   "steamAppid": 291480,
   "name": "Warface: Clutch",
-  "players": 5,
+  "players": 7,
   "allTimePeak": 13867,
   "peak24h": 10,
   "peak24hAt": "2026-12-30T03:36:05.000Z",
-  "updatedAt": "2026-12-30T22:46:14.901Z",
+  "updatedAt": "2026-12-30T22:51:18.743Z",
   "img_url": "2024/12/mixcollage-09-dec-2024-11-29-pm-7989.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-30T22:46:14.901Z",
-    "updatedAtTs": 1798670774,
+    "updatedAt": "2026-12-30T22:51:18.743Z",
+    "updatedAtTs": 1798671078,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798670774,
-        5
+        1798671078,
+        7
       ],
       "peak24h": [
         1798601765,
         10
       ],
       "peak48h": [
-        1798498025,
-        11
+        1798601765,
+        10
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798498025,
-          11
-        ],
         [
           1798498410,
           8
@@ -2324,6 +2320,10 @@
         [
           1798670774,
           5
+        ],
+        [
+          1798671078,
+          7
         ]
       ],
       "hourlyPeak": [
@@ -5013,7 +5013,7 @@
         ],
         [
           1798495200,
-          10
+          11
         ]
       ],
       "dailyPeak": [
@@ -5970,6 +5970,6 @@
       ]
     }
   },
-  "peak48h": 11,
-  "peak48hAt": "2026-12-28T22:47:05.000Z"
+  "peak48h": 10,
+  "peak48hAt": "2026-12-30T03:36:05.000Z"
 }
