@@ -3,16 +3,16 @@
   "appid": "65800",
   "steamAppid": 65800,
   "name": "Dungeon Defenders",
-  "players": 300,
+  "players": 299,
   "allTimePeak": 21862,
   "peak24h": 385,
   "peak24hAt": "2026-12-29T20:46:29.000Z",
-  "updatedAt": "2026-12-30T17:51:38.851Z",
+  "updatedAt": "2026-12-30T17:56:16.824Z",
   "img_url": "2025/06/dungeon-defenders.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-30T17:51:38.851Z",
-    "updatedAtTs": 1798653098,
+    "updatedAt": "2026-12-30T17:56:16.824Z",
+    "updatedAtTs": 1798653376,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798653098,
-        300
+        1798653376,
+        299
       ],
       "peak24h": [
         1798577189,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798480571,
-          322
-        ],
         [
           1798480922,
           326
@@ -2320,6 +2316,10 @@
         [
           1798653098,
           300
+        ],
+        [
+          1798653376,
+          299
         ]
       ],
       "hourlyPeak": [
