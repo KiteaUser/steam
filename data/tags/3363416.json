@@ -3,16 +3,16 @@
   "appid": "2407270",
   "steamAppid": 2407270,
   "name": "AI Limit",
-  "players": 494,
+  "players": 477,
   "allTimePeak": 14480,
   "peak24h": 526,
   "peak24hAt": "2026-12-30T13:36:17.000Z",
-  "updatedAt": "2026-12-30T14:46:15.513Z",
+  "updatedAt": "2026-12-30T14:51:23.002Z",
   "img_url": "2025/01/mixcollage-06-jan-2025-11-44-am-7056.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-30T14:46:15.513Z",
-    "updatedAtTs": 1798641975,
+    "updatedAt": "2026-12-30T14:51:23.002Z",
+    "updatedAtTs": 1798642283,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798641975,
-        494
+        1798642283,
+        477
       ],
       "peak24h": [
         1798637777,
         526
       ],
       "peak48h": [
-        1798469178,
+        1798469484,
         541
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798469178,
-          541
-        ],
         [
           1798469484,
           541
@@ -2328,6 +2324,10 @@
         [
           1798641975,
           494
+        ],
+        [
+          1798642283,
+          477
         ]
       ],
       "hourlyPeak": [
@@ -5463,5 +5463,5 @@
     }
   },
   "peak48h": 541,
-  "peak48hAt": "2026-12-28T14:46:18.000Z"
+  "peak48hAt": "2026-12-28T14:51:24.000Z"
 }
