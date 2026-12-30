@@ -3,16 +3,16 @@
   "appid": "648800",
   "steamAppid": 648800,
   "name": "Raft",
-  "players": 9488,
+  "players": 9476,
   "allTimePeak": 101096,
   "peak24h": 20016,
   "peak24hAt": "2026-12-29T14:21:12.000Z",
-  "updatedAt": "2026-12-30T09:51:28.915Z",
+  "updatedAt": "2026-12-30T09:56:12.392Z",
   "img_url": "2024/12/mixcollage-03-dec-2024-09-06-pm-1686.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-30T09:51:28.915Z",
-    "updatedAtTs": 1798624288,
+    "updatedAt": "2026-12-30T09:56:12.392Z",
+    "updatedAtTs": 1798624572,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798624288,
-        9488
+        1798624572,
+        9476
       ],
       "peak24h": [
         1798554072,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798451771,
-          9738
-        ],
         [
           1798452098,
           9738
@@ -2324,6 +2320,10 @@
         [
           1798624288,
           9488
+        ],
+        [
+          1798624572,
+          9476
         ]
       ],
       "hourlyPeak": [
