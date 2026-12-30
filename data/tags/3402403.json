@@ -3,16 +3,16 @@
   "appid": "2543180",
   "steamAppid": 2543180,
   "name": "POPUCOM",
-  "players": 139,
+  "players": 128,
   "allTimePeak": 20919,
   "peak24h": 143,
   "peak24hAt": "2026-12-30T14:21:28.000Z",
-  "updatedAt": "2026-12-30T14:26:30.420Z",
+  "updatedAt": "2026-12-30T14:31:32.972Z",
   "img_url": "2025/02/mixcollage-02-feb-2025-07-22-am-7308.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-30T14:26:30.420Z",
-    "updatedAtTs": 1798640790,
+    "updatedAt": "2026-12-30T14:31:32.972Z",
+    "updatedAtTs": 1798641092,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798640790,
-        139
+        1798641092,
+        128
       ],
       "peak24h": [
         1798640488,
         143
       ],
       "peak48h": [
-        1798468286,
+        1798468575,
         148
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798468286,
-          148
-        ],
         [
           1798468575,
           148
@@ -2324,6 +2320,10 @@
         [
           1798640790,
           139
+        ],
+        [
+          1798641092,
+          128
         ]
       ],
       "hourlyPeak": [
@@ -5447,5 +5447,5 @@
     }
   },
   "peak48h": 148,
-  "peak48hAt": "2026-12-28T14:31:26.000Z"
+  "peak48hAt": "2026-12-28T14:36:15.000Z"
 }
