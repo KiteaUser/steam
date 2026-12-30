@@ -7,12 +7,12 @@
   "allTimePeak": 32012,
   "peak24h": 5300,
   "peak24hAt": "2026-12-29T14:31:35.000Z",
-  "updatedAt": "2026-12-30T14:21:28.339Z",
+  "updatedAt": "2026-12-30T14:26:30.420Z",
   "img_url": "2022/09/GROUNDED.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-30T14:21:28.339Z",
-    "updatedAtTs": 1798640488,
+    "updatedAt": "2026-12-30T14:26:30.420Z",
+    "updatedAtTs": 1798640790,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,7 +23,7 @@
     },
     "summary": {
       "current": [
-        1798640488,
+        1798640790,
         5292
       ],
       "peak24h": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798467970,
-          5511
-        ],
         [
           1798468286,
           5511
@@ -2319,6 +2315,10 @@
         ],
         [
           1798640488,
+          5292
+        ],
+        [
+          1798640790,
           5292
         ]
       ],
@@ -5009,7 +5009,7 @@
         ],
         [
           1798466400,
-          5505
+          5511
         ]
       ],
       "dailyPeak": [

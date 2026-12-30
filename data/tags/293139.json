@@ -3,16 +3,16 @@
   "appid": "1216060",
   "steamAppid": 1216060,
   "name": "DNF DUEL",
-  "players": 2,
+  "players": 3,
   "allTimePeak": 12331,
   "peak24h": 5,
   "peak24hAt": "2026-12-29T21:51:35.000Z",
-  "updatedAt": "2026-12-30T14:21:28.339Z",
+  "updatedAt": "2026-12-30T14:26:30.420Z",
   "img_url": "2024/11/mixcollage-19-nov-2024-01-23-am-2863.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-30T14:21:28.339Z",
-    "updatedAtTs": 1798640488,
+    "updatedAt": "2026-12-30T14:26:30.420Z",
+    "updatedAtTs": 1798640790,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798640488,
-        2
+        1798640790,
+        3
       ],
       "peak24h": [
         1798581095,
         5
       ],
       "peak48h": [
-        1798467970,
+        1798499192,
         7
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798467970,
-          7
-        ],
         [
           1798468286,
           3
@@ -2152,6 +2148,10 @@
         [
           1798640488,
           2
+        ],
+        [
+          1798640790,
+          3
         ]
       ],
       "hourlyPeak": [
@@ -5419,5 +5419,5 @@
     }
   },
   "peak48h": 7,
-  "peak48hAt": "2026-12-28T14:26:10.000Z"
+  "peak48hAt": "2026-12-28T23:06:32.000Z"
 }
