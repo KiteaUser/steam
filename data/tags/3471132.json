@@ -3,16 +3,16 @@
   "appid": "3404260",
   "steamAppid": 3404260,
   "name": "Dead as Disco",
-  "players": 683,
+  "players": 697,
   "allTimePeak": 3496,
   "peak24h": 772,
   "peak24hAt": "2026-12-29T02:31:34.000Z",
-  "updatedAt": "2026-12-30T00:21:39.416Z",
+  "updatedAt": "2026-12-30T00:26:09.283Z",
   "img_url": "2025/04/dead-as-disco-tag-image-2.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-30T00:21:39.416Z",
-    "updatedAtTs": 1798590099,
+    "updatedAt": "2026-12-30T00:26:09.283Z",
+    "updatedAtTs": 1798590369,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798590099,
-        683
+        1798590369,
+        697
       ],
       "peak24h": [
         1798511494,
         772
       ],
       "peak48h": [
-        1798417566,
+        1798417882,
         815
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798417566,
-          815
-        ],
         [
           1798417882,
           815
@@ -2320,6 +2316,10 @@
         [
           1798590099,
           683
+        ],
+        [
+          1798590369,
+          697
         ]
       ],
       "hourlyPeak": [
@@ -5387,5 +5387,5 @@
     }
   },
   "peak48h": 815,
-  "peak48hAt": "2026-12-28T00:26:06.000Z"
+  "peak48hAt": "2026-12-28T00:31:22.000Z"
 }
