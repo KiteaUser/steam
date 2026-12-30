@@ -3,16 +3,16 @@
   "appid": "488790",
   "steamAppid": 488790,
   "name": "South Park The Fractured But Whole",
-  "players": 882,
+  "players": 888,
   "allTimePeak": 21609,
   "peak24h": 958,
   "peak24hAt": "2026-12-29T22:01:35.000Z",
-  "updatedAt": "2026-12-30T21:11:18.910Z",
+  "updatedAt": "2026-12-30T21:16:24.073Z",
   "img_url": "2024/12/mixcollage-10-dec-2024-10-02-am-7623.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-30T21:11:18.910Z",
-    "updatedAtTs": 1798665078,
+    "updatedAt": "2026-12-30T21:16:24.073Z",
+    "updatedAtTs": 1798665384,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798665078,
-        882
+        1798665384,
+        888
       ],
       "peak24h": [
         1798581695,
         958
       ],
       "peak48h": [
-        1798492288,
-        995
+        1798492885,
+        976
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798492288,
-          995
-        ],
-        [
-          1798492583,
-          982
-        ],
         [
           1798492885,
           976
@@ -2328,6 +2320,10 @@
         [
           1798665078,
           882
+        ],
+        [
+          1798665384,
+          888
         ]
       ],
       "hourlyPeak": [
@@ -5818,6 +5814,6 @@
       ]
     }
   },
-  "peak48h": 995,
-  "peak48hAt": "2026-12-28T21:11:28.000Z"
+  "peak48h": 976,
+  "peak48hAt": "2026-12-28T21:21:25.000Z"
 }
