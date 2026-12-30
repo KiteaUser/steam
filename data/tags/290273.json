@@ -3,16 +3,16 @@
   "appid": "391540",
   "steamAppid": 391540,
   "name": "Undertale",
-  "players": 2059,
+  "players": 2121,
   "allTimePeak": 11071,
-  "peak24h": 2104,
-  "peak24hAt": "2026-12-30T18:46:13.000Z",
-  "updatedAt": "2026-12-30T19:51:21.365Z",
+  "peak24h": 2121,
+  "peak24hAt": "2026-12-30T19:56:19.000Z",
+  "updatedAt": "2026-12-30T19:56:19.565Z",
   "img_url": "2024/12/mixcollage-05-dec-2024-07-39-pm-3965.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-30T19:51:21.365Z",
-    "updatedAtTs": 1798660281,
+    "updatedAt": "2026-12-30T19:56:19.565Z",
+    "updatedAtTs": 1798660579,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798660281,
-        2059
+        1798660579,
+        2121
       ],
       "peak24h": [
-        1798656373,
-        2104
+        1798660579,
+        2121
       ],
       "peak48h": [
-        1798487763,
-        2177
+        1798488100,
+        2158
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798487763,
-          2177
-        ],
         [
           1798488100,
           2158
@@ -2324,6 +2320,10 @@
         [
           1798660281,
           2059
+        ],
+        [
+          1798660579,
+          2121
         ]
       ],
       "hourlyPeak": [
@@ -5914,6 +5914,6 @@
       ]
     }
   },
-  "peak48h": 2177,
-  "peak48hAt": "2026-12-28T19:56:03.000Z"
+  "peak48h": 2158,
+  "peak48hAt": "2026-12-28T20:01:40.000Z"
 }

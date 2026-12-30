@@ -3,16 +3,16 @@
   "appid": "227300",
   "steamAppid": 227300,
   "name": "Euro Truck Simulator 2",
-  "players": 50283,
+  "players": 50089,
   "allTimePeak": 101751,
   "peak24h": 50729,
   "peak24hAt": "2026-12-30T19:01:36.000Z",
-  "updatedAt": "2026-12-30T19:51:21.365Z",
+  "updatedAt": "2026-12-30T19:56:19.565Z",
   "img_url": "2024/12/mixcollage-14-dec-2024-08-54-am-7458.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-30T19:51:21.365Z",
-    "updatedAtTs": 1798660281,
+    "updatedAt": "2026-12-30T19:56:19.565Z",
+    "updatedAtTs": 1798660579,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798660281,
-        50283
+        1798660579,
+        50089
       ],
       "peak24h": [
         1798657296,
         50729
       ],
       "peak48h": [
-        1798487763,
-        51039
+        1798488100,
+        50977
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798487763,
-          51039
-        ],
         [
           1798488100,
           50977
@@ -2320,6 +2316,10 @@
         [
           1798660281,
           50283
+        ],
+        [
+          1798660579,
+          50089
         ]
       ],
       "hourlyPeak": [
@@ -6038,6 +6038,6 @@
       ]
     }
   },
-  "peak48h": 51039,
-  "peak48hAt": "2026-12-28T19:56:03.000Z"
+  "peak48h": 50977,
+  "peak48hAt": "2026-12-28T20:01:40.000Z"
 }
