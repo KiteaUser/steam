@@ -3,16 +3,16 @@
   "appid": "2352620",
   "steamAppid": 2352620,
   "name": "Fellowship",
-  "players": 256,
+  "players": 247,
   "allTimePeak": 43841,
   "peak24h": 316,
   "peak24hAt": "2026-12-30T21:51:12.000Z",
-  "updatedAt": "2026-12-30T23:21:20.832Z",
+  "updatedAt": "2026-12-30T23:26:07.007Z",
   "img_url": "2025/10/fellowship-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-30T23:21:20.832Z",
-    "updatedAtTs": 1798672880,
+    "updatedAt": "2026-12-30T23:26:07.007Z",
+    "updatedAtTs": 1798673167,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798672880,
-        256
+        1798673167,
+        247
       ],
       "peak24h": [
         1798667472,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798500083,
-          259
-        ],
         [
           1798500368,
           241
@@ -2328,6 +2324,10 @@
         [
           1798672880,
           256
+        ],
+        [
+          1798673167,
+          247
         ]
       ],
       "hourlyPeak": [
