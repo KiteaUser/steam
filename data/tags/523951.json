@@ -3,16 +3,16 @@
   "appid": "1592190",
   "steamAppid": 1592190,
   "name": "BONELAB",
-  "players": 612,
+  "players": 599,
   "allTimePeak": 11991,
   "peak24h": 627,
   "peak24hAt": "2026-12-30T21:21:18.000Z",
-  "updatedAt": "2026-12-30T22:21:37.342Z",
+  "updatedAt": "2026-12-30T22:26:09.843Z",
   "img_url": "2024/11/mixcollage-22-nov-2024-02-33-am-2401.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-30T22:21:37.342Z",
-    "updatedAtTs": 1798669297,
+    "updatedAt": "2026-12-30T22:26:09.843Z",
+    "updatedAtTs": 1798669569,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798669297,
-        612
+        1798669569,
+        599
       ],
       "peak24h": [
         1798665678,
         627
       ],
       "peak48h": [
-        1798496766,
+        1798497086,
         638
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798496766,
-          638
-        ],
         [
           1798497086,
           638
@@ -2320,6 +2316,10 @@
         [
           1798669297,
           612
+        ],
+        [
+          1798669569,
+          599
         ]
       ],
       "hourlyPeak": [
@@ -5571,5 +5571,5 @@
     }
   },
   "peak48h": 638,
-  "peak48hAt": "2026-12-28T22:26:06.000Z"
+  "peak48hAt": "2026-12-28T22:31:26.000Z"
 }
