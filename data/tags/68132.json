@@ -3,16 +3,16 @@
   "appid": "408900",
   "steamAppid": 408900,
   "name": "Unfortunate Spacemen",
-  "players": 6,
+  "players": 4,
   "allTimePeak": 11823,
   "peak24h": 16,
   "peak24hAt": "2026-12-30T19:21:20.000Z",
-  "updatedAt": "2026-12-30T21:21:18.580Z",
+  "updatedAt": "2026-12-30T21:26:11.248Z",
   "img_url": "2025/02/unfortunate-spacemen-tag-cover.png",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-30T21:21:18.580Z",
-    "updatedAtTs": 1798665678,
+    "updatedAt": "2026-12-30T21:26:11.248Z",
+    "updatedAtTs": 1798665971,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798665678,
-        6
+        1798665971,
+        4
       ],
       "peak24h": [
         1798658480,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798492885,
-          19
-        ],
-        [
-          1798493167,
-          18
-        ],
         [
           1798493492,
           19
@@ -2100,6 +2092,10 @@
         [
           1798665678,
           6
+        ],
+        [
+          1798665971,
+          4
         ]
       ],
       "hourlyPeak": [
@@ -4737,7 +4733,7 @@
         ],
         [
           1798491600,
-          17
+          19
         ]
       ],
       "dailyPeak": [
