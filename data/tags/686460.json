@@ -3,16 +3,16 @@
   "appid": "2567870",
   "steamAppid": 2567870,
   "name": "Chained Together",
-  "players": 9403,
+  "players": 9257,
   "allTimePeak": 94480,
   "peak24h": 10411,
-  "peak24hAt": "2026-12-29T14:42:09.000Z",
-  "updatedAt": "2026-12-30T14:41:13.914Z",
+  "peak24hAt": "2026-12-29T14:46:39.000Z",
+  "updatedAt": "2026-12-30T14:46:15.513Z",
   "img_url": "2024/12/mixcollage-03-dec-2024-11-53-am-7469.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-30T14:41:13.914Z",
-    "updatedAtTs": 1798641673,
+    "updatedAt": "2026-12-30T14:46:15.513Z",
+    "updatedAtTs": 1798641975,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798641673,
-        9403
+        1798641975,
+        9257
       ],
       "peak24h": [
-        1798555329,
+        1798555599,
         10411
       ],
       "peak48h": [
-        1798468883,
-        11256
+        1798469178,
+        10984
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798468883,
-          11256
-        ],
         [
           1798469178,
           10984
@@ -2328,6 +2324,10 @@
         [
           1798641673,
           9403
+        ],
+        [
+          1798641975,
+          9257
         ]
       ],
       "hourlyPeak": [
@@ -5498,6 +5498,6 @@
       ]
     }
   },
-  "peak48h": 11256,
-  "peak48hAt": "2026-12-28T14:41:23.000Z"
+  "peak48h": 10984,
+  "peak48hAt": "2026-12-28T14:46:18.000Z"
 }
