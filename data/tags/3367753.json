@@ -3,16 +3,16 @@
   "appid": "420970",
   "steamAppid": 420970,
   "name": "RoBoRumble",
-  "players": 3,
+  "players": 2,
   "allTimePeak": 13029,
   "peak24h": 3,
   "peak24hAt": "2026-12-29T23:56:08.000Z",
-  "updatedAt": "2026-12-30T00:41:20.600Z",
+  "updatedAt": "2026-12-30T00:46:35.279Z",
   "img_url": "",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-30T00:41:20.600Z",
-    "updatedAtTs": 1798591280,
+    "updatedAt": "2026-12-30T00:46:35.279Z",
+    "updatedAtTs": 1798591595,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798591280,
-        3
+        1798591595,
+        2
       ],
       "peak24h": [
         1798588568,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798418485,
-          1
-        ],
-        [
-          1798418775,
-          1
-        ],
         [
           1798419075,
           1
@@ -832,6 +824,10 @@
         [
           1798591280,
           3
+        ],
+        [
+          1798591595,
+          2
         ]
       ],
       "hourlyPeak": [
