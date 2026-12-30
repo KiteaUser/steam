@@ -3,16 +3,16 @@
   "appid": "4000",
   "steamAppid": 4000,
   "name": "Garry's Mod",
-  "players": 36205,
+  "players": 36175,
   "allTimePeak": 73863,
-  "peak24h": 36864,
-  "peak24hAt": "2026-12-29T20:16:35.000Z",
-  "updatedAt": "2026-12-30T20:16:15.121Z",
+  "peak24h": 36561,
+  "peak24hAt": "2026-12-29T20:26:18.000Z",
+  "updatedAt": "2026-12-30T20:21:35.121Z",
   "img_url": "2024/12/mixcollage-11-dec-2024-10-20-am-916.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-30T20:16:15.121Z",
-    "updatedAtTs": 1798661775,
+    "updatedAt": "2026-12-30T20:21:35.121Z",
+    "updatedAtTs": 1798662095,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,12 +23,12 @@
     },
     "summary": {
       "current": [
-        1798661775,
-        36205
+        1798662095,
+        36175
       ],
       "peak24h": [
-        1798575395,
-        36864
+        1798575978,
+        36561
       ],
       "peak48h": [
         1798570908,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798488983,
-          35819
-        ],
-        [
-          1798489283,
-          35784
-        ],
         [
           1798489565,
           35662
@@ -2328,6 +2320,10 @@
         [
           1798661775,
           36205
+        ],
+        [
+          1798662095,
+          36175
         ]
       ],
       "hourlyPeak": [
