@@ -3,16 +3,16 @@
   "appid": "2688950",
   "steamAppid": 2688950,
   "name": "Planet Coaster 2",
-  "players": 1327,
+  "players": 1348,
   "allTimePeak": 20048,
   "peak24h": 1725,
   "peak24hAt": "2026-12-30T21:01:41.000Z",
-  "updatedAt": "2026-12-31T20:56:12.452Z",
+  "updatedAt": "2026-12-31T21:01:41.278Z",
   "img_url": "2025/02/planet-coaster-2-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-31T20:56:12.452Z",
-    "updatedAtTs": 1798750572,
+    "updatedAt": "2026-12-31T21:01:41.278Z",
+    "updatedAtTs": 1798750901,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798750572,
-        1327
+        1798750901,
+        1348
       ],
       "peak24h": [
         1798664501,
         1725
       ],
       "peak48h": [
-        1798578098,
-        1759
+        1798578398,
+        1749
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798578098,
-          1759
-        ],
         [
           1798578398,
           1749
@@ -2344,13 +2340,13 @@
         [
           1798750572,
           1327
+        ],
+        [
+          1798750901,
+          1348
         ]
       ],
       "hourlyPeak": [
-        [
-          1796158800,
-          1234
-        ],
         [
           1796162400,
           1179
@@ -5034,6 +5030,10 @@
         [
           1798574400,
           1770
+        ],
+        [
+          1798578000,
+          1759
         ]
       ],
       "dailyPeak": [
@@ -5498,6 +5498,6 @@
       ]
     }
   },
-  "peak48h": 1759,
-  "peak48hAt": "2026-12-29T21:01:38.000Z"
+  "peak48h": 1749,
+  "peak48hAt": "2026-12-29T21:06:38.000Z"
 }
