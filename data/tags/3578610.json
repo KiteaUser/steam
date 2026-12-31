@@ -6,13 +6,13 @@
   "players": 2094,
   "allTimePeak": 42799,
   "peak24h": 2469,
-  "peak24hAt": "2026-12-30T22:26:09.000Z",
-  "updatedAt": "2026-12-31T22:26:07.490Z",
+  "peak24hAt": "2026-12-30T22:31:46.000Z",
+  "updatedAt": "2026-12-31T22:31:16.586Z",
   "img_url": "2025/12/control-resonant-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-31T22:26:07.490Z",
-    "updatedAtTs": 1798755967,
+    "updatedAt": "2026-12-31T22:31:16.586Z",
+    "updatedAtTs": 1798756276,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798755967,
+        1798756276,
         2094
       ],
       "peak24h": [
-        1798669569,
+        1798669906,
         2469
       ],
       "peak48h": [
-        1798583170,
-        2563
+        1798665971,
+        2546
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798583170,
-          2563
-        ],
         [
           1798583494,
           2519
@@ -2343,6 +2339,10 @@
         ],
         [
           1798755967,
+          2094
+        ],
+        [
+          1798756276,
           2094
         ]
       ],
@@ -5322,6 +5322,6 @@
       ]
     }
   },
-  "peak48h": 2563,
-  "peak48hAt": "2026-12-29T22:26:10.000Z"
+  "peak48h": 2546,
+  "peak48hAt": "2026-12-30T21:26:11.000Z"
 }
