@@ -3,16 +3,16 @@
   "appid": "91310",
   "steamAppid": 91310,
   "name": "Dead Island",
-  "players": 25,
+  "players": 24,
   "allTimePeak": 35906,
   "peak24h": 28,
   "peak24hAt": "2026-12-30T21:51:12.000Z",
-  "updatedAt": "2026-12-31T21:21:11.401Z",
+  "updatedAt": "2026-12-31T21:26:19.115Z",
   "img_url": "2024/12/mixcollage-06-dec-2024-02-54-pm-9392.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-31T21:21:11.401Z",
-    "updatedAtTs": 1798752071,
+    "updatedAt": "2026-12-31T21:26:19.115Z",
+    "updatedAtTs": 1798752379,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798752071,
-        25
+        1798752379,
+        24
       ],
       "peak24h": [
         1798667472,
         28
       ],
       "peak48h": [
-        1798579288,
+        1798579887,
         39
       ],
       "allTimePeak": [
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798579288,
-          39
-        ],
-        [
-          1798579565,
-          39
-        ],
         [
           1798579887,
           39
@@ -2336,6 +2328,10 @@
         [
           1798752071,
           25
+        ],
+        [
+          1798752379,
+          24
         ]
       ],
       "hourlyPeak": [
@@ -5025,7 +5021,7 @@
         ],
         [
           1798578000,
-          31
+          39
         ]
       ],
       "dailyPeak": [
@@ -6083,5 +6079,5 @@
     }
   },
   "peak48h": 39,
-  "peak48hAt": "2026-12-29T21:21:28.000Z"
+  "peak48hAt": "2026-12-29T21:31:27.000Z"
 }
