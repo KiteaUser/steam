@@ -3,16 +3,16 @@
   "appid": "1151340",
   "steamAppid": 1151340,
   "name": "Fallout 76",
-  "players": 8115,
+  "players": 8055,
   "allTimePeak": 73368,
   "peak24h": 9115,
   "peak24hAt": "2026-12-31T17:36:21.000Z",
-  "updatedAt": "2026-12-31T20:21:21.163Z",
+  "updatedAt": "2026-12-31T20:26:09.240Z",
   "img_url": "2024/12/mixcollage-07-dec-2024-07-26-pm-397-1.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-31T20:21:21.163Z",
-    "updatedAtTs": 1798748481,
+    "updatedAt": "2026-12-31T20:26:09.240Z",
+    "updatedAtTs": 1798748769,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798748481,
-        8115
+        1798748769,
+        8055
       ],
       "peak24h": [
         1798738581,
         9115
       ],
       "peak48h": [
-        1798575683,
+        1798575978,
         10256
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798575683,
-          10256
-        ],
         [
           1798575978,
           10256
@@ -2340,6 +2336,10 @@
         [
           1798748481,
           8115
+        ],
+        [
+          1798748769,
+          8055
         ]
       ],
       "hourlyPeak": [
@@ -5715,5 +5715,5 @@
     }
   },
   "peak48h": 10256,
-  "peak48hAt": "2026-12-29T20:21:23.000Z"
+  "peak48hAt": "2026-12-29T20:26:18.000Z"
 }
