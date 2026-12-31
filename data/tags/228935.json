@@ -3,16 +3,16 @@
   "appid": "1818750",
   "steamAppid": 1818750,
   "name": "MultiVersus",
-  "players": 25,
+  "players": 30,
   "allTimePeak": 153433,
-  "peak24h": 27,
-  "peak24hAt": "2026-12-31T20:16:07.000Z",
-  "updatedAt": "2026-12-31T21:56:09.369Z",
+  "peak24h": 30,
+  "peak24hAt": "2026-12-31T22:01:34.000Z",
+  "updatedAt": "2026-12-31T22:01:34.934Z",
   "img_url": "2024/12/mixcollage-07-dec-2024-08-01-am-3721.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-31T21:56:09.369Z",
-    "updatedAtTs": 1798754169,
+    "updatedAt": "2026-12-31T22:01:34.934Z",
+    "updatedAtTs": 1798754494,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798754169,
-        25
+        1798754494,
+        30
       ],
       "peak24h": [
-        1798748167,
-        27
+        1798754494,
+        30
       ],
       "peak48h": [
-        1798660579,
-        29
+        1798754494,
+        30
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798581377,
-          14
-        ],
         [
           1798581695,
           13
@@ -2344,13 +2340,13 @@
         [
           1798754169,
           25
+        ],
+        [
+          1798754494,
+          30
         ]
       ],
       "hourlyPeak": [
-        [
-          1796162400,
-          14
-        ],
         [
           1796166000,
           23
@@ -5610,6 +5606,6 @@
       ]
     }
   },
-  "peak48h": 29,
-  "peak48hAt": "2026-12-30T19:56:19.000Z"
+  "peak48h": 30,
+  "peak48hAt": "2026-12-31T22:01:34.000Z"
 }
