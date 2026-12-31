@@ -3,16 +3,16 @@
   "appid": "2074920",
   "steamAppid": 2074920,
   "name": "The First Descendant",
-  "players": 3771,
+  "players": 3622,
   "allTimePeak": 264860,
   "peak24h": 3771,
   "peak24hAt": "2026-12-31T14:11:16.000Z",
-  "updatedAt": "2026-12-31T14:11:16.305Z",
+  "updatedAt": "2026-12-31T14:16:39.823Z",
   "img_url": "2024/12/mixcollage-04-dec-2024-08-57-am-3503.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-31T14:11:16.305Z",
-    "updatedAtTs": 1798726276,
+    "updatedAt": "2026-12-31T14:16:39.823Z",
+    "updatedAtTs": 1798726599,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798726276,
-        3771
+        1798726599,
+        3622
       ],
       "peak24h": [
         1798726276,
         3771
       ],
       "peak48h": [
-        1798553481,
-        3772
+        1798726276,
+        3771
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798553481,
-          3772
-        ],
-        [
-          1798553771,
-          3458
-        ],
         [
           1798554072,
           3425
@@ -2336,6 +2328,10 @@
         [
           1798726276,
           3771
+        ],
+        [
+          1798726599,
+          3622
         ]
       ],
       "hourlyPeak": [
@@ -5025,7 +5021,7 @@
         ],
         [
           1798552800,
-          3650
+          3772
         ]
       ],
       "dailyPeak": [
@@ -5506,6 +5502,6 @@
       ]
     }
   },
-  "peak48h": 3772,
-  "peak48hAt": "2026-12-29T14:11:21.000Z"
+  "peak48h": 3771,
+  "peak48hAt": "2026-12-31T14:11:16.000Z"
 }
