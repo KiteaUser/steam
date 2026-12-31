@@ -3,16 +3,16 @@
   "appid": "761890",
   "steamAppid": 761890,
   "name": "Albion Online",
-  "players": 6066,
+  "players": 6051,
   "allTimePeak": 27227,
   "peak24h": 7111,
   "peak24hAt": "2026-12-30T19:21:20.000Z",
-  "updatedAt": "2026-12-31T18:31:29.767Z",
+  "updatedAt": "2026-12-31T18:36:17.485Z",
   "img_url": "2024/12/mixcollage-08-dec-2024-03-16-pm-3632.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-31T18:31:29.767Z",
-    "updatedAtTs": 1798741889,
+    "updatedAt": "2026-12-31T18:36:17.485Z",
+    "updatedAtTs": 1798742177,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798741889,
-        6066
+        1798742177,
+        6051
       ],
       "peak24h": [
         1798658480,
         7111
       ],
       "peak48h": [
-        1798569102,
-        7260
+        1798569404,
+        7250
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798569102,
-          7260
-        ],
         [
           1798569404,
           7250
@@ -2348,6 +2344,10 @@
         [
           1798741889,
           6066
+        ],
+        [
+          1798742177,
+          6051
         ]
       ],
       "hourlyPeak": [
@@ -5037,7 +5037,7 @@
         ],
         [
           1798567200,
-          7238
+          7260
         ]
       ],
       "dailyPeak": [
@@ -5818,6 +5818,6 @@
       ]
     }
   },
-  "peak48h": 7260,
-  "peak48hAt": "2026-12-29T18:31:42.000Z"
+  "peak48h": 7250,
+  "peak48hAt": "2026-12-29T18:36:44.000Z"
 }
