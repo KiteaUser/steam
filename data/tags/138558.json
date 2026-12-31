@@ -3,16 +3,16 @@
   "appid": "383870",
   "steamAppid": 383870,
   "name": "Firewatch",
-  "players": 85,
+  "players": 88,
   "allTimePeak": 17568,
   "peak24h": 103,
   "peak24hAt": "2026-12-30T22:06:15.000Z",
-  "updatedAt": "2026-12-31T22:01:34.934Z",
+  "updatedAt": "2026-12-31T22:06:04.258Z",
   "img_url": "2024/12/mixcollage-12-dec-2024-04-03-pm-1054.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-31T22:01:34.934Z",
-    "updatedAtTs": 1798754494,
+    "updatedAt": "2026-12-31T22:06:04.258Z",
+    "updatedAtTs": 1798754764,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798754494,
-        85
+        1798754764,
+        88
       ],
       "peak24h": [
         1798668375,
         103
       ],
       "peak48h": [
-        1798581695,
-        125
+        1798581967,
+        119
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798581695,
-          125
-        ],
         [
           1798581967,
           119
@@ -2348,6 +2344,10 @@
         [
           1798754494,
           85
+        ],
+        [
+          1798754764,
+          88
         ]
       ],
       "hourlyPeak": [
@@ -5034,6 +5034,10 @@
         [
           1798578000,
           120
+        ],
+        [
+          1798581600,
+          125
         ]
       ],
       "dailyPeak": [
@@ -5918,6 +5922,6 @@
       ]
     }
   },
-  "peak48h": 125,
-  "peak48hAt": "2026-12-29T22:01:35.000Z"
+  "peak48h": 119,
+  "peak48hAt": "2026-12-29T22:06:07.000Z"
 }
