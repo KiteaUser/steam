@@ -3,16 +3,16 @@
   "appid": "457140",
   "steamAppid": 457140,
   "name": "Oxygen Not Included",
-  "players": 12109,
+  "players": 12091,
   "allTimePeak": 27486,
-  "peak24h": 12533,
-  "peak24hAt": "2026-12-30T14:46:15.000Z",
-  "updatedAt": "2026-12-31T14:41:18.187Z",
+  "peak24h": 12432,
+  "peak24hAt": "2026-12-30T14:51:23.000Z",
+  "updatedAt": "2026-12-31T14:46:18.799Z",
   "img_url": "2024/12/mixcollage-12-dec-2024-12-22-am-69.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-31T14:41:18.187Z",
-    "updatedAtTs": 1798728078,
+    "updatedAt": "2026-12-31T14:46:18.799Z",
+    "updatedAtTs": 1798728378,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798728078,
-        12109
+        1798728378,
+        12091
       ],
       "peak24h": [
-        1798641975,
-        12533
+        1798642283,
+        12432
       ],
       "peak48h": [
-        1798555329,
-        12617
+        1798640169,
+        12579
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798555329,
-          12617
-        ],
         [
           1798555599,
           12517
@@ -2348,6 +2344,10 @@
         [
           1798728078,
           12109
+        ],
+        [
+          1798728378,
+          12091
         ]
       ],
       "hourlyPeak": [
@@ -5906,6 +5906,6 @@
       ]
     }
   },
-  "peak48h": 12617,
-  "peak48hAt": "2026-12-29T14:42:09.000Z"
+  "peak48h": 12579,
+  "peak48hAt": "2026-12-30T14:16:09.000Z"
 }
