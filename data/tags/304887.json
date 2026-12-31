@@ -3,16 +3,16 @@
   "appid": "612880",
   "steamAppid": 612880,
   "name": "Wolfenstein II: The New Colossus",
-  "players": 1092,
+  "players": 1103,
   "allTimePeak": 16141,
   "peak24h": 1319,
   "peak24hAt": "2026-12-30T19:36:21.000Z",
-  "updatedAt": "2026-12-31T19:31:21.753Z",
+  "updatedAt": "2026-12-31T19:36:08.922Z",
   "img_url": "2024/12/mixcollage-06-dec-2024-07-08-pm-8443.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-31T19:31:21.753Z",
-    "updatedAtTs": 1798745481,
+    "updatedAt": "2026-12-31T19:36:08.922Z",
+    "updatedAtTs": 1798745768,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798745481,
-        1092
+        1798745768,
+        1103
       ],
       "peak24h": [
         1798659381,
         1319
       ],
       "peak48h": [
-        1798572684,
-        1350
+        1798654873,
+        1345
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798572684,
-          1350
-        ],
         [
           1798572989,
           1303
@@ -2344,6 +2340,10 @@
         [
           1798745481,
           1092
+        ],
+        [
+          1798745768,
+          1103
         ]
       ],
       "hourlyPeak": [
@@ -5838,6 +5838,6 @@
       ]
     }
   },
-  "peak48h": 1350,
-  "peak48hAt": "2026-12-29T19:31:24.000Z"
+  "peak48h": 1345,
+  "peak48hAt": "2026-12-30T18:21:13.000Z"
 }
