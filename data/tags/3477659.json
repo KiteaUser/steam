@@ -3,16 +3,16 @@
   "appid": "2763740",
   "steamAppid": 2763740,
   "name": "Revolution Idle",
-  "players": 9083,
+  "players": 9065,
   "allTimePeak": 20515,
-  "peak24h": 9257,
-  "peak24hAt": "2026-12-30T15:11:17.000Z",
-  "updatedAt": "2026-12-31T15:11:08.445Z",
+  "peak24h": 9226,
+  "peak24hAt": "2026-12-30T15:21:20.000Z",
+  "updatedAt": "2026-12-31T15:16:12.371Z",
   "img_url": "2025/05/revolution-idle-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-31T15:11:08.445Z",
-    "updatedAtTs": 1798729868,
+    "updatedAt": "2026-12-31T15:16:12.371Z",
+    "updatedAtTs": 1798730172,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798729868,
-        9083
+        1798730172,
+        9065
       ],
       "peak24h": [
-        1798643477,
-        9257
+        1798644080,
+        9226
       ],
       "peak48h": [
-        1798557084,
-        9335
+        1798557968,
+        9331
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798557084,
-          9335
-        ],
         [
           1798557382,
           9313
@@ -2344,6 +2340,10 @@
         [
           1798729868,
           9083
+        ],
+        [
+          1798730172,
+          9065
         ]
       ],
       "hourlyPeak": [
@@ -5502,6 +5502,6 @@
       ]
     }
   },
-  "peak48h": 9335,
-  "peak48hAt": "2026-12-29T15:11:24.000Z"
+  "peak48h": 9331,
+  "peak48hAt": "2026-12-29T15:26:08.000Z"
 }
