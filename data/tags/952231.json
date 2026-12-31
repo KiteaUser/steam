@@ -3,16 +3,16 @@
   "appid": "346900",
   "steamAppid": 346900,
   "name": "AdVenture Capitalist",
-  "players": 1165,
+  "players": 1175,
   "allTimePeak": 22998,
-  "peak24h": 1423,
-  "peak24hAt": "2026-12-30T23:46:17.000Z",
-  "updatedAt": "2026-12-31T23:46:08.388Z",
+  "peak24h": 1412,
+  "peak24hAt": "2026-12-31T00:31:28.000Z",
+  "updatedAt": "2026-12-31T23:51:11.381Z",
   "img_url": "2024/10/adventure-capitalist-tag-image.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-31T23:46:08.388Z",
-    "updatedAtTs": 1798760768,
+    "updatedAt": "2026-12-31T23:51:11.381Z",
+    "updatedAtTs": 1798761071,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798760768,
-        1165
+        1798761071,
+        1175
       ],
       "peak24h": [
-        1798674377,
-        1423
+        1798677088,
+        1412
       ],
       "peak48h": [
-        1798588008,
+        1798588568,
         1693
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798588008,
-          1693
-        ],
         [
           1798588276,
           1663
@@ -2344,6 +2340,10 @@
         [
           1798760768,
           1165
+        ],
+        [
+          1798761071,
+          1175
         ]
       ],
       "hourlyPeak": [
@@ -5963,5 +5963,5 @@
     }
   },
   "peak48h": 1693,
-  "peak48hAt": "2026-12-29T23:46:48.000Z"
+  "peak48hAt": "2026-12-29T23:56:08.000Z"
 }
