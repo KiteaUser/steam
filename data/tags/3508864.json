@@ -7,12 +7,12 @@
   "allTimePeak": 15912,
   "peak24h": 186,
   "peak24hAt": "2026-12-30T20:21:35.000Z",
-  "updatedAt": "2026-12-31T05:01:24.682Z",
+  "updatedAt": "2026-12-31T05:06:22.340Z",
   "img_url": "2025/06/len-s-island-tag-image.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-31T05:01:24.682Z",
-    "updatedAtTs": 1798693284,
+    "updatedAt": "2026-12-31T05:06:22.340Z",
+    "updatedAtTs": 1798693582,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,7 +23,7 @@
     },
     "summary": {
       "current": [
-        1798693284,
+        1798693582,
         103
       ],
       "peak24h": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798520505,
-          83
-        ],
         [
           1798520786,
           90
@@ -2335,6 +2331,10 @@
         ],
         [
           1798693284,
+          103
+        ],
+        [
+          1798693582,
           103
         ]
       ],
@@ -5022,6 +5022,10 @@
         [
           1798516800,
           109
+        ],
+        [
+          1798520400,
+          83
         ]
       ],
       "dailyPeak": [

@@ -3,16 +3,16 @@
   "appid": "1599600",
   "steamAppid": 1599600,
   "name": "PlateUp",
-  "players": 1943,
+  "players": 1840,
   "allTimePeak": 12460,
   "peak24h": 2103,
   "peak24hAt": "2026-12-30T20:51:36.000Z",
-  "updatedAt": "2026-12-31T05:01:24.682Z",
+  "updatedAt": "2026-12-31T05:06:22.340Z",
   "img_url": "2024/11/mixcollage-30-nov-2024-08-36-am-6090.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-31T05:01:24.682Z",
-    "updatedAtTs": 1798693284,
+    "updatedAt": "2026-12-31T05:06:22.340Z",
+    "updatedAtTs": 1798693582,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798693284,
-        1943
+        1798693582,
+        1840
       ],
       "peak24h": [
         1798663896,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798520505,
-          1860
-        ],
         [
           1798520786,
           1846
@@ -2336,6 +2332,10 @@
         [
           1798693284,
           1943
+        ],
+        [
+          1798693582,
+          1840
         ]
       ],
       "hourlyPeak": [
@@ -5022,6 +5022,10 @@
         [
           1798516800,
           1993
+        ],
+        [
+          1798520400,
+          1860
         ]
       ],
       "dailyPeak": [
