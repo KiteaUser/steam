@@ -3,16 +3,16 @@
   "appid": "239220",
   "steamAppid": 239220,
   "name": "The Mighty Quest For Epic Loot",
-  "players": 2,
+  "players": 3,
   "allTimePeak": 16492,
   "peak24h": 6,
   "peak24hAt": "2026-12-31T01:46:22.000Z",
-  "updatedAt": "2026-12-31T02:36:22.707Z",
+  "updatedAt": "2026-12-31T02:41:23.879Z",
   "img_url": "2025/06/the-mighty-quest-for-epic-loot.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-31T02:36:22.707Z",
-    "updatedAtTs": 1798684582,
+    "updatedAt": "2026-12-31T02:41:23.879Z",
+    "updatedAtTs": 1798684883,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798684582,
-        2
+        1798684883,
+        3
       ],
       "peak24h": [
         1798681582,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798512075,
-          6
-        ],
         [
           1798512397,
           6
@@ -2320,6 +2316,10 @@
         [
           1798684582,
           2
+        ],
+        [
+          1798684883,
+          3
         ]
       ],
       "hourlyPeak": [
