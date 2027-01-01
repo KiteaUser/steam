@@ -7,12 +7,12 @@
   "allTimePeak": 211121,
   "peak24h": 2338,
   "peak24hAt": "2027-01-01T13:35:58.000Z",
-  "updatedAt": "2027-01-01T13:35:58.040Z",
+  "updatedAt": "2027-01-01T13:41:07.847Z",
   "img_url": "2026/04/windrose-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01T13:35:58.040Z",
-    "updatedAtTs": 1798810558,
+    "updatedAt": "2027-01-01T13:41:07.847Z",
+    "updatedAtTs": 1798810867,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,7 +23,7 @@
     },
     "summary": {
       "current": [
-        1798810558,
+        1798810867,
         2338
       ],
       "peak24h": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798637777,
-          1839
-        ],
         [
           1798638077,
           1839
@@ -2347,6 +2343,10 @@
         ],
         [
           1798810558,
+          2338
+        ],
+        [
+          1798810867,
           2338
         ]
       ],
@@ -5037,7 +5037,7 @@
         ],
         [
           1798635600,
-          1795
+          1839
         ]
       ],
       "dailyPeak": [
