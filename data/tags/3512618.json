@@ -3,16 +3,16 @@
   "appid": "1128000",
   "steamAppid": 1128000,
   "name": "Cube World",
-  "players": 10,
+  "players": 8,
   "allTimePeak": 35622,
   "peak24h": 17,
   "peak24hAt": "2026-12-31T14:36:17.000Z",
-  "updatedAt": "2027-01-01T01:11:02.139Z",
+  "updatedAt": "2027-01-01T01:16:05.449Z",
   "img_url": "2025/07/cube-world-video-game-cover-art-tag.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01T01:11:02.139Z",
-    "updatedAtTs": 1798765862,
+    "updatedAt": "2027-01-01T01:16:05.449Z",
+    "updatedAtTs": 1798766165,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798765862,
-        10
+        1798766165,
+        8
       ],
       "peak24h": [
         1798727777,
         17
       ],
       "peak48h": [
-        1798593072,
-        22
+        1798593379,
+        19
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798593072,
-          22
-        ],
         [
           1798593379,
           19
@@ -2344,6 +2340,10 @@
         [
           1798765862,
           10
+        ],
+        [
+          1798766165,
+          8
         ]
       ],
       "hourlyPeak": [
@@ -5630,6 +5630,6 @@
       ]
     }
   },
-  "peak48h": 22,
-  "peak48hAt": "2026-12-30T01:11:12.000Z"
+  "peak48h": 19,
+  "peak48hAt": "2026-12-30T01:16:19.000Z"
 }
