@@ -3,16 +3,16 @@
   "appid": "3167550",
   "steamAppid": 3167550,
   "name": "Tiny Pasture",
-  "players": 256,
+  "players": 255,
   "allTimePeak": 19732,
   "peak24h": 433,
   "peak24hAt": "2027-01-01T11:31:23.000Z",
-  "updatedAt": "2027-01-01T19:01:28.451Z",
+  "updatedAt": "2027-01-01T19:06:23.359Z",
   "img_url": "2025/02/tiny-pasture-cover-art-1.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01T19:01:28.451Z",
-    "updatedAtTs": 1798830088,
+    "updatedAt": "2027-01-01T19:06:23.359Z",
+    "updatedAtTs": 1798830383,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798830088,
-        256
+        1798830383,
+        255
       ],
       "peak24h": [
         1798803083,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798657296,
-          293
-        ],
         [
           1798657607,
           293
@@ -2348,6 +2344,10 @@
         [
           1798830088,
           256
+        ],
+        [
+          1798830383,
+          255
         ]
       ],
       "hourlyPeak": [
@@ -5034,6 +5034,10 @@
         [
           1798653600,
           306
+        ],
+        [
+          1798657200,
+          293
         ]
       ],
       "dailyPeak": [
