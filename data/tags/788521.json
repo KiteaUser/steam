@@ -3,16 +3,16 @@
   "appid": "3097560",
   "steamAppid": 3097560,
   "name": "Liar's Bar",
-  "players": 1102,
+  "players": 1045,
   "allTimePeak": 113798,
   "peak24h": 1976,
   "peak24hAt": "2026-12-31T15:06:04.000Z",
-  "updatedAt": "2027-01-01T09:26:08.446Z",
+  "updatedAt": "2027-01-01T09:31:30.855Z",
   "img_url": "2024/12/mixcollage-15-dec-2024-08-41-am-5588.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01T09:26:08.446Z",
-    "updatedAtTs": 1798795568,
+    "updatedAt": "2027-01-01T09:31:30.855Z",
+    "updatedAtTs": 1798795890,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798795568,
-        1102
+        1798795890,
+        1045
       ],
       "peak24h": [
         1798729564,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798623089,
-          733
-        ],
         [
           1798623378,
           725
@@ -2344,6 +2340,10 @@
         [
           1798795568,
           1102
+        ],
+        [
+          1798795890,
+          1045
         ]
       ],
       "hourlyPeak": [
