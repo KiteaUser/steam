@@ -3,16 +3,16 @@
   "appid": "1240440",
   "steamAppid": 1240440,
   "name": "Halo Infinite",
-  "players": 1616,
+  "players": 1584,
   "allTimePeak": 272586,
-  "peak24h": 2106,
-  "peak24hAt": "2026-12-31T05:11:15.000Z",
-  "updatedAt": "2027-01-01T05:11:12.119Z",
+  "peak24h": 1970,
+  "peak24hAt": "2026-12-31T05:16:12.000Z",
+  "updatedAt": "2027-01-01T05:16:10.278Z",
   "img_url": "2024/12/mixcollage-24-dec-2024-11-29-am-6627.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01T05:11:12.119Z",
-    "updatedAtTs": 1798780272,
+    "updatedAt": "2027-01-01T05:16:10.278Z",
+    "updatedAtTs": 1798780570,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,12 +23,12 @@
     },
     "summary": {
       "current": [
-        1798780272,
-        1616
+        1798780570,
+        1584
       ],
       "peak24h": [
-        1798693875,
-        2106
+        1798694172,
+        1970
       ],
       "peak48h": [
         1798687884,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798607484,
-          1908
-        ],
         [
           1798607784,
           1937
@@ -2336,6 +2332,10 @@
         [
           1798780272,
           1616
+        ],
+        [
+          1798780570,
+          1584
         ]
       ],
       "hourlyPeak": [
