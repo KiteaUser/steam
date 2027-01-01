@@ -3,16 +3,16 @@
   "appid": "2420510",
   "steamAppid": 2420510,
   "name": "HoloCure - Save the Fans",
-  "players": 350,
+  "players": 368,
   "allTimePeak": 46155,
   "peak24h": 368,
   "peak24hAt": "2027-01-01T14:16:21.000Z",
-  "updatedAt": "2027-01-01T14:21:15.439Z",
+  "updatedAt": "2027-01-01T14:26:03.250Z",
   "img_url": "2024/12/mixcollage-04-dec-2024-03-32-pm-7510.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01T14:21:15.439Z",
-    "updatedAtTs": 1798813275,
+    "updatedAt": "2027-01-01T14:26:03.250Z",
+    "updatedAtTs": 1798813563,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798813275,
-        350
+        1798813563,
+        368
       ],
       "peak24h": [
         1798812981,
         368
       ],
       "peak48h": [
-        1798640488,
+        1798640790,
         381
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798640488,
-          381
-        ],
         [
           1798640790,
           381
@@ -2348,6 +2344,10 @@
         [
           1798813275,
           350
+        ],
+        [
+          1798813563,
+          368
         ]
       ],
       "hourlyPeak": [
@@ -5451,5 +5451,5 @@
     }
   },
   "peak48h": 381,
-  "peak48hAt": "2026-12-30T14:21:28.000Z"
+  "peak48hAt": "2026-12-30T14:26:30.000Z"
 }

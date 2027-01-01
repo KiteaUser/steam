@@ -3,16 +3,16 @@
   "appid": "285800",
   "steamAppid": 285800,
   "name": "Braveland",
-  "players": 3,
+  "players": 5,
   "allTimePeak": 218169,
   "peak24h": 6,
   "peak24hAt": "2027-01-01T02:01:23.000Z",
-  "updatedAt": "2027-01-01T14:21:15.439Z",
+  "updatedAt": "2027-01-01T14:26:03.250Z",
   "img_url": "2024/12/mixcollage-29-dec-2024-11-10-am-2749.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01T14:21:15.439Z",
-    "updatedAtTs": 1798813275,
+    "updatedAt": "2027-01-01T14:26:03.250Z",
+    "updatedAtTs": 1798813563,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798813275,
-        3
+        1798813563,
+        5
       ],
       "peak24h": [
         1798768883,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798640488,
-          3
-        ],
         [
           1798640790,
           3
@@ -2260,6 +2256,10 @@
         [
           1798813275,
           3
+        ],
+        [
+          1798813563,
+          5
         ]
       ],
       "hourlyPeak": [
