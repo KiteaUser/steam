@@ -3,16 +3,16 @@
   "appid": "927350",
   "steamAppid": 927350,
   "name": "Hood: Outlaws & Legends",
-  "players": 1,
+  "players": 2,
   "allTimePeak": 11536,
   "peak24h": 2,
   "peak24hAt": "2027-01-01T01:46:15.000Z",
-  "updatedAt": "2027-01-01T18:35:59.564Z",
+  "updatedAt": "2027-01-01T18:41:33.964Z",
   "img_url": "2022/10/HoodOutlawsLegendsTagPage.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01T18:35:59.564Z",
-    "updatedAtTs": 1798828559,
+    "updatedAt": "2027-01-01T18:41:33.964Z",
+    "updatedAtTs": 1798828893,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798828559,
-        1
+        1798828893,
+        2
       ],
       "peak24h": [
         1798767975,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798655783,
-          1
-        ],
-        [
-          1798656087,
-          1
-        ],
         [
           1798656373,
           1
@@ -1640,6 +1632,10 @@
         [
           1798828559,
           1
+        ],
+        [
+          1798828893,
+          2
         ]
       ],
       "hourlyPeak": [
