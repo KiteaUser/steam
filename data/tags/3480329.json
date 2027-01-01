@@ -3,16 +3,16 @@
   "appid": "3454650",
   "steamAppid": 3454650,
   "name": "BitCraft Online",
-  "players": 1099,
+  "players": 1090,
   "allTimePeak": 4418,
   "peak24h": 1099,
   "peak24hAt": "2027-01-01T21:16:16.000Z",
-  "updatedAt": "2027-01-01T21:16:16.864Z",
+  "updatedAt": "2027-01-01T21:21:08.763Z",
   "img_url": "2025/05/bitcraft-online-game-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01T21:16:16.864Z",
-    "updatedAtTs": 1798838176,
+    "updatedAt": "2027-01-01T21:21:08.763Z",
+    "updatedAtTs": 1798838468,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798838176,
-        1099
+        1798838468,
+        1090
       ],
       "peak24h": [
         1798838176,
         1099
       ],
       "peak48h": [
-        1798665384,
+        1798665971,
         1569
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798665384,
-          1569
-        ],
         [
           1798665678,
           1559
@@ -2348,6 +2344,10 @@
         [
           1798838176,
           1099
+        ],
+        [
+          1798838468,
+          1090
         ]
       ],
       "hourlyPeak": [
@@ -5037,7 +5037,7 @@
         ],
         [
           1798664400,
-          1552
+          1569
         ]
       ],
       "dailyPeak": [
@@ -5363,5 +5363,5 @@
     }
   },
   "peak48h": 1569,
-  "peak48hAt": "2026-12-30T21:16:24.000Z"
+  "peak48hAt": "2026-12-30T21:26:11.000Z"
 }
