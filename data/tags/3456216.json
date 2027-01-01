@@ -3,16 +3,16 @@
   "appid": "621830",
   "steamAppid": 621830,
   "name": "WRC 7",
-  "players": 2304,
+  "players": 2280,
   "allTimePeak": 11215,
   "peak24h": 2397,
   "peak24hAt": "2026-12-31T14:31:36.000Z",
-  "updatedAt": "2027-01-01T13:56:05.709Z",
+  "updatedAt": "2027-01-01T14:01:32.681Z",
   "img_url": "2025/08/wrc-7-tag-page-cover-art_upscayl_2x_ultramix_balanced.png",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01T13:56:05.709Z",
-    "updatedAtTs": 1798811765,
+    "updatedAt": "2027-01-01T14:01:32.681Z",
+    "updatedAtTs": 1798812092,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798811765,
-        2304
+        1798812092,
+        2280
       ],
       "peak24h": [
         1798727496,
         2397
       ],
       "peak48h": [
-        1798638971,
+        1798639569,
         2612
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798638971,
-          2612
-        ],
         [
           1798639311,
           2577
@@ -2348,13 +2344,13 @@
         [
           1798811765,
           2304
+        ],
+        [
+          1798812092,
+          2280
         ]
       ],
       "hourlyPeak": [
-        [
-          1796220000,
-          1108
-        ],
         [
           1796223600,
           962
@@ -5739,5 +5735,5 @@
     }
   },
   "peak48h": 2612,
-  "peak48hAt": "2026-12-30T13:56:11.000Z"
+  "peak48hAt": "2026-12-30T14:06:09.000Z"
 }
