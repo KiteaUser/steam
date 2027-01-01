@@ -3,16 +3,16 @@
   "appid": "646910",
   "steamAppid": 646910,
   "name": "The Crew 2",
-  "players": 505,
+  "players": 506,
   "allTimePeak": 55907,
   "peak24h": 523,
   "peak24hAt": "2027-01-01T17:11:32.000Z",
-  "updatedAt": "2027-01-01T17:41:15.594Z",
+  "updatedAt": "2027-01-01T17:46:35.947Z",
   "img_url": "2024/11/mixcollage-26-nov-2024-10-59-am-5763.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01T17:41:15.594Z",
-    "updatedAtTs": 1798825275,
+    "updatedAt": "2027-01-01T17:46:35.947Z",
+    "updatedAtTs": 1798825595,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798825275,
-        505
+        1798825595,
+        506
       ],
       "peak24h": [
         1798823492,
         523
       ],
       "peak48h": [
-        1798652478,
-        542
+        1798653376,
+        535
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798652478,
-          542
-        ],
         [
           1798652807,
           526
@@ -2348,6 +2344,10 @@
         [
           1798825275,
           505
+        ],
+        [
+          1798825595,
+          506
         ]
       ],
       "hourlyPeak": [
@@ -5698,6 +5698,6 @@
       ]
     }
   },
-  "peak48h": 542,
-  "peak48hAt": "2026-12-30T17:41:18.000Z"
+  "peak48h": 535,
+  "peak48hAt": "2026-12-30T17:56:16.000Z"
 }
