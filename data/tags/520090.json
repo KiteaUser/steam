@@ -3,16 +3,16 @@
   "appid": "1118200",
   "steamAppid": 1118200,
   "name": "People Playground",
-  "players": 4000,
+  "players": 3931,
   "allTimePeak": 17015,
   "peak24h": 4738,
   "peak24hAt": "2027-01-01T18:41:33.000Z",
-  "updatedAt": "2027-01-01T22:31:43.950Z",
+  "updatedAt": "2027-01-01T22:36:02.957Z",
   "img_url": "2024/11/mixcollage-26-nov-2024-11-16-pm-3144.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01T22:31:43.950Z",
-    "updatedAtTs": 1798842703,
+    "updatedAt": "2027-01-01T22:36:02.957Z",
+    "updatedAtTs": 1798842962,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798842703,
-        4000
+        1798842962,
+        3931
       ],
       "peak24h": [
         1798828893,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798669906,
-          3983
-        ],
         [
           1798670173,
           3998
@@ -2348,6 +2344,10 @@
         [
           1798842703,
           4000
+        ],
+        [
+          1798842962,
+          3931
         ]
       ],
       "hourlyPeak": [
