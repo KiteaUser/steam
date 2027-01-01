@@ -3,16 +3,16 @@
   "appid": "252950",
   "steamAppid": 252950,
   "name": "Rocket League",
-  "players": 29420,
+  "players": 29466,
   "allTimePeak": 147632,
   "peak24h": 30045,
   "peak24hAt": "2027-01-01T22:26:02.000Z",
-  "updatedAt": "2027-01-01T22:46:09.709Z",
+  "updatedAt": "2027-01-01T22:51:30.880Z",
   "img_url": "2024/12/mixcollage-06-dec-2024-03-09-pm-3912.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01T22:46:09.709Z",
-    "updatedAtTs": 1798843569,
+    "updatedAt": "2027-01-01T22:51:30.880Z",
+    "updatedAtTs": 1798843890,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798843569,
-        29420
+        1798843890,
+        29466
       ],
       "peak24h": [
         1798842362,
         30045
       ],
       "peak48h": [
-        1798670774,
-        30615
+        1798842362,
+        30045
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798670774,
-          30615
-        ],
-        [
-          1798671078,
-          30107
-        ],
         [
           1798671376,
           29814
@@ -2348,6 +2340,10 @@
         [
           1798843569,
           29420
+        ],
+        [
+          1798843890,
+          29466
         ]
       ],
       "hourlyPeak": [
@@ -5842,6 +5838,6 @@
       ]
     }
   },
-  "peak48h": 30615,
-  "peak48hAt": "2026-12-30T22:46:14.000Z"
+  "peak48h": 30045,
+  "peak48hAt": "2027-01-01T22:26:02.000Z"
 }
