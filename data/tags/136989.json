@@ -3,16 +3,16 @@
   "appid": "252490",
   "steamAppid": 252490,
   "name": "Rust",
-  "players": 65682,
+  "players": 65379,
   "allTimePeak": 262284,
   "peak24h": 95871,
   "peak24hAt": "2026-12-31T15:56:15.000Z",
-  "updatedAt": "2027-01-01T02:21:08.207Z",
+  "updatedAt": "2027-01-01T02:26:00.804Z",
   "img_url": "2024/12/mixcollage-05-dec-2024-06-31-am-4613.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01T02:21:08.207Z",
-    "updatedAtTs": 1798770068,
+    "updatedAt": "2027-01-01T02:26:00.804Z",
+    "updatedAtTs": 1798770360,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798770068,
-        65682
+        1798770360,
+        65379
       ],
       "peak24h": [
         1798732575,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798597280,
-          65943
-        ],
         [
           1798597577,
           65489
@@ -2344,6 +2340,10 @@
         [
           1798770068,
           65682
+        ],
+        [
+          1798770360,
+          65379
         ]
       ],
       "hourlyPeak": [
