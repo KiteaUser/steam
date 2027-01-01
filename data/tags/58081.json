@@ -3,16 +3,16 @@
   "appid": "606880",
   "steamAppid": 606880,
   "name": "GreedFall",
-  "players": 140,
+  "players": 136,
   "allTimePeak": 16345,
   "peak24h": 140,
   "peak24hAt": "2027-01-01T15:31:22.000Z",
-  "updatedAt": "2027-01-01T15:31:22.190Z",
+  "updatedAt": "2027-01-01T15:36:14.867Z",
   "img_url": "2024/12/mixcollage-04-dec-2024-07-23-am-6283.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01T15:31:22.190Z",
-    "updatedAtTs": 1798817482,
+    "updatedAt": "2027-01-01T15:36:14.867Z",
+    "updatedAtTs": 1798817774,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798817482,
-        140
+        1798817774,
+        136
       ],
       "peak24h": [
         1798817482,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798644692,
-          115
-        ],
         [
           1798644987,
           115
@@ -2348,6 +2344,10 @@
         [
           1798817482,
           140
+        ],
+        [
+          1798817774,
+          136
         ]
       ],
       "hourlyPeak": [

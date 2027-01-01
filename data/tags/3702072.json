@@ -3,16 +3,16 @@
   "appid": "3678970",
   "steamAppid": 3678970,
   "name": "TBH: Task Bar Hero",
-  "players": 62988,
+  "players": 62785,
   "allTimePeak": 546130,
   "peak24h": 64305,
   "peak24hAt": "2027-01-01T14:36:31.000Z",
-  "updatedAt": "2027-01-01T15:31:22.190Z",
+  "updatedAt": "2027-01-01T15:36:14.867Z",
   "img_url": "2026/06/tbh-task-bar-hero-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01T15:31:22.190Z",
-    "updatedAtTs": 1798817482,
+    "updatedAt": "2027-01-01T15:36:14.867Z",
+    "updatedAtTs": 1798817774,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798817482,
-        62988
+        1798817774,
+        62785
       ],
       "peak24h": [
         1798814191,
         64305
       ],
       "peak48h": [
-        1798644692,
+        1798645278,
         65220
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798644692,
-          65220
-        ],
         [
           1798644987,
           65037
@@ -2348,6 +2344,10 @@
         [
           1798817482,
           62988
+        ],
+        [
+          1798817774,
+          62785
         ]
       ],
       "hourlyPeak": [
@@ -5315,5 +5315,5 @@
     }
   },
   "peak48h": 65220,
-  "peak48hAt": "2026-12-30T15:31:32.000Z"
+  "peak48hAt": "2026-12-30T15:41:18.000Z"
 }
