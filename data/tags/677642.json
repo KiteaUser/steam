@@ -3,16 +3,16 @@
   "appid": "2543510",
   "steamAppid": 2543510,
   "name": "GUNTOUCHABLES",
-  "players": 34,
+  "players": 35,
   "allTimePeak": 16284,
   "peak24h": 41,
   "peak24hAt": "2027-01-01T17:01:52.000Z",
-  "updatedAt": "2027-01-01T18:46:07.370Z",
+  "updatedAt": "2027-01-01T18:51:08.487Z",
   "img_url": "2024/11/mixcollage-26-nov-2024-01-30-pm-837.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01T18:46:07.370Z",
-    "updatedAtTs": 1798829167,
+    "updatedAt": "2027-01-01T18:51:08.487Z",
+    "updatedAtTs": 1798829468,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798829167,
-        34
+        1798829468,
+        35
       ],
       "peak24h": [
         1798822912,
         41
       ],
       "peak48h": [
-        1798656373,
+        1798656676,
         105
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798656373,
-          105
-        ],
         [
           1798656676,
           105
@@ -2348,6 +2344,10 @@
         [
           1798829167,
           34
+        ],
+        [
+          1798829468,
+          35
         ]
       ],
       "hourlyPeak": [
@@ -5355,5 +5355,5 @@
     }
   },
   "peak48h": 105,
-  "peak48hAt": "2026-12-30T18:46:13.000Z"
+  "peak48hAt": "2026-12-30T18:51:16.000Z"
 }
