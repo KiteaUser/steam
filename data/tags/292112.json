@@ -3,16 +3,16 @@
   "appid": "24980",
   "steamAppid": 24980,
   "name": "Mass Effect 2 2010",
-  "players": 9,
+  "players": 12,
   "allTimePeak": 13320,
-  "peak24h": 11,
-  "peak24hAt": "2027-01-01T00:51:03.000Z",
-  "updatedAt": "2027-01-01T01:41:17.326Z",
+  "peak24h": 12,
+  "peak24hAt": "2027-01-01T01:46:15.000Z",
+  "updatedAt": "2027-01-01T01:46:15.202Z",
   "img_url": "2024/12/mixcollage-25-dec-2024-02-38-am-1084.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01T01:41:17.326Z",
-    "updatedAtTs": 1798767677,
+    "updatedAt": "2027-01-01T01:46:15.202Z",
+    "updatedAtTs": 1798767975,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798767677,
-        9
+        1798767975,
+        12
       ],
       "peak24h": [
-        1798764663,
-        11
+        1798767975,
+        12
       ],
       "peak48h": [
-        1798657296,
-        11
+        1798767975,
+        12
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798594894,
-          6
-        ],
-        [
-          1798595171,
-          5
-        ],
         [
           1798595480,
           5
@@ -2340,6 +2332,10 @@
         [
           1798767677,
           9
+        ],
+        [
+          1798767975,
+          12
         ]
       ],
       "hourlyPeak": [
@@ -5974,6 +5970,6 @@
       ]
     }
   },
-  "peak48h": 11,
-  "peak48hAt": "2026-12-30T19:01:36.000Z"
+  "peak48h": 12,
+  "peak48hAt": "2027-01-01T01:46:15.000Z"
 }
