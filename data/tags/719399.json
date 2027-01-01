@@ -3,16 +3,16 @@
   "appid": "1105670",
   "steamAppid": 1105670,
   "name": "The Last Spell",
-  "players": 256,
+  "players": 270,
   "allTimePeak": 6755,
-  "peak24h": 263,
-  "peak24hAt": "2027-01-01T13:46:13.000Z",
-  "updatedAt": "2027-01-01T14:11:09.174Z",
+  "peak24h": 270,
+  "peak24hAt": "2027-01-01T14:16:21.000Z",
+  "updatedAt": "2027-01-01T14:16:21.577Z",
   "img_url": "2024/11/mixcollage-19-nov-2024-02-11-pm-7738.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01T14:11:09.174Z",
-    "updatedAtTs": 1798812669,
+    "updatedAt": "2027-01-01T14:16:21.577Z",
+    "updatedAtTs": 1798812981,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798812669,
-        256
+        1798812981,
+        270
       ],
       "peak24h": [
-        1798811173,
-        263
+        1798812981,
+        270
       ],
       "peak48h": [
-        1798645873,
-        267
+        1798812981,
+        270
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798639878,
-          253
-        ],
-        [
-          1798640169,
-          253
-        ],
         [
           1798640488,
           257
@@ -2348,6 +2340,10 @@
         [
           1798812669,
           256
+        ],
+        [
+          1798812981,
+          270
         ]
       ],
       "hourlyPeak": [
@@ -5554,6 +5550,6 @@
       ]
     }
   },
-  "peak48h": 267,
-  "peak48hAt": "2026-12-30T15:51:13.000Z"
+  "peak48h": 270,
+  "peak48hAt": "2027-01-01T14:16:21.000Z"
 }
