@@ -3,16 +3,16 @@
   "appid": "815370",
   "steamAppid": 815370,
   "name": "Green Hell",
-  "players": 7648,
+  "players": 7624,
   "allTimePeak": 20259,
   "peak24h": 7648,
   "peak24hAt": "2027-01-01T14:26:03.000Z",
-  "updatedAt": "2027-01-01T14:26:03.250Z",
+  "updatedAt": "2027-01-01T14:31:23.646Z",
   "img_url": "2024/12/mixcollage-05-dec-2024-01-30-am-69.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01T14:26:03.250Z",
-    "updatedAtTs": 1798813563,
+    "updatedAt": "2027-01-01T14:31:23.646Z",
+    "updatedAtTs": 1798813883,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798813563,
-        7648
+        1798813883,
+        7624
       ],
       "peak24h": [
         1798813563,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798640790,
-          8132
-        ],
         [
           1798641092,
           8141
@@ -2348,6 +2344,10 @@
         [
           1798813563,
           7648
+        ],
+        [
+          1798813883,
+          7624
         ]
       ],
       "hourlyPeak": [

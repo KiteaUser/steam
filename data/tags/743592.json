@@ -3,16 +3,16 @@
   "appid": "1273400",
   "steamAppid": 1273400,
   "name": "Construction Simulator",
-  "players": 1115,
+  "players": 1110,
   "allTimePeak": 17365,
   "peak24h": 1115,
   "peak24hAt": "2027-01-01T14:26:03.000Z",
-  "updatedAt": "2027-01-01T14:26:03.250Z",
+  "updatedAt": "2027-01-01T14:31:23.646Z",
   "img_url": "2025/02/mixcollage-08-feb-2025-09-20-am-6411.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01T14:26:03.250Z",
-    "updatedAtTs": 1798813563,
+    "updatedAt": "2027-01-01T14:31:23.646Z",
+    "updatedAtTs": 1798813883,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798813563,
-        1115
+        1798813883,
+        1110
       ],
       "peak24h": [
         1798813563,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798640790,
-          955
-        ],
         [
           1798641092,
           955
@@ -2348,6 +2344,10 @@
         [
           1798813563,
           1115
+        ],
+        [
+          1798813883,
+          1110
         ]
       ],
       "hourlyPeak": [
