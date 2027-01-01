@@ -3,16 +3,16 @@
   "appid": "2185060",
   "steamAppid": 2185060,
   "name": "Two Point Museum",
-  "players": 2872,
+  "players": 2888,
   "allTimePeak": 19439,
   "peak24h": 3598,
   "peak24hAt": "2026-12-31T14:41:18.000Z",
-  "updatedAt": "2027-01-01T08:01:26.931Z",
+  "updatedAt": "2027-01-01T08:06:03.049Z",
   "img_url": "2024/11/mixcollage-22-nov-2024-11-19-am-4275.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01T08:01:26.931Z",
-    "updatedAtTs": 1798790486,
+    "updatedAt": "2027-01-01T08:06:03.049Z",
+    "updatedAtTs": 1798790763,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798790486,
-        2872
+        1798790763,
+        2888
       ],
       "peak24h": [
         1798728078,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798617698,
-          2304
-        ],
         [
           1798617979,
           2304
@@ -2344,6 +2340,10 @@
         [
           1798790486,
           2872
+        ],
+        [
+          1798790763,
+          2888
         ]
       ],
       "hourlyPeak": [
@@ -5029,6 +5029,10 @@
         ],
         [
           1798614000,
+          2304
+        ],
+        [
+          1798617600,
           2304
         ]
       ],
