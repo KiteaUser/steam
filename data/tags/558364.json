@@ -3,16 +3,16 @@
   "appid": "393380",
   "steamAppid": 393380,
   "name": "Squad",
-  "players": 13607,
+  "players": 13565,
   "allTimePeak": 38573,
   "peak24h": 13607,
   "peak24hAt": "2027-01-01T13:26:20.000Z",
-  "updatedAt": "2027-01-01T13:26:20.114Z",
+  "updatedAt": "2027-01-01T13:31:23.086Z",
   "img_url": "2024/11/mixcollage-27-nov-2024-12-11-pm-3960.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01T13:26:20.114Z",
-    "updatedAtTs": 1798809980,
+    "updatedAt": "2027-01-01T13:31:23.086Z",
+    "updatedAtTs": 1798810283,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798809980,
-        13607
+        1798810283,
+        13565
       ],
       "peak24h": [
         1798809980,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798637198,
-          11831
-        ],
         [
           1798637505,
           11823
@@ -2348,6 +2344,10 @@
         [
           1798809980,
           13607
+        ],
+        [
+          1798810283,
+          13565
         ]
       ],
       "hourlyPeak": [
