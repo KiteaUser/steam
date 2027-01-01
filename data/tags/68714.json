@@ -3,16 +3,16 @@
   "appid": "535930",
   "steamAppid": 535930,
   "name": "Two Point Hospital",
-  "players": 2600,
+  "players": 2576,
   "allTimePeak": 34014,
   "peak24h": 4829,
   "peak24hAt": "2027-01-01T15:01:38.000Z",
-  "updatedAt": "2027-01-01T21:01:23.991Z",
+  "updatedAt": "2027-01-01T21:05:58.902Z",
   "img_url": "2024/12/mixcollage-09-dec-2024-01-23-am-2444.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01T21:01:23.991Z",
-    "updatedAtTs": 1798837283,
+    "updatedAt": "2027-01-01T21:05:58.902Z",
+    "updatedAtTs": 1798837558,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798837283,
-        2600
+        1798837558,
+        2576
       ],
       "peak24h": [
         1798815698,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798664501,
-          2080
-        ],
         [
           1798664771,
           2080
@@ -2348,6 +2344,10 @@
         [
           1798837283,
           2600
+        ],
+        [
+          1798837558,
+          2576
         ]
       ],
       "hourlyPeak": [
@@ -5034,6 +5034,10 @@
         [
           1798660800,
           2173
+        ],
+        [
+          1798664400,
+          2080
         ]
       ],
       "dailyPeak": [

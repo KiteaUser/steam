@@ -3,16 +3,16 @@
   "appid": "208480",
   "steamAppid": 208480,
   "name": "Assassin's Creed III",
-  "players": 17,
+  "players": 16,
   "allTimePeak": 15007,
   "peak24h": 18,
   "peak24hAt": "2027-01-01T18:11:28.000Z",
-  "updatedAt": "2027-01-01T21:01:23.991Z",
+  "updatedAt": "2027-01-01T21:05:58.902Z",
   "img_url": "2024/12/mixcollage-06-dec-2024-08-54-pm-3345.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01T21:01:23.991Z",
-    "updatedAtTs": 1798837283,
+    "updatedAt": "2027-01-01T21:05:58.902Z",
+    "updatedAtTs": 1798837558,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798837283,
-        17
+        1798837558,
+        16
       ],
       "peak24h": [
         1798827088,
         18
       ],
       "peak48h": [
-        1798664501,
+        1798664771,
         24
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798664501,
-          24
-        ],
         [
           1798664771,
           24
@@ -2348,6 +2344,10 @@
         [
           1798837283,
           17
+        ],
+        [
+          1798837558,
+          16
         ]
       ],
       "hourlyPeak": [
@@ -5034,6 +5034,10 @@
         [
           1798660800,
           23
+        ],
+        [
+          1798664400,
+          24
         ]
       ],
       "dailyPeak": [
@@ -5963,5 +5967,5 @@
     }
   },
   "peak48h": 24,
-  "peak48hAt": "2026-12-30T21:01:41.000Z"
+  "peak48hAt": "2026-12-30T21:06:11.000Z"
 }

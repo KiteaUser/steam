@@ -7,12 +7,12 @@
   "allTimePeak": 88894,
   "peak24h": 1733,
   "peak24hAt": "2027-01-01T14:56:01.000Z",
-  "updatedAt": "2027-01-01T21:01:23.991Z",
+  "updatedAt": "2027-01-01T21:05:58.902Z",
   "img_url": "2025/02/devil-may-cry-5-cover.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01T21:01:23.991Z",
-    "updatedAtTs": 1798837283,
+    "updatedAt": "2027-01-01T21:05:58.902Z",
+    "updatedAtTs": 1798837558,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,7 +23,7 @@
     },
     "summary": {
       "current": [
-        1798837283,
+        1798837558,
         1009
       ],
       "peak24h": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798664501,
-          869
-        ],
         [
           1798664771,
           869
@@ -2347,6 +2343,10 @@
         ],
         [
           1798837283,
+          1009
+        ],
+        [
+          1798837558,
           1009
         ]
       ],
@@ -5034,6 +5034,10 @@
         [
           1798660800,
           930
+        ],
+        [
+          1798664400,
+          869
         ]
       ],
       "dailyPeak": [
