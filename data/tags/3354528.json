@@ -3,16 +3,16 @@
   "appid": "96000",
   "steamAppid": 96000,
   "name": "The Tiny Bang Story",
-  "players": 16,
+  "players": 15,
   "allTimePeak": 164840,
   "peak24h": 21,
   "peak24hAt": "2027-01-01T16:01:32.000Z",
-  "updatedAt": "2027-01-01T19:16:23.713Z",
+  "updatedAt": "2027-01-01T19:21:39.031Z",
   "img_url": "2024/12/mixcollage-31-dec-2024-08-31-pm-9013.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01T19:16:23.713Z",
-    "updatedAtTs": 1798830983,
+    "updatedAt": "2027-01-01T19:21:39.031Z",
+    "updatedAtTs": 1798831299,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798830983,
-        16
+        1798831299,
+        15
       ],
       "peak24h": [
         1798819292,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798658480,
-          10
-        ],
         [
           1798658763,
           9
@@ -2340,6 +2336,10 @@
         [
           1798830983,
           16
+        ],
+        [
+          1798831299,
+          15
         ]
       ],
       "hourlyPeak": [
@@ -5025,7 +5025,7 @@
         ],
         [
           1798657200,
-          9
+          10
         ]
       ],
       "dailyPeak": [
