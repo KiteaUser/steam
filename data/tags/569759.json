@@ -3,16 +3,16 @@
   "appid": "1509960",
   "steamAppid": 1509960,
   "name": "PICO PARK",
-  "players": 551,
+  "players": 532,
   "allTimePeak": 16802,
   "peak24h": 610,
   "peak24hAt": "2027-01-02T15:01:30.000Z",
-  "updatedAt": "2027-01-02T16:11:11.840Z",
+  "updatedAt": "2027-01-02T16:16:10.451Z",
   "img_url": "2024/11/mixcollage-29-nov-2024-09-31-am-6517.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-02T16:11:11.840Z",
-    "updatedAtTs": 1798906271,
+    "updatedAt": "2027-01-02T16:16:10.451Z",
+    "updatedAtTs": 1798906570,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798906271,
-        551
+        1798906570,
+        532
       ],
       "peak24h": [
         1798902090,
         610
       ],
       "peak48h": [
-        1798733475,
+        1798733779,
         882
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798733475,
-          882
-        ],
         [
           1798733779,
           882
@@ -2344,6 +2340,10 @@
         [
           1798906271,
           551
+        ],
+        [
+          1798906570,
+          532
         ]
       ],
       "hourlyPeak": [
@@ -5033,7 +5033,7 @@
         ],
         [
           1798732800,
-          852
+          882
         ]
       ],
       "dailyPeak": [
@@ -5559,5 +5559,5 @@
     }
   },
   "peak48h": 882,
-  "peak48hAt": "2026-12-31T16:11:15.000Z"
+  "peak48hAt": "2026-12-31T16:16:19.000Z"
 }
