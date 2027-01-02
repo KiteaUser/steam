@@ -3,16 +3,16 @@
   "appid": "453480",
   "steamAppid": 453480,
   "name": "Shadowverse",
-  "players": 16,
+  "players": 20,
   "allTimePeak": 24167,
-  "peak24h": 35,
-  "peak24hAt": "2027-01-01T12:56:08.000Z",
-  "updatedAt": "2027-01-02T12:56:01.863Z",
+  "peak24h": 34,
+  "peak24hAt": "2027-01-01T13:01:30.000Z",
+  "updatedAt": "2027-01-02T13:01:23.806Z",
   "img_url": "2024/12/mixcollage-13-dec-2024-08-26-am-6014.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-02T12:56:01.863Z",
-    "updatedAtTs": 1798894561,
+    "updatedAt": "2027-01-02T13:01:23.806Z",
+    "updatedAtTs": 1798894883,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,12 +23,12 @@
     },
     "summary": {
       "current": [
-        1798894561,
-        16
+        1798894883,
+        20
       ],
       "peak24h": [
-        1798808168,
-        35
+        1798808490,
+        34
       ],
       "peak48h": [
         1798807868,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798721780,
-          18
-        ],
         [
           1798722108,
           18
@@ -2348,13 +2344,13 @@
         [
           1798894561,
           16
+        ],
+        [
+          1798894883,
+          20
         ]
       ],
       "hourlyPeak": [
-        [
-          1796302800,
-          11
-        ],
         [
           1796306400,
           11
@@ -5295,7 +5291,7 @@
         ],
         [
           1796256000,
-          9
+          11
         ]
       ],
       "monthlyPeak": [
