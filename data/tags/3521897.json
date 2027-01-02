@@ -7,12 +7,12 @@
   "allTimePeak": 17988,
   "peak24h": 1508,
   "peak24hAt": "2027-01-01T14:36:31.000Z",
-  "updatedAt": "2027-01-02T10:35:59.780Z",
+  "updatedAt": "2027-01-02T10:41:25.326Z",
   "img_url": "2025/07/the-king-is-watching-tag-imae.jpeg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-02T10:35:59.780Z",
-    "updatedAtTs": 1798886159,
+    "updatedAt": "2027-01-02T10:41:25.326Z",
+    "updatedAtTs": 1798886485,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,7 +23,7 @@
     },
     "summary": {
       "current": [
-        1798886159,
+        1798886485,
         1155
       ],
       "peak24h": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798713373,
-          1018
-        ],
         [
           1798713696,
           1018
@@ -2347,6 +2343,10 @@
         ],
         [
           1798886159,
+          1155
+        ],
+        [
+          1798886485,
           1155
         ]
       ],
@@ -5037,7 +5037,7 @@
         ],
         [
           1798711200,
-          975
+          1018
         ]
       ],
       "dailyPeak": [
