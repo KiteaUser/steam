@@ -3,16 +3,16 @@
   "appid": "590380",
   "steamAppid": 590380,
   "name": "Into the Breach",
-  "players": 256,
+  "players": 244,
   "allTimePeak": 14682,
   "peak24h": 326,
   "peak24hAt": "2027-01-01T22:46:09.000Z",
-  "updatedAt": "2027-01-02T03:41:13.604Z",
+  "updatedAt": "2027-01-02T03:46:03.292Z",
   "img_url": "2024/11/mixcollage-29-nov-2024-09-39-am-7427.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-02T03:41:13.604Z",
-    "updatedAtTs": 1798861273,
+    "updatedAt": "2027-01-02T03:46:03.292Z",
+    "updatedAtTs": 1798861563,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798861273,
-        256
+        1798861563,
+        244
       ],
       "peak24h": [
         1798843569,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798688492,
-          230
-        ],
         [
           1798688771,
           234
@@ -2348,6 +2344,10 @@
         [
           1798861273,
           256
+        ],
+        [
+          1798861563,
+          244
         ]
       ],
       "hourlyPeak": [
