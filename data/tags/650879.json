@@ -7,12 +7,12 @@
   "allTimePeak": 10051,
   "peak24h": 1087,
   "peak24hAt": "2027-01-01T22:21:06.000Z",
-  "updatedAt": "2027-01-02T11:46:29.427Z",
+  "updatedAt": "2027-01-02T11:51:11.999Z",
   "img_url": "2024/11/mixcollage-25-nov-2024-05-40-pm-1782.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-02T11:46:29.427Z",
-    "updatedAtTs": 1798890389,
+    "updatedAt": "2027-01-02T11:51:11.999Z",
+    "updatedAtTs": 1798890671,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,7 +23,7 @@
     },
     "summary": {
       "current": [
-        1798890389,
+        1798890671,
         661
       ],
       "peak24h": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798717605,
-          645
-        ],
         [
           1798717875,
           645
@@ -2339,6 +2335,10 @@
         ],
         [
           1798890389,
+          661
+        ],
+        [
+          1798890671,
           661
         ]
       ],
@@ -5029,7 +5029,7 @@
         ],
         [
           1798714800,
-          640
+          645
         ]
       ],
       "dailyPeak": [
