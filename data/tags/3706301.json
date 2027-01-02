@@ -3,16 +3,16 @@
   "appid": "4704690",
   "steamAppid": 4704690,
   "name": "MECCHA CHAMELEON",
-  "players": 5584,
+  "players": 5664,
   "allTimePeak": 340394,
   "peak24h": 6426,
   "peak24hAt": "2027-01-02T15:01:30.000Z",
-  "updatedAt": "2027-01-02T16:01:24.316Z",
+  "updatedAt": "2027-01-02T16:06:10.141Z",
   "img_url": "2026/06/meccha-chameleon-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-02T16:01:24.316Z",
-    "updatedAtTs": 1798905684,
+    "updatedAt": "2027-01-02T16:06:10.141Z",
+    "updatedAtTs": 1798905970,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798905684,
-        5584
+        1798905970,
+        5664
       ],
       "peak24h": [
         1798902090,
         6426
       ],
       "peak48h": [
-        1798732889,
-        7065
+        1798733475,
+        6960
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798732889,
-          7065
-        ],
         [
           1798733172,
           6794
@@ -2344,6 +2340,10 @@
         [
           1798905684,
           5584
+        ],
+        [
+          1798905970,
+          5664
         ]
       ],
       "hourlyPeak": [
@@ -5030,6 +5030,10 @@
         [
           1798729200,
           7258
+        ],
+        [
+          1798732800,
+          7065
         ]
       ],
       "dailyPeak": [
@@ -5310,6 +5314,6 @@
       ]
     }
   },
-  "peak48h": 7065,
-  "peak48hAt": "2026-12-31T16:01:29.000Z"
+  "peak48h": 6960,
+  "peak48hAt": "2026-12-31T16:11:15.000Z"
 }
