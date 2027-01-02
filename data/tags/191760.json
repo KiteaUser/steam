@@ -3,16 +3,16 @@
   "appid": "1260320",
   "steamAppid": 1260320,
   "name": "Party Animals",
-  "players": 7001,
+  "players": 6644,
   "allTimePeak": 104174,
   "peak24h": 8822,
   "peak24hAt": "2027-01-02T14:41:06.000Z",
-  "updatedAt": "2027-01-02T16:16:10.451Z",
+  "updatedAt": "2027-01-02T16:21:21.351Z",
   "img_url": "2024/12/mixcollage-22-dec-2024-05-33-am-9113.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-02T16:16:10.451Z",
-    "updatedAtTs": 1798906570,
+    "updatedAt": "2027-01-02T16:21:21.351Z",
+    "updatedAtTs": 1798906881,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798906570,
-        7001
+        1798906881,
+        6644
       ],
       "peak24h": [
         1798900866,
         8822
       ],
       "peak48h": [
-        1798733779,
+        1798734083,
         14771
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798733779,
-          14771
-        ],
         [
           1798734083,
           14771
@@ -2344,6 +2340,10 @@
         [
           1798906570,
           7001
+        ],
+        [
+          1798906881,
+          6644
         ]
       ],
       "hourlyPeak": [
@@ -5447,5 +5447,5 @@
     }
   },
   "peak48h": 14771,
-  "peak48hAt": "2026-12-31T16:16:19.000Z"
+  "peak48hAt": "2026-12-31T16:21:23.000Z"
 }
