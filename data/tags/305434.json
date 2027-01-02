@@ -3,16 +3,16 @@
   "appid": "298900",
   "steamAppid": 298900,
   "name": "Space Hulk: Deathwing",
-  "players": 7,
+  "players": 11,
   "allTimePeak": 11499,
   "peak24h": 26,
   "peak24hAt": "2027-01-01T18:51:08.000Z",
-  "updatedAt": "2027-01-02T16:56:00.007Z",
+  "updatedAt": "2027-01-02T17:01:30.548Z",
   "img_url": "2025/09/space-hulk-deathwing-enhanced-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-02T16:56:00.007Z",
-    "updatedAtTs": 1798908960,
+    "updatedAt": "2027-01-02T17:01:30.548Z",
+    "updatedAtTs": 1798909290,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798908960,
-        7
+        1798909290,
+        11
       ],
       "peak24h": [
         1798829468,
         26
       ],
       "peak48h": [
-        1798736168,
+        1798829468,
         26
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798736168,
-          26
-        ],
         [
           1798736506,
           24
@@ -2348,13 +2344,13 @@
         [
           1798908960,
           7
+        ],
+        [
+          1798909290,
+          11
         ]
       ],
       "hourlyPeak": [
-        [
-          1796317200,
-          10
-        ],
         [
           1796320800,
           10
@@ -5239,7 +5235,7 @@
         ],
         [
           1796256000,
-          9
+          10
         ]
       ],
       "monthlyPeak": [
@@ -5731,5 +5727,5 @@
     }
   },
   "peak48h": 26,
-  "peak48hAt": "2026-12-31T16:56:08.000Z"
+  "peak48hAt": "2027-01-01T18:51:08.000Z"
 }
