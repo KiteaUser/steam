@@ -3,16 +3,16 @@
   "appid": "379720",
   "steamAppid": 379720,
   "name": "DOOM",
-  "players": 1161,
+  "players": 1175,
   "allTimePeak": 44271,
-  "peak24h": 1301,
-  "peak24hAt": "2027-01-01T19:16:23.000Z",
-  "updatedAt": "2027-01-02T19:16:08.961Z",
+  "peak24h": 1270,
+  "peak24hAt": "2027-01-01T19:51:22.000Z",
+  "updatedAt": "2027-01-02T19:21:11.060Z",
   "img_url": "2024/11/mixcollage-18-nov-2024-02-58-pm-3753.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-02T19:16:08.961Z",
-    "updatedAtTs": 1798917368,
+    "updatedAt": "2027-01-02T19:21:11.060Z",
+    "updatedAtTs": 1798917671,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,12 +23,12 @@
     },
     "summary": {
       "current": [
-        1798917368,
-        1161
+        1798917671,
+        1175
       ],
       "peak24h": [
-        1798830983,
-        1301
+        1798833082,
+        1270
       ],
       "peak48h": [
         1798830383,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798744602,
-          1017
-        ],
         [
           1798744875,
           1017
@@ -2348,6 +2344,10 @@
         [
           1798917368,
           1161
+        ],
+        [
+          1798917671,
+          1175
         ]
       ],
       "hourlyPeak": [
