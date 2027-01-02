@@ -7,12 +7,12 @@
   "allTimePeak": 100002,
   "peak24h": 8910,
   "peak24hAt": "2027-01-01T21:05:58.000Z",
-  "updatedAt": "2027-01-02T13:26:16.911Z",
+  "updatedAt": "2027-01-02T13:31:25.623Z",
   "img_url": "2025/10/rv-there-yet-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-02T13:26:16.911Z",
-    "updatedAtTs": 1798896376,
+    "updatedAt": "2027-01-02T13:31:25.623Z",
+    "updatedAtTs": 1798896685,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,7 +23,7 @@
     },
     "summary": {
       "current": [
-        1798896376,
+        1798896685,
         4194
       ],
       "peak24h": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798723881,
-          2709
-        ],
         [
           1798724175,
           2709
@@ -2335,6 +2331,10 @@
         ],
         [
           1798896376,
+          4194
+        ],
+        [
+          1798896685,
           4194
         ]
       ],
@@ -5025,7 +5025,7 @@
         ],
         [
           1798722000,
-          2656
+          2709
         ]
       ],
       "dailyPeak": [
