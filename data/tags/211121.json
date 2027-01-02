@@ -3,16 +3,16 @@
   "appid": "1129580",
   "steamAppid": 1129580,
   "name": "Medieval Dynasty",
-  "players": 5157,
+  "players": 5182,
   "allTimePeak": 31057,
-  "peak24h": 5168,
-  "peak24hAt": "2027-01-02T19:31:23.000Z",
-  "updatedAt": "2027-01-02T19:36:00.311Z",
+  "peak24h": 5182,
+  "peak24hAt": "2027-01-02T19:41:00.000Z",
+  "updatedAt": "2027-01-02T19:41:00.559Z",
   "img_url": "2025/02/medieval-dynasty-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-02T19:36:00.311Z",
-    "updatedAtTs": 1798918560,
+    "updatedAt": "2027-01-02T19:41:00.559Z",
+    "updatedAtTs": 1798918860,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798918560,
-        5157
+        1798918860,
+        5182
       ],
       "peak24h": [
-        1798918283,
-        5168
+        1798918860,
+        5182
       ],
       "peak48h": [
-        1798918283,
-        5168
+        1798918860,
+        5182
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798745768,
-          2701
-        ],
         [
           1798746077,
           2737
@@ -2348,6 +2344,10 @@
         [
           1798918560,
           5157
+        ],
+        [
+          1798918860,
+          5182
         ]
       ],
       "hourlyPeak": [
@@ -5594,6 +5594,6 @@
       ]
     }
   },
-  "peak48h": 5168,
-  "peak48hAt": "2027-01-02T19:31:23.000Z"
+  "peak48h": 5182,
+  "peak48hAt": "2027-01-02T19:41:00.000Z"
 }
