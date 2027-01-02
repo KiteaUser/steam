@@ -7,12 +7,12 @@
   "allTimePeak": 2851,
   "peak24h": 113,
   "peak24hAt": "2027-01-02T05:01:34.000Z",
-  "updatedAt": "2027-01-02T17:01:30.548Z",
+  "updatedAt": "2027-01-02T17:06:00.709Z",
   "img_url": "2026/01/mega-man-star-force-legacy-collection.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-02T17:01:30.548Z",
-    "updatedAtTs": 1798909290,
+    "updatedAt": "2027-01-02T17:06:00.709Z",
+    "updatedAtTs": 1798909560,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,7 +23,7 @@
     },
     "summary": {
       "current": [
-        1798909290,
+        1798909560,
         88
       ],
       "peak24h": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798736506,
-          68
-        ],
         [
           1798736780,
           69
@@ -2339,6 +2335,10 @@
         ],
         [
           1798909290,
+          88
+        ],
+        [
+          1798909560,
           88
         ]
       ],
@@ -5026,6 +5026,10 @@
         [
           1798732800,
           76
+        ],
+        [
+          1798736400,
+          68
         ]
       ],
       "dailyPeak": [
