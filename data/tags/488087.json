@@ -3,16 +3,16 @@
   "appid": "2108330",
   "steamAppid": 2108330,
   "name": "F1 23",
-  "players": 65,
+  "players": 64,
   "allTimePeak": 14512,
   "peak24h": 130,
   "peak24hAt": "2027-01-01T21:01:23.000Z",
-  "updatedAt": "2027-01-02T01:01:25.032Z",
+  "updatedAt": "2027-01-02T01:06:03.640Z",
   "img_url": "2024/12/mixcollage-06-dec-2024-01-10-am-1607.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-02T01:01:25.032Z",
-    "updatedAtTs": 1798851685,
+    "updatedAt": "2027-01-02T01:06:03.640Z",
+    "updatedAtTs": 1798851963,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798851685,
-        65
+        1798851963,
+        64
       ],
       "peak24h": [
         1798837283,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798678891,
-          63
-        ],
         [
           1798679175,
           59
@@ -2348,6 +2344,10 @@
         [
           1798851685,
           65
+        ],
+        [
+          1798851963,
+          64
         ]
       ],
       "hourlyPeak": [
@@ -5034,6 +5034,10 @@
         [
           1798675200,
           72
+        ],
+        [
+          1798678800,
+          63
         ]
       ],
       "dailyPeak": [

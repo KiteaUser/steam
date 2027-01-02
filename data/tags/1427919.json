@@ -3,16 +3,16 @@
   "appid": "2408820",
   "steamAppid": 2408820,
   "name": "Luma Island",
-  "players": 431,
+  "players": 432,
   "allTimePeak": 35098,
   "peak24h": 822,
   "peak24hAt": "2027-01-01T15:16:11.000Z",
-  "updatedAt": "2027-01-02T01:01:25.032Z",
+  "updatedAt": "2027-01-02T01:06:03.640Z",
   "img_url": "2024/11/luma-island-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-02T01:01:25.032Z",
-    "updatedAtTs": 1798851685,
+    "updatedAt": "2027-01-02T01:06:03.640Z",
+    "updatedAtTs": 1798851963,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798851685,
-        431
+        1798851963,
+        432
       ],
       "peak24h": [
         1798816571,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798678891,
-          337
-        ],
         [
           1798679175,
           341
@@ -2348,6 +2344,10 @@
         [
           1798851685,
           431
+        ],
+        [
+          1798851963,
+          432
         ]
       ],
       "hourlyPeak": [
@@ -5033,6 +5033,10 @@
         ],
         [
           1798675200,
+          337
+        ],
+        [
+          1798678800,
           337
         ]
       ],

@@ -3,16 +3,16 @@
   "appid": "2796010",
   "steamAppid": 2796010,
   "name": "Party Club",
-  "players": 18,
+  "players": 20,
   "allTimePeak": 40828,
   "peak24h": 74,
   "peak24hAt": "2027-01-01T14:41:10.000Z",
-  "updatedAt": "2027-01-02T01:01:25.032Z",
+  "updatedAt": "2027-01-02T01:06:03.640Z",
   "img_url": "2025/03/party-club-tag-page-cover-art-custom.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-02T01:01:25.032Z",
-    "updatedAtTs": 1798851685,
+    "updatedAt": "2027-01-02T01:06:03.640Z",
+    "updatedAtTs": 1798851963,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798851685,
-        18
+        1798851963,
+        20
       ],
       "peak24h": [
         1798814470,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798678891,
-          9
-        ],
         [
           1798679175,
           9
@@ -2348,6 +2344,10 @@
         [
           1798851685,
           18
+        ],
+        [
+          1798851963,
+          20
         ]
       ],
       "hourlyPeak": [
@@ -5033,6 +5033,10 @@
         ],
         [
           1798675200,
+          9
+        ],
+        [
+          1798678800,
           9
         ]
       ],
