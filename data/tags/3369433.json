@@ -3,16 +3,16 @@
   "appid": "1162520",
   "steamAppid": 1162520,
   "name": "10Richman 10",
-  "players": 625,
+  "players": 612,
   "allTimePeak": 10791,
   "peak24h": 675,
   "peak24hAt": "2027-01-02T13:51:08.000Z",
-  "updatedAt": "2027-01-02T15:21:15.722Z",
+  "updatedAt": "2027-01-02T15:25:57.530Z",
   "img_url": "",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-02T15:21:15.722Z",
-    "updatedAtTs": 1798903275,
+    "updatedAt": "2027-01-02T15:25:57.530Z",
+    "updatedAtTs": 1798903557,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798903275,
-        625
+        1798903557,
+        612
       ],
       "peak24h": [
         1798897868,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798730478,
-          610
-        ],
         [
           1798730768,
           615
@@ -2348,6 +2344,10 @@
         [
           1798903275,
           625
+        ],
+        [
+          1798903557,
+          612
         ]
       ],
       "hourlyPeak": [
