@@ -3,16 +3,16 @@
   "appid": "327030",
   "steamAppid": 327030,
   "name": "Worms WMD",
-  "players": 256,
+  "players": 243,
   "allTimePeak": 5122,
   "peak24h": 710,
   "peak24hAt": "2027-01-01T20:16:34.000Z",
-  "updatedAt": "2027-01-02T07:25:57.507Z",
+  "updatedAt": "2027-01-02T07:31:26.648Z",
   "img_url": "2025/02/worms-w-m-d.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-02T07:25:57.507Z",
-    "updatedAtTs": 1798874757,
+    "updatedAt": "2027-01-02T07:31:26.648Z",
+    "updatedAtTs": 1798875086,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798874757,
-        256
+        1798875086,
+        243
       ],
       "peak24h": [
         1798834594,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798701962,
-          178
-        ],
         [
           1798702299,
           174
@@ -2348,6 +2344,10 @@
         [
           1798874757,
           256
+        ],
+        [
+          1798875086,
+          243
         ]
       ],
       "hourlyPeak": [
