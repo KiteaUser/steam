@@ -3,16 +3,16 @@
   "appid": "880940",
   "steamAppid": 880940,
   "name": "Pummel Party",
-  "players": 5249,
+  "players": 4875,
   "allTimePeak": 20957,
   "peak24h": 7126,
   "peak24hAt": "2027-01-02T14:55:59.000Z",
-  "updatedAt": "2027-01-02T16:51:04.086Z",
+  "updatedAt": "2027-01-02T16:56:00.007Z",
   "img_url": "2024/11/mixcollage-25-nov-2024-09-39-am-6131.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-02T16:51:04.086Z",
-    "updatedAtTs": 1798908664,
+    "updatedAt": "2027-01-02T16:56:00.007Z",
+    "updatedAtTs": 1798908960,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,15 +23,15 @@
     },
     "summary": {
       "current": [
-        1798908664,
-        5249
+        1798908960,
+        4875
       ],
       "peak24h": [
         1798901759,
         7126
       ],
       "peak48h": [
-        1798735890,
+        1798736168,
         8196
       ],
       "allTimePeak": [
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798735890,
-          8196
-        ],
         [
           1798736168,
           8196
@@ -2344,6 +2340,10 @@
         [
           1798908664,
           5249
+        ],
+        [
+          1798908960,
+          4875
         ]
       ],
       "hourlyPeak": [
@@ -5687,5 +5687,5 @@
     }
   },
   "peak48h": 8196,
-  "peak48hAt": "2026-12-31T16:51:30.000Z"
+  "peak48hAt": "2026-12-31T16:56:08.000Z"
 }

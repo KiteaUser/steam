@@ -3,16 +3,16 @@
   "appid": "548570",
   "steamAppid": 548570,
   "name": "RAGE 2",
-  "players": 103,
+  "players": 107,
   "allTimePeak": 13673,
-  "peak24h": 103,
-  "peak24hAt": "2027-01-02T16:46:20.000Z",
-  "updatedAt": "2027-01-02T16:51:04.086Z",
+  "peak24h": 107,
+  "peak24hAt": "2027-01-02T16:56:00.000Z",
+  "updatedAt": "2027-01-02T16:56:00.007Z",
   "img_url": "2024/12/mixcollage-11-dec-2024-02-27-am-2988.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-02T16:51:04.086Z",
-    "updatedAtTs": 1798908664,
+    "updatedAt": "2027-01-02T16:56:00.007Z",
+    "updatedAtTs": 1798908960,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798908664,
-        103
+        1798908960,
+        107
       ],
       "peak24h": [
-        1798908380,
-        103
+        1798908960,
+        107
       ],
       "peak48h": [
-        1798821101,
-        103
+        1798908960,
+        107
       ],
       "allTimePeak": [
         null,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798735890,
-          82
-        ],
         [
           1798736168,
           81
@@ -2348,6 +2344,10 @@
         [
           1798908664,
           103
+        ],
+        [
+          1798908960,
+          107
         ]
       ],
       "hourlyPeak": [
@@ -5658,6 +5658,6 @@
       ]
     }
   },
-  "peak48h": 103,
-  "peak48hAt": "2027-01-01T16:31:41.000Z"
+  "peak48h": 107,
+  "peak48hAt": "2027-01-02T16:56:00.000Z"
 }

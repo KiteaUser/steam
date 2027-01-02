@@ -3,16 +3,16 @@
   "appid": "3117820",
   "steamAppid": 3117820,
   "name": "Sultan's Game",
-  "players": 1876,
+  "players": 1829,
   "allTimePeak": 46106,
   "peak24h": 2575,
   "peak24hAt": "2027-01-02T14:41:06.000Z",
-  "updatedAt": "2027-01-02T16:51:04.086Z",
+  "updatedAt": "2027-01-02T16:56:00.007Z",
   "img_url": "2025/03/sultan-s-game-tag-image.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-02T16:51:04.086Z",
-    "updatedAtTs": 1798908664,
+    "updatedAt": "2027-01-02T16:56:00.007Z",
+    "updatedAtTs": 1798908960,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798908664,
-        1876
+        1798908960,
+        1829
       ],
       "peak24h": [
         1798900866,
@@ -41,10 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798735890,
-          1463
-        ],
         [
           1798736168,
           1476
@@ -2344,6 +2340,10 @@
         [
           1798908664,
           1876
+        ],
+        [
+          1798908960,
+          1829
         ]
       ],
       "hourlyPeak": [
