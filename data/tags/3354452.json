@@ -3,16 +3,16 @@
   "appid": "209870",
   "steamAppid": 209870,
   "name": "Blacklight: Retribution",
-  "players": 1,
+  "players": 3,
   "allTimePeak": 12131,
   "peak24h": 4,
   "peak24hAt": "2027-01-01T03:31:39.000Z",
-  "updatedAt": "2027-01-02T02:46:12.479Z",
+  "updatedAt": "2027-01-02T02:51:24.865Z",
   "img_url": "2025/01/mixcollage-31-jan-2025-09-30-am-8429.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-02T02:46:12.479Z",
-    "updatedAtTs": 1798857972,
+    "updatedAt": "2027-01-02T02:51:24.865Z",
+    "updatedAtTs": 1798858284,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,8 +23,8 @@
     },
     "summary": {
       "current": [
-        1798857972,
-        1
+        1798858284,
+        3
       ],
       "peak24h": [
         1798774299,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798685182,
-          1
-        ],
-        [
-          1798685468,
-          1
-        ],
         [
           1798685772,
           1
@@ -1120,6 +1112,10 @@
         [
           1798857972,
           1
+        ],
+        [
+          1798858284,
+          3
         ]
       ],
       "hourlyPeak": [
