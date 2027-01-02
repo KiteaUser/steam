@@ -3,16 +3,16 @@
   "appid": "210770",
   "steamAppid": 210770,
   "name": "Sanctum 2",
-  "players": 29,
+  "players": 37,
   "allTimePeak": 13621,
-  "peak24h": 33,
-  "peak24hAt": "2027-01-02T19:26:01.000Z",
-  "updatedAt": "2027-01-02T20:11:14.962Z",
+  "peak24h": 37,
+  "peak24hAt": "2027-01-02T20:16:13.000Z",
+  "updatedAt": "2027-01-02T20:16:13.302Z",
   "img_url": "2025/01/sanctum-2-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-02T20:11:14.962Z",
-    "updatedAtTs": 1798920674,
+    "updatedAt": "2027-01-02T20:16:13.302Z",
+    "updatedAtTs": 1798920973,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,16 +23,16 @@
     },
     "summary": {
       "current": [
-        1798920674,
-        29
+        1798920973,
+        37
       ],
       "peak24h": [
-        1798917961,
-        33
+        1798920973,
+        37
       ],
       "peak48h": [
-        1798917961,
-        33
+        1798920973,
+        37
       ],
       "allTimePeak": [
         null,
@@ -41,14 +41,6 @@
     },
     "series": {
       "raw5m": [
-        [
-          1798747875,
-          15
-        ],
-        [
-          1798748167,
-          12
-        ],
         [
           1798748481,
           15
@@ -2344,6 +2336,10 @@
         [
           1798920674,
           29
+        ],
+        [
+          1798920973,
+          37
         ]
       ],
       "hourlyPeak": [
@@ -5033,7 +5029,7 @@
         ],
         [
           1798747200,
-          12
+          15
         ]
       ],
       "dailyPeak": [
@@ -5942,6 +5938,6 @@
       ]
     }
   },
-  "peak48h": 33,
-  "peak48hAt": "2027-01-02T19:26:01.000Z"
+  "peak48h": 37,
+  "peak48hAt": "2027-01-02T20:16:13.000Z"
 }
