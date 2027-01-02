@@ -6,13 +6,13 @@
   "players": 1,
   "allTimePeak": 38104,
   "peak24h": 1,
-  "peak24hAt": "2026-12-28T09:31:34.000Z",
-  "updatedAt": "2027-01-02T13:01:23.806Z",
+  "peak24hAt": "2027-01-02T13:06:21.000Z",
+  "updatedAt": "2027-01-02T13:06:21.869Z",
   "img_url": "2025/03/the-day-before-game-tag-page-cover-art.jpg",
   "chartData": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-02T13:01:23.806Z",
-    "updatedAtTs": 1798894883,
+    "updatedAt": "2027-01-02T13:06:21.869Z",
+    "updatedAtTs": 1798895181,
     "source": "steam",
     "sourceIntervalSeconds": 300,
     "retention": {
@@ -23,18 +23,29 @@
     },
     "summary": {
       "current": [
-        1798894883,
+        1798895181,
         1
       ],
-      "peak24h": null,
-      "peak48h": null,
+      "peak24h": [
+        1798895181,
+        1
+      ],
+      "peak48h": [
+        1798895181,
+        1
+      ],
       "allTimePeak": [
         null,
         38104
       ]
     },
     "series": {
-      "raw5m": [],
+      "raw5m": [
+        [
+          1798895181,
+          1
+        ]
+      ],
       "hourlyPeak": [
         [
           1797724800,
@@ -222,5 +233,7 @@
         ]
       ]
     }
-  }
+  },
+  "peak48h": 1,
+  "peak48hAt": "2027-01-02T13:06:21.000Z"
 }
